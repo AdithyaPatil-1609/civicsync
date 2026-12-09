@@ -1,5 +1,5 @@
 'use client';
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { Suspense, useState, useEffect, useCallback, useRef } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
@@ -328,6 +328,14 @@ function ProposalCard({
 // ─── Main Page ────────────────────────────────────────────────
 
 export default function RedistributionPage() {
+ return (
+  <Suspense fallback={null}>
+   <RedistributionContent />
+  </Suspense>
+ );
+}
+
+function RedistributionContent() {
  const searchParams = useSearchParams();
  const investigateZone = searchParams.get('zone'); // e.g. "Zone-A"
  const investigateRef = useRef<HTMLDivElement>(null);
