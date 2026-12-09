@@ -204,11 +204,11 @@ export default function CityMap({ data, bands, pipeStatus, grid, impacts, active
   const areaById = Object.fromEntries(grid.areas.map((a) => [a.id, a]));
 
   return (
-    <MapContainer className={`map bm-${basemap.id}`} center={[12.968, 77.615]} zoom={12} minZoom={4} maxZoom={19} zoomControl={false} attributionControl worldCopyJump>
-      <TileLayer key={basemap.url} url={basemap.url} maxNativeZoom={basemap.maxNativeZoom ?? 19} maxZoom={19} attribution={`${basemap.attribution} &middot; routing OSRM &middot; weather Open-Meteo &middot; wards BBMP/DataMeet`} />
+    <MapContainer className={`map bm-${basemap.google ? "google" : basemap.id}`} center={[12.968, 77.615]} zoom={12} minZoom={4} maxZoom={20} zoomControl={false} attributionControl worldCopyJump>
+      <TileLayer key={basemap.url} url={basemap.url} maxNativeZoom={basemap.maxNativeZoom ?? 19} maxZoom={20} attribution={`${basemap.attribution} &middot; routing OSRM &middot; weather Open-Meteo &middot; wards BBMP/DataMeet`} />
       {basemap.labels && (
         <Pane name="labels" style={{ zIndex: 455, pointerEvents: "none" }}>
-          <TileLayer key={basemap.labels} url={basemap.labels} maxNativeZoom={basemap.maxNativeZoom ?? 19} maxZoom={19} />
+          <TileLayer key={basemap.labels} url={basemap.labels} maxNativeZoom={basemap.maxNativeZoom ?? 19} maxZoom={20} />
         </Pane>
       )}
       <ZoomCtl />
