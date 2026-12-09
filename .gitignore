@@ -4,3 +4,5 @@ node_modules
 .env.local
 data/users.json
 .vercel
+dataset-export
+civicsync-dataset.zip

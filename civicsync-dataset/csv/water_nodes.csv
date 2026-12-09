@@ -1,0 +1,26 @@
+id,node,name,landmark,lat,lng,kind,avg_consumption_kl,pressure_bar,anomalies_sensor_fault,anomalies_event_spike,anomalies_theft,anomalies_leak,anomalies_drop
+W0,0,Cauvery Bulk Inlet (Tataguni),inlet,12.862,77.512,inlet,137.2,3.2,2,2,1,15,1
+W1,1,Kanakapura Rd Service Node,kanakapura,12.88,77.56,junction,119,3.05,3,2,1,15,1
+W2,2,JP Nagar Service Node,jp_nagar,12.9063,77.5857,junction,109.4,2.94,3,2,1,15,1
+W3,3,BTM Layout Service Node,btm,12.9166,77.6101,junction,160.9,2.45,3,2,1,14,1
+W4,4,Bannerghatta Rd Service Node,bannerghatta,12.895,77.601,terminal,128,2.8,3,2,1,15,1
+W5,5,Basavanagudi Service Node,basavanagudi,12.942,77.574,junction,89.7,2.48,,,,,
+W6,6,Silk Board Jn Service Node,silk_board,12.9177,77.6233,junction,120.5,2.68,,,,,
+W7,7,Banashankari Service Node,banashankari,12.9255,77.5468,junction,136.9,2.78,,,,,
+W8,8,Kengeri Service Node,kengeri,12.9081,77.485,terminal,96.6,2.93,,,,,
+W9,9,Lalbagh Service Node,lalbagh,12.9507,77.5848,terminal,124.4,2.29,,,,,
+W10,10,Koramangala Service Node,koramangala,12.9352,77.6245,terminal,95.4,2.05,,,,,
+W11,11,Bommanahalli Service Node,bommanahalli,12.9,77.63,junction,128.5,2.19,,,,,
+W12,12,HSR Layout Service Node,hsr,12.9116,77.6474,junction,149.6,2.37,,,,,
+W13,13,Majestic (KBS) Service Node,majestic,12.9767,77.5713,terminal,122.9,2.11,,,,,
+W14,14,RR Nagar Service Node,rr_nagar,12.9274,77.5155,terminal,128.9,2.67,,,,,
+W15,15,Domlur Service Node,domlur,12.9609,77.6387,junction,144.4,2.35,,,,,
+W16,16,Indiranagar Service Node,indiranagar,12.9719,77.6412,junction,108,2.23,,,,,
+W17,17,Electronic City Service Node,electronic_city,12.8452,77.6602,terminal,133.5,2.26,,,,,
+W18,18,Jayanagar Service Node,jayanagar,12.925,77.583,terminal,96.5,2.92,,,,,
+W19,19,Bellandur Service Node,bellandur,12.926,77.6762,junction,140.3,1.76,,,,,
+W20,20,MG Road Service Node,mg_road,12.9756,77.605,terminal,109.1,1.89,,,,,
+W21,21,Sarjapur Rd Service Node,sarjapur,12.91,77.686,junction,136.7,2.05,,,,,
+W22,22,Varthur Service Node,varthur,12.9406,77.747,terminal,133,1.78,,,,,
+W23,23,Ulsoor Service Node,ulsoor,12.981,77.62,terminal,119.5,2.03,,,,,
+W24,24,Marathahalli Service Node,marathahalli,12.9569,77.7011,terminal,111.6,1.58,,,,,

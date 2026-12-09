@@ -1,0 +1,701 @@
+node_id,name,step,consumption_kl
+W0,Cauvery Bulk Inlet (Tataguni),0,115.8
+W0,Cauvery Bulk Inlet (Tataguni),1,253.5
+W0,Cauvery Bulk Inlet (Tataguni),2,236.9
+W0,Cauvery Bulk Inlet (Tataguni),3,328.5
+W0,Cauvery Bulk Inlet (Tataguni),4,134.9
+W0,Cauvery Bulk Inlet (Tataguni),5,322.7
+W0,Cauvery Bulk Inlet (Tataguni),6,279.4
+W0,Cauvery Bulk Inlet (Tataguni),7,413.5
+W0,Cauvery Bulk Inlet (Tataguni),8,70.3
+W0,Cauvery Bulk Inlet (Tataguni),9,143.7
+W0,Cauvery Bulk Inlet (Tataguni),10,119.6
+W0,Cauvery Bulk Inlet (Tataguni),11,171.3
+W0,Cauvery Bulk Inlet (Tataguni),12,70.9
+W0,Cauvery Bulk Inlet (Tataguni),13,139.8
+W0,Cauvery Bulk Inlet (Tataguni),14,125.1
+W0,Cauvery Bulk Inlet (Tataguni),15,160.1
+W0,Cauvery Bulk Inlet (Tataguni),16,74.5
+W0,Cauvery Bulk Inlet (Tataguni),17,144.4
+W0,Cauvery Bulk Inlet (Tataguni),18,118.5
+W0,Cauvery Bulk Inlet (Tataguni),19,157.1
+W0,Cauvery Bulk Inlet (Tataguni),20,77.6
+W0,Cauvery Bulk Inlet (Tataguni),21,141
+W0,Cauvery Bulk Inlet (Tataguni),22,117.2
+W0,Cauvery Bulk Inlet (Tataguni),23,178.7
+W0,Cauvery Bulk Inlet (Tataguni),24,73.1
+W0,Cauvery Bulk Inlet (Tataguni),25,144.5
+W0,Cauvery Bulk Inlet (Tataguni),26,118.4
+W0,Cauvery Bulk Inlet (Tataguni),27,32.7
+W1,Kanakapura Rd Service Node,0,88.5
+W1,Kanakapura Rd Service Node,1,204.4
+W1,Kanakapura Rd Service Node,2,199.3
+W1,Kanakapura Rd Service Node,3,281.1
+W1,Kanakapura Rd Service Node,4,114.7
+W1,Kanakapura Rd Service Node,5,264.8
+W1,Kanakapura Rd Service Node,6,227.3
+W1,Kanakapura Rd Service Node,7,338.3
+W1,Kanakapura Rd Service Node,8,126.4
+W1,Kanakapura Rd Service Node,9,125.8
+W1,Kanakapura Rd Service Node,10,101.4
+W1,Kanakapura Rd Service Node,11,139
+W1,Kanakapura Rd Service Node,12,62.8
+W1,Kanakapura Rd Service Node,13,124.5
+W1,Kanakapura Rd Service Node,14,104
+W1,Kanakapura Rd Service Node,15,143.9
+W1,Kanakapura Rd Service Node,16,56.9
+W1,Kanakapura Rd Service Node,17,122.2
+W1,Kanakapura Rd Service Node,18,100.4
+W1,Kanakapura Rd Service Node,19,147.4
+W1,Kanakapura Rd Service Node,20,63
+W1,Kanakapura Rd Service Node,21,128.2
+W1,Kanakapura Rd Service Node,22,108.5
+W1,Kanakapura Rd Service Node,23,146.4
+W1,Kanakapura Rd Service Node,24,67.4
+W1,Kanakapura Rd Service Node,25,125.5
+W1,Kanakapura Rd Service Node,26,301.8
+W1,Kanakapura Rd Service Node,27,147.7
+W2,JP Nagar Service Node,0,125.4
+W2,JP Nagar Service Node,1,233.2
+W2,JP Nagar Service Node,2,191
+W2,JP Nagar Service Node,3,295
+W2,JP Nagar Service Node,4,136.4
+W2,JP Nagar Service Node,5,272.2
+W2,JP Nagar Service Node,6,94.2
+W2,JP Nagar Service Node,7,123.9
+W2,JP Nagar Service Node,8,50.9
+W2,JP Nagar Service Node,9,107
+W2,JP Nagar Service Node,10,92
+W2,JP Nagar Service Node,11,121.8
+W2,JP Nagar Service Node,12,61.1
+W2,JP Nagar Service Node,13,110.9
+W2,JP Nagar Service Node,14,94.9
+W2,JP Nagar Service Node,15,129.7
+W2,JP Nagar Service Node,16,57.1
+W2,JP Nagar Service Node,17,113.1
+W2,JP Nagar Service Node,18,90.3
+W2,JP Nagar Service Node,19,132.1
+W2,JP Nagar Service Node,20,60.3
+W2,JP Nagar Service Node,21,115.2
+W2,JP Nagar Service Node,22,98
+W2,JP Nagar Service Node,23,129.2
+W2,JP Nagar Service Node,24,57.6
+W2,JP Nagar Service Node,25,106.6
+W2,JP Nagar Service Node,26,98.6
+W2,JP Nagar Service Node,27,135.8
+W3,BTM Layout Service Node,0,86.6
+W3,BTM Layout Service Node,1,164.6
+W3,BTM Layout Service Node,2,141
+W3,BTM Layout Service Node,3,195.9
+W3,BTM Layout Service Node,4,83.3
+W3,BTM Layout Service Node,5,167.4
+W3,BTM Layout Service Node,6,151.7
+W3,BTM Layout Service Node,7,185.9
+W3,BTM Layout Service Node,8,77.2
+W3,BTM Layout Service Node,9,160.8
+W3,BTM Layout Service Node,10,140.9
+W3,BTM Layout Service Node,11,190.5
+W3,BTM Layout Service Node,12,78.2
+W3,BTM Layout Service Node,13,176
+W3,BTM Layout Service Node,14,142.8
+W3,BTM Layout Service Node,15,195.2
+W3,BTM Layout Service Node,16,85.2
+W3,BTM Layout Service Node,17,162.9
+W3,BTM Layout Service Node,18,143.5
+W3,BTM Layout Service Node,19,201.2
+W3,BTM Layout Service Node,20,87.8
+W3,BTM Layout Service Node,21,170.1
+W3,BTM Layout Service Node,22,140.6
+W3,BTM Layout Service Node,23,203.3
+W3,BTM Layout Service Node,24,79.8
+W3,BTM Layout Service Node,25,153
+W3,BTM Layout Service Node,26,136.3
+W3,BTM Layout Service Node,27,193.8
+W4,Bannerghatta Rd Service Node,0,57.9
+W4,Bannerghatta Rd Service Node,1,133.1
+W4,Bannerghatta Rd Service Node,2,115.6
+W4,Bannerghatta Rd Service Node,3,157.9
+W4,Bannerghatta Rd Service Node,4,74.4
+W4,Bannerghatta Rd Service Node,5,26.7
+W4,Bannerghatta Rd Service Node,6,114.1
+W4,Bannerghatta Rd Service Node,7,154.7
+W4,Bannerghatta Rd Service Node,8,66.2
+W4,Bannerghatta Rd Service Node,9,138.7
+W4,Bannerghatta Rd Service Node,10,111.6
+W4,Bannerghatta Rd Service Node,11,155.6
+W4,Bannerghatta Rd Service Node,12,61.4
+W4,Bannerghatta Rd Service Node,13,133
+W4,Bannerghatta Rd Service Node,14,109.5
+W4,Bannerghatta Rd Service Node,15,402.8
+W4,Bannerghatta Rd Service Node,16,153.9
+W4,Bannerghatta Rd Service Node,17,130
+W4,Bannerghatta Rd Service Node,18,125.8
+W4,Bannerghatta Rd Service Node,19,154
+W4,Bannerghatta Rd Service Node,20,67.5
+W4,Bannerghatta Rd Service Node,21,132.5
+W4,Bannerghatta Rd Service Node,22,110.2
+W4,Bannerghatta Rd Service Node,23,155.1
+W4,Bannerghatta Rd Service Node,24,70.2
+W4,Bannerghatta Rd Service Node,25,138.7
+W4,Bannerghatta Rd Service Node,26,111.3
+W4,Bannerghatta Rd Service Node,27,165.1
+W5,Basavanagudi Service Node,0,53
+W5,Basavanagudi Service Node,1,103.1
+W5,Basavanagudi Service Node,2,92.2
+W5,Basavanagudi Service Node,3,119.6
+W5,Basavanagudi Service Node,4,51.6
+W5,Basavanagudi Service Node,5,93.5
+W5,Basavanagudi Service Node,6,90.9
+W5,Basavanagudi Service Node,7,124.4
+W5,Basavanagudi Service Node,8,47.9
+W5,Basavanagudi Service Node,9,102.5
+W5,Basavanagudi Service Node,10,81.9
+W5,Basavanagudi Service Node,11,114.2
+W5,Basavanagudi Service Node,12,52.1
+W5,Basavanagudi Service Node,13,100.3
+W5,Basavanagudi Service Node,14,85.8
+W5,Basavanagudi Service Node,15,121.3
+W5,Basavanagudi Service Node,16,41.1
+W5,Basavanagudi Service Node,17,106.6
+W5,Basavanagudi Service Node,18,84.2
+W5,Basavanagudi Service Node,19,120.2
+W5,Basavanagudi Service Node,20,56.7
+W5,Basavanagudi Service Node,21,98.6
+W5,Basavanagudi Service Node,22,90.7
+W5,Basavanagudi Service Node,23,115
+W5,Basavanagudi Service Node,24,51.3
+W5,Basavanagudi Service Node,25,112.9
+W5,Basavanagudi Service Node,26,92.2
+W5,Basavanagudi Service Node,27,120.4
+W6,Silk Board Jn Service Node,0,61.7
+W6,Silk Board Jn Service Node,1,143.7
+W6,Silk Board Jn Service Node,2,122.3
+W6,Silk Board Jn Service Node,3,161.5
+W6,Silk Board Jn Service Node,4,64.9
+W6,Silk Board Jn Service Node,5,139.6
+W6,Silk Board Jn Service Node,6,120.5
+W6,Silk Board Jn Service Node,7,163.9
+W6,Silk Board Jn Service Node,8,71
+W6,Silk Board Jn Service Node,9,137.7
+W6,Silk Board Jn Service Node,10,111.2
+W6,Silk Board Jn Service Node,11,165.3
+W6,Silk Board Jn Service Node,12,77.3
+W6,Silk Board Jn Service Node,13,138.1
+W6,Silk Board Jn Service Node,14,123
+W6,Silk Board Jn Service Node,15,155.7
+W6,Silk Board Jn Service Node,16,76
+W6,Silk Board Jn Service Node,17,136.6
+W6,Silk Board Jn Service Node,18,113.8
+W6,Silk Board Jn Service Node,19,160.1
+W6,Silk Board Jn Service Node,20,82.2
+W6,Silk Board Jn Service Node,21,144.8
+W6,Silk Board Jn Service Node,22,114.8
+W6,Silk Board Jn Service Node,23,163.3
+W6,Silk Board Jn Service Node,24,73.6
+W6,Silk Board Jn Service Node,25,142.3
+W6,Silk Board Jn Service Node,26,112.2
+W6,Silk Board Jn Service Node,27,166.5
+W7,Banashankari Service Node,0,69.5
+W7,Banashankari Service Node,1,154.3
+W7,Banashankari Service Node,2,131.7
+W7,Banashankari Service Node,3,189.7
+W7,Banashankari Service Node,4,73.6
+W7,Banashankari Service Node,5,154.5
+W7,Banashankari Service Node,6,125.3
+W7,Banashankari Service Node,7,185.2
+W7,Banashankari Service Node,8,85.1
+W7,Banashankari Service Node,9,143.7
+W7,Banashankari Service Node,10,142
+W7,Banashankari Service Node,11,188
+W7,Banashankari Service Node,12,79.9
+W7,Banashankari Service Node,13,162.8
+W7,Banashankari Service Node,14,131
+W7,Banashankari Service Node,15,180.5
+W7,Banashankari Service Node,16,74.2
+W7,Banashankari Service Node,17,157
+W7,Banashankari Service Node,18,134.5
+W7,Banashankari Service Node,19,188.1
+W7,Banashankari Service Node,20,82
+W7,Banashankari Service Node,21,155.9
+W7,Banashankari Service Node,22,128.7
+W7,Banashankari Service Node,23,191.1
+W7,Banashankari Service Node,24,69.9
+W7,Banashankari Service Node,25,164
+W7,Banashankari Service Node,26,128.9
+W7,Banashankari Service Node,27,180.5
+W8,Kengeri Service Node,0,52
+W8,Kengeri Service Node,1,110.5
+W8,Kengeri Service Node,2,90.4
+W8,Kengeri Service Node,3,129.5
+W8,Kengeri Service Node,4,58.3
+W8,Kengeri Service Node,5,107.4
+W8,Kengeri Service Node,6,91.3
+W8,Kengeri Service Node,7,129.7
+W8,Kengeri Service Node,8,59.1
+W8,Kengeri Service Node,9,107.4
+W8,Kengeri Service Node,10,88.1
+W8,Kengeri Service Node,11,125.9
+W8,Kengeri Service Node,12,60.4
+W8,Kengeri Service Node,13,99.7
+W8,Kengeri Service Node,14,94.3
+W8,Kengeri Service Node,15,133.8
+W8,Kengeri Service Node,16,54.8
+W8,Kengeri Service Node,17,109.4
+W8,Kengeri Service Node,18,88.2
+W8,Kengeri Service Node,19,131.3
+W8,Kengeri Service Node,20,55
+W8,Kengeri Service Node,21,112
+W8,Kengeri Service Node,22,90.2
+W8,Kengeri Service Node,23,136.4
+W8,Kengeri Service Node,24,52.9
+W8,Kengeri Service Node,25,112.4
+W8,Kengeri Service Node,26,91.3
+W8,Kengeri Service Node,27,131.9
+W9,Lalbagh Service Node,0,70.3
+W9,Lalbagh Service Node,1,140.3
+W9,Lalbagh Service Node,2,123.1
+W9,Lalbagh Service Node,3,170.8
+W9,Lalbagh Service Node,4,79.6
+W9,Lalbagh Service Node,5,140.1
+W9,Lalbagh Service Node,6,122.9
+W9,Lalbagh Service Node,7,164.1
+W9,Lalbagh Service Node,8,72.2
+W9,Lalbagh Service Node,9,141.4
+W9,Lalbagh Service Node,10,118.8
+W9,Lalbagh Service Node,11,159.4
+W9,Lalbagh Service Node,12,71.3
+W9,Lalbagh Service Node,13,140.9
+W9,Lalbagh Service Node,14,128.9
+W9,Lalbagh Service Node,15,160.4
+W9,Lalbagh Service Node,16,70.1
+W9,Lalbagh Service Node,17,152.6
+W9,Lalbagh Service Node,18,122
+W9,Lalbagh Service Node,19,176.8
+W9,Lalbagh Service Node,20,78.7
+W9,Lalbagh Service Node,21,142
+W9,Lalbagh Service Node,22,121.1
+W9,Lalbagh Service Node,23,164.7
+W9,Lalbagh Service Node,24,71.1
+W9,Lalbagh Service Node,25,146.4
+W9,Lalbagh Service Node,26,116.2
+W9,Lalbagh Service Node,27,172.8
+W10,Koramangala Service Node,0,53.7
+W10,Koramangala Service Node,1,104.5
+W10,Koramangala Service Node,2,93.3
+W10,Koramangala Service Node,3,122.9
+W10,Koramangala Service Node,4,51.9
+W10,Koramangala Service Node,5,106.8
+W10,Koramangala Service Node,6,83
+W10,Koramangala Service Node,7,131.2
+W10,Koramangala Service Node,8,54.7
+W10,Koramangala Service Node,9,103.2
+W10,Koramangala Service Node,10,81.5
+W10,Koramangala Service Node,11,115.6
+W10,Koramangala Service Node,12,51
+W10,Koramangala Service Node,13,106.7
+W10,Koramangala Service Node,14,100.1
+W10,Koramangala Service Node,15,131.1
+W10,Koramangala Service Node,16,58.6
+W10,Koramangala Service Node,17,103.5
+W10,Koramangala Service Node,18,87.7
+W10,Koramangala Service Node,19,120.3
+W10,Koramangala Service Node,20,50.2
+W10,Koramangala Service Node,21,112.5
+W10,Koramangala Service Node,22,87.1
+W10,Koramangala Service Node,23,129.3
+W10,Koramangala Service Node,24,60.2
+W10,Koramangala Service Node,25,108.6
+W10,Koramangala Service Node,26,83.5
+W10,Koramangala Service Node,27,131.7
+W11,Bommanahalli Service Node,0,71
+W11,Bommanahalli Service Node,1,144.6
+W11,Bommanahalli Service Node,2,121.6
+W11,Bommanahalli Service Node,3,166.9
+W11,Bommanahalli Service Node,4,76.3
+W11,Bommanahalli Service Node,5,140.4
+W11,Bommanahalli Service Node,6,126.8
+W11,Bommanahalli Service Node,7,166.4
+W11,Bommanahalli Service Node,8,72.7
+W11,Bommanahalli Service Node,9,147.8
+W11,Bommanahalli Service Node,10,120.7
+W11,Bommanahalli Service Node,11,164.3
+W11,Bommanahalli Service Node,12,75.4
+W11,Bommanahalli Service Node,13,149.7
+W11,Bommanahalli Service Node,14,126.8
+W11,Bommanahalli Service Node,15,173.1
+W11,Bommanahalli Service Node,16,77.4
+W11,Bommanahalli Service Node,17,144.9
+W11,Bommanahalli Service Node,18,124.5
+W11,Bommanahalli Service Node,19,172.6
+W11,Bommanahalli Service Node,20,69.7
+W11,Bommanahalli Service Node,21,153.5
+W11,Bommanahalli Service Node,22,118.4
+W11,Bommanahalli Service Node,23,176
+W11,Bommanahalli Service Node,24,74
+W11,Bommanahalli Service Node,25,143.6
+W11,Bommanahalli Service Node,26,119.4
+W11,Bommanahalli Service Node,27,167.2
+W12,HSR Layout Service Node,0,80.5
+W12,HSR Layout Service Node,1,168.3
+W12,HSR Layout Service Node,2,133.6
+W12,HSR Layout Service Node,3,189.9
+W12,HSR Layout Service Node,4,88.4
+W12,HSR Layout Service Node,5,174.6
+W12,HSR Layout Service Node,6,141.6
+W12,HSR Layout Service Node,7,202.6
+W12,HSR Layout Service Node,8,76.8
+W12,HSR Layout Service Node,9,174.1
+W12,HSR Layout Service Node,10,133.6
+W12,HSR Layout Service Node,11,206.6
+W12,HSR Layout Service Node,12,83.6
+W12,HSR Layout Service Node,13,168.9
+W12,HSR Layout Service Node,14,135.8
+W12,HSR Layout Service Node,15,196.8
+W12,HSR Layout Service Node,16,84.2
+W12,HSR Layout Service Node,17,167.5
+W12,HSR Layout Service Node,18,138.1
+W12,HSR Layout Service Node,19,204.3
+W12,HSR Layout Service Node,20,85.5
+W12,HSR Layout Service Node,21,169
+W12,HSR Layout Service Node,22,138.6
+W12,HSR Layout Service Node,23,193.7
+W12,HSR Layout Service Node,24,83.7
+W12,HSR Layout Service Node,25,162.7
+W12,HSR Layout Service Node,26,142.4
+W12,HSR Layout Service Node,27,193.5
+W13,Majestic (KBS) Service Node,0,66.8
+W13,Majestic (KBS) Service Node,1,147
+W13,Majestic (KBS) Service Node,2,107.5
+W13,Majestic (KBS) Service Node,3,174.3
+W13,Majestic (KBS) Service Node,4,66.2
+W13,Majestic (KBS) Service Node,5,145.5
+W13,Majestic (KBS) Service Node,6,112.8
+W13,Majestic (KBS) Service Node,7,159.5
+W13,Majestic (KBS) Service Node,8,75.7
+W13,Majestic (KBS) Service Node,9,146.7
+W13,Majestic (KBS) Service Node,10,115.3
+W13,Majestic (KBS) Service Node,11,164.7
+W13,Majestic (KBS) Service Node,12,73.2
+W13,Majestic (KBS) Service Node,13,141.6
+W13,Majestic (KBS) Service Node,14,119.5
+W13,Majestic (KBS) Service Node,15,158.6
+W13,Majestic (KBS) Service Node,16,75.2
+W13,Majestic (KBS) Service Node,17,141.4
+W13,Majestic (KBS) Service Node,18,116.1
+W13,Majestic (KBS) Service Node,19,160.1
+W13,Majestic (KBS) Service Node,20,64.3
+W13,Majestic (KBS) Service Node,21,143.7
+W13,Majestic (KBS) Service Node,22,123.2
+W13,Majestic (KBS) Service Node,23,162.4
+W13,Majestic (KBS) Service Node,24,68.3
+W13,Majestic (KBS) Service Node,25,143.6
+W13,Majestic (KBS) Service Node,26,119
+W13,Majestic (KBS) Service Node,27,164.6
+W14,RR Nagar Service Node,0,78.2
+W14,RR Nagar Service Node,1,150.5
+W14,RR Nagar Service Node,2,116.6
+W14,RR Nagar Service Node,3,175.8
+W14,RR Nagar Service Node,4,71.3
+W14,RR Nagar Service Node,5,146.1
+W14,RR Nagar Service Node,6,127.8
+W14,RR Nagar Service Node,7,174.8
+W14,RR Nagar Service Node,8,69.6
+W14,RR Nagar Service Node,9,148
+W14,RR Nagar Service Node,10,119.3
+W14,RR Nagar Service Node,11,164.2
+W14,RR Nagar Service Node,12,72.6
+W14,RR Nagar Service Node,13,152.1
+W14,RR Nagar Service Node,14,111.2
+W14,RR Nagar Service Node,15,174.4
+W14,RR Nagar Service Node,16,81.2
+W14,RR Nagar Service Node,17,145.5
+W14,RR Nagar Service Node,18,122.3
+W14,RR Nagar Service Node,19,163.3
+W14,RR Nagar Service Node,20,67.4
+W14,RR Nagar Service Node,21,149.5
+W14,RR Nagar Service Node,22,124.3
+W14,RR Nagar Service Node,23,167
+W14,RR Nagar Service Node,24,77.5
+W14,RR Nagar Service Node,25,139
+W14,RR Nagar Service Node,26,118.3
+W14,RR Nagar Service Node,27,167.2
+W15,Domlur Service Node,0,75.2
+W15,Domlur Service Node,1,164.6
+W15,Domlur Service Node,2,143.6
+W15,Domlur Service Node,3,193.1
+W15,Domlur Service Node,4,84.4
+W15,Domlur Service Node,5,170.5
+W15,Domlur Service Node,6,141
+W15,Domlur Service Node,7,195
+W15,Domlur Service Node,8,91.8
+W15,Domlur Service Node,9,169.5
+W15,Domlur Service Node,10,129.4
+W15,Domlur Service Node,11,191.8
+W15,Domlur Service Node,12,79
+W15,Domlur Service Node,13,158.6
+W15,Domlur Service Node,14,141.8
+W15,Domlur Service Node,15,199.4
+W15,Domlur Service Node,16,81.5
+W15,Domlur Service Node,17,162.4
+W15,Domlur Service Node,18,138.7
+W15,Domlur Service Node,19,191.8
+W15,Domlur Service Node,20,84
+W15,Domlur Service Node,21,167.4
+W15,Domlur Service Node,22,135
+W15,Domlur Service Node,23,198
+W15,Domlur Service Node,24,91.9
+W15,Domlur Service Node,25,172.5
+W15,Domlur Service Node,26,132.8
+W15,Domlur Service Node,27,192.7
+W16,Indiranagar Service Node,0,63.4
+W16,Indiranagar Service Node,1,119.2
+W16,Indiranagar Service Node,2,108.3
+W16,Indiranagar Service Node,3,156.3
+W16,Indiranagar Service Node,4,59
+W16,Indiranagar Service Node,5,122.7
+W16,Indiranagar Service Node,6,103.4
+W16,Indiranagar Service Node,7,147
+W16,Indiranagar Service Node,8,67
+W16,Indiranagar Service Node,9,118.9
+W16,Indiranagar Service Node,10,102.8
+W16,Indiranagar Service Node,11,144.6
+W16,Indiranagar Service Node,12,63
+W16,Indiranagar Service Node,13,121.7
+W16,Indiranagar Service Node,14,103.8
+W16,Indiranagar Service Node,15,145.6
+W16,Indiranagar Service Node,16,58.7
+W16,Indiranagar Service Node,17,121.9
+W16,Indiranagar Service Node,18,109.6
+W16,Indiranagar Service Node,19,145.4
+W16,Indiranagar Service Node,20,56.8
+W16,Indiranagar Service Node,21,116.6
+W16,Indiranagar Service Node,22,106.6
+W16,Indiranagar Service Node,23,152.3
+W16,Indiranagar Service Node,24,61.8
+W16,Indiranagar Service Node,25,133.7
+W16,Indiranagar Service Node,26,94.1
+W16,Indiranagar Service Node,27,141.4
+W17,Electronic City Service Node,0,75.6
+W17,Electronic City Service Node,1,149.2
+W17,Electronic City Service Node,2,124.5
+W17,Electronic City Service Node,3,181
+W17,Electronic City Service Node,4,79.8
+W17,Electronic City Service Node,5,154.3
+W17,Electronic City Service Node,6,131.8
+W17,Electronic City Service Node,7,177.2
+W17,Electronic City Service Node,8,69.6
+W17,Electronic City Service Node,9,152.4
+W17,Electronic City Service Node,10,138.6
+W17,Electronic City Service Node,11,175.8
+W17,Electronic City Service Node,12,80.2
+W17,Electronic City Service Node,13,156.5
+W17,Electronic City Service Node,14,131.5
+W17,Electronic City Service Node,15,176.3
+W17,Electronic City Service Node,16,78.1
+W17,Electronic City Service Node,17,148.6
+W17,Electronic City Service Node,18,124.5
+W17,Electronic City Service Node,19,178.1
+W17,Electronic City Service Node,20,75.8
+W17,Electronic City Service Node,21,147.2
+W17,Electronic City Service Node,22,120.8
+W17,Electronic City Service Node,23,183.4
+W17,Electronic City Service Node,24,79.5
+W17,Electronic City Service Node,25,152.7
+W17,Electronic City Service Node,26,123.5
+W17,Electronic City Service Node,27,178.4
+W18,Jayanagar Service Node,0,52
+W18,Jayanagar Service Node,1,118.9
+W18,Jayanagar Service Node,2,93.7
+W18,Jayanagar Service Node,3,131.6
+W18,Jayanagar Service Node,4,50.1
+W18,Jayanagar Service Node,5,108.2
+W18,Jayanagar Service Node,6,91.1
+W18,Jayanagar Service Node,7,127.8
+W18,Jayanagar Service Node,8,58.4
+W18,Jayanagar Service Node,9,108
+W18,Jayanagar Service Node,10,83.5
+W18,Jayanagar Service Node,11,130.2
+W18,Jayanagar Service Node,12,47.7
+W18,Jayanagar Service Node,13,109.8
+W18,Jayanagar Service Node,14,93.1
+W18,Jayanagar Service Node,15,127.7
+W18,Jayanagar Service Node,16,49.2
+W18,Jayanagar Service Node,17,110.5
+W18,Jayanagar Service Node,18,97
+W18,Jayanagar Service Node,19,130.6
+W18,Jayanagar Service Node,20,60.9
+W18,Jayanagar Service Node,21,109.6
+W18,Jayanagar Service Node,22,95.3
+W18,Jayanagar Service Node,23,135.7
+W18,Jayanagar Service Node,24,50
+W18,Jayanagar Service Node,25,114.7
+W18,Jayanagar Service Node,26,84
+W18,Jayanagar Service Node,27,125.2
+W19,Bellandur Service Node,0,81.3
+W19,Bellandur Service Node,1,162.6
+W19,Bellandur Service Node,2,137
+W19,Bellandur Service Node,3,189.6
+W19,Bellandur Service Node,4,79.6
+W19,Bellandur Service Node,5,160.8
+W19,Bellandur Service Node,6,135.1
+W19,Bellandur Service Node,7,183.1
+W19,Bellandur Service Node,8,78.4
+W19,Bellandur Service Node,9,152.7
+W19,Bellandur Service Node,10,139.1
+W19,Bellandur Service Node,11,191.1
+W19,Bellandur Service Node,12,84.9
+W19,Bellandur Service Node,13,160.4
+W19,Bellandur Service Node,14,133.8
+W19,Bellandur Service Node,15,185.5
+W19,Bellandur Service Node,16,73.1
+W19,Bellandur Service Node,17,167.6
+W19,Bellandur Service Node,18,140.1
+W19,Bellandur Service Node,19,186.9
+W19,Bellandur Service Node,20,84.3
+W19,Bellandur Service Node,21,152.8
+W19,Bellandur Service Node,22,137.5
+W19,Bellandur Service Node,23,190
+W19,Bellandur Service Node,24,82.2
+W19,Bellandur Service Node,25,160.2
+W19,Bellandur Service Node,26,134.2
+W19,Bellandur Service Node,27,188.7
+W20,MG Road Service Node,0,64.7
+W20,MG Road Service Node,1,131.1
+W20,MG Road Service Node,2,101.4
+W20,MG Road Service Node,3,143.9
+W20,MG Road Service Node,4,62.6
+W20,MG Road Service Node,5,129.5
+W20,MG Road Service Node,6,105.5
+W20,MG Road Service Node,7,140
+W20,MG Road Service Node,8,67.3
+W20,MG Road Service Node,9,115
+W20,MG Road Service Node,10,103
+W20,MG Road Service Node,11,144
+W20,MG Road Service Node,12,67.5
+W20,MG Road Service Node,13,116.6
+W20,MG Road Service Node,14,97.3
+W20,MG Road Service Node,15,139.1
+W20,MG Road Service Node,16,63.8
+W20,MG Road Service Node,17,130.1
+W20,MG Road Service Node,18,108.5
+W20,MG Road Service Node,19,146
+W20,MG Road Service Node,20,55.5
+W20,MG Road Service Node,21,122.2
+W20,MG Road Service Node,22,109.3
+W20,MG Road Service Node,23,154.3
+W20,MG Road Service Node,24,65.3
+W20,MG Road Service Node,25,132.5
+W20,MG Road Service Node,26,104.8
+W20,MG Road Service Node,27,142.9
+W21,Sarjapur Rd Service Node,0,77.4
+W21,Sarjapur Rd Service Node,1,156.9
+W21,Sarjapur Rd Service Node,2,123.2
+W21,Sarjapur Rd Service Node,3,177
+W21,Sarjapur Rd Service Node,4,78.4
+W21,Sarjapur Rd Service Node,5,155.7
+W21,Sarjapur Rd Service Node,6,130
+W21,Sarjapur Rd Service Node,7,185.1
+W21,Sarjapur Rd Service Node,8,72.3
+W21,Sarjapur Rd Service Node,9,160.2
+W21,Sarjapur Rd Service Node,10,126.1
+W21,Sarjapur Rd Service Node,11,187.6
+W21,Sarjapur Rd Service Node,12,72.8
+W21,Sarjapur Rd Service Node,13,159
+W21,Sarjapur Rd Service Node,14,127.8
+W21,Sarjapur Rd Service Node,15,183.8
+W21,Sarjapur Rd Service Node,16,92.6
+W21,Sarjapur Rd Service Node,17,155.6
+W21,Sarjapur Rd Service Node,18,130.3
+W21,Sarjapur Rd Service Node,19,182.5
+W21,Sarjapur Rd Service Node,20,76.1
+W21,Sarjapur Rd Service Node,21,161.8
+W21,Sarjapur Rd Service Node,22,130.3
+W21,Sarjapur Rd Service Node,23,175.1
+W21,Sarjapur Rd Service Node,24,80.9
+W21,Sarjapur Rd Service Node,25,157.4
+W21,Sarjapur Rd Service Node,26,123.4
+W21,Sarjapur Rd Service Node,27,183.1
+W22,Varthur Service Node,0,77.9
+W22,Varthur Service Node,1,148.6
+W22,Varthur Service Node,2,125
+W22,Varthur Service Node,3,173.9
+W22,Varthur Service Node,4,72.6
+W22,Varthur Service Node,5,151.2
+W22,Varthur Service Node,6,129.4
+W22,Varthur Service Node,7,184.2
+W22,Varthur Service Node,8,65.6
+W22,Varthur Service Node,9,157.7
+W22,Varthur Service Node,10,130.4
+W22,Varthur Service Node,11,174.1
+W22,Varthur Service Node,12,72.9
+W22,Varthur Service Node,13,150.8
+W22,Varthur Service Node,14,132.7
+W22,Varthur Service Node,15,177.5
+W22,Varthur Service Node,16,66.8
+W22,Varthur Service Node,17,146.2
+W22,Varthur Service Node,18,135.6
+W22,Varthur Service Node,19,177.1
+W22,Varthur Service Node,20,78.7
+W22,Varthur Service Node,21,157.9
+W22,Varthur Service Node,22,129
+W22,Varthur Service Node,23,182.3
+W22,Varthur Service Node,24,66.7
+W22,Varthur Service Node,25,149.2
+W22,Varthur Service Node,26,132.8
+W22,Varthur Service Node,27,177.9
+W23,Ulsoor Service Node,0,70.4
+W23,Ulsoor Service Node,1,131.5
+W23,Ulsoor Service Node,2,117.1
+W23,Ulsoor Service Node,3,153.9
+W23,Ulsoor Service Node,4,76.6
+W23,Ulsoor Service Node,5,131.8
+W23,Ulsoor Service Node,6,119.8
+W23,Ulsoor Service Node,7,166.8
+W23,Ulsoor Service Node,8,67.8
+W23,Ulsoor Service Node,9,136.4
+W23,Ulsoor Service Node,10,112.2
+W23,Ulsoor Service Node,11,159.2
+W23,Ulsoor Service Node,12,65.1
+W23,Ulsoor Service Node,13,145.5
+W23,Ulsoor Service Node,14,118.5
+W23,Ulsoor Service Node,15,160.6
+W23,Ulsoor Service Node,16,67.6
+W23,Ulsoor Service Node,17,142.1
+W23,Ulsoor Service Node,18,116.4
+W23,Ulsoor Service Node,19,162.6
+W23,Ulsoor Service Node,20,66.5
+W23,Ulsoor Service Node,21,135.2
+W23,Ulsoor Service Node,22,117.6
+W23,Ulsoor Service Node,23,148
+W23,Ulsoor Service Node,24,68.6
+W23,Ulsoor Service Node,25,138.9
+W23,Ulsoor Service Node,26,113.1
+W23,Ulsoor Service Node,27,149.1
+W24,Marathahalli Service Node,0,62
+W24,Marathahalli Service Node,1,131.5
+W24,Marathahalli Service Node,2,102.5
+W24,Marathahalli Service Node,3,142.1
+W24,Marathahalli Service Node,4,63.6
+W24,Marathahalli Service Node,5,133.2
+W24,Marathahalli Service Node,6,111.7
+W24,Marathahalli Service Node,7,144.1
+W24,Marathahalli Service Node,8,69.3
+W24,Marathahalli Service Node,9,129.1
+W24,Marathahalli Service Node,10,108.2
+W24,Marathahalli Service Node,11,146.8
+W24,Marathahalli Service Node,12,67.5
+W24,Marathahalli Service Node,13,126.8
+W24,Marathahalli Service Node,14,101.7
+W24,Marathahalli Service Node,15,145.3
+W24,Marathahalli Service Node,16,62.6
+W24,Marathahalli Service Node,17,128.1
+W24,Marathahalli Service Node,18,103.8
+W24,Marathahalli Service Node,19,155.7
+W24,Marathahalli Service Node,20,61
+W24,Marathahalli Service Node,21,125.2
+W24,Marathahalli Service Node,22,100.8
+W24,Marathahalli Service Node,23,140.2
+W24,Marathahalli Service Node,24,55.1
+W24,Marathahalli Service Node,25,124.4
+W24,Marathahalli Service Node,26,105.7
+W24,Marathahalli Service Node,27,154.4

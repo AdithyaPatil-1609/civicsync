@@ -1,0 +1,27 @@
+id,name,short,tier,voltage,lat,lng,capacity_mw,import_mw,serves
+SS_SOMANAHALLI,Somanahalli 400/220 kV,Somanahalli,transmission,400/220 kV,12.866,77.54,820,800,
+SS_HOODY,Hoody 400/220 kV,Hoody,transmission,400/220 kV,12.99,77.716,700,650,
+SS_PEENYA,Peenya 220/66 kV,Peenya,transmission,220/66 kV,13.034,77.512,340,300,
+SS_HEBBAL,Hebbal 220/66 kV,Hebbal,transmission,220/66 kV,13.046,77.59,320,0,
+SS_YLK,Yelahanka 220/66 kV,Yelahanka,transmission,220/66 kV,13.105,77.585,260,200,
+SS_HSR,HSR Layout 220/66 kV,HSR Layout,transmission,220/66 kV,12.908,77.642,320,0,
+SS_ECITY,Electronic City 220/66 kV,Electronic City,transmission,220/66 kV,12.851,77.668,280,0,
+SS_SUBRAMANYAPURA,Subramanyapura 220/66 kV,Subramanyapura,transmission,220/66 kV,12.895,77.545,280,0,
+DS_majestic,Anand Rao Circle 66/11 kV,Anand Rao Circle,distribution,66/11 kV,12.9806,77.57152,180,,majestic malleshwaram rajajinagar lalbagh
+DS_kadugodi,Kadugodi 66/11 kV,Kadugodi,distribution,66/11 kV,12.9859,77.757,90,,whitefield kadugodi
+DS_electronic_city,Electronic City 66/11 kV,Electronic City,distribution,66/11 kV,12.8477,77.6622,50,,electronic_city
+DS_yelahanka,Yelahanka 66/11 kV,Yelahanka,distribution,66/11 kV,13.1032,77.5983,30,,yelahanka
+DS_kengeri,Kengeri 66/11 kV,Kengeri,distribution,66/11 kV,12.9106,77.487,30,,kengeri
+DS_banaswadi,Banaswadi 66/11 kV,Banaswadi,distribution,66/11 kV,13.02717,77.64567,135,,banaswadi kalyan_nagar hennur
+DS_bellandur,Bellandur 66/11 kV,Bellandur,distribution,66/11 kV,12.91837,77.67187,145,,hsr bellandur sarjapur
+DS_kanakapura,Kanakapura Rd 66/11 kV,Kanakapura Rd,distribution,66/11 kV,12.8825,77.562,70,,kanakapura
+DS_peenya,Peenya Industrial 66/11 kV,Peenya Industrial,distribution,66/11 kV,13.0354,77.54157,100,,jalahalli peenya yeshwanthpur
+DS_btm,BTM Layout 66/11 kV,BTM Layout,distribution,66/11 kV,12.91619,77.61023,290,,koramangala silk_board btm jayanagar jp_nagar bannerghatta bommanahalli
+DS_varthur,Varthur 66/11 kV,Varthur,distribution,66/11 kV,12.9431,77.749,45,,varthur
+DS_nagarbhavi,Nagarbhavi 66/11 kV,Nagarbhavi,distribution,66/11 kV,12.965,77.522,85,,vijayanagar nagarbhavi
+DS_hebbal,Hebbal 66/11 kV,Hebbal,distribution,66/11 kV,13.0309,77.598,95,,hebbal rt_nagar
+DS_domlur,Domlur 66/11 kV,Domlur,distribution,66/11 kV,12.9689,77.64195,55,,indiranagar domlur
+DS_banashankari,Banashankari 66/11 kV,Banashankari,distribution,66/11 kV,12.93413,77.54743,170,,rr_nagar banashankari basavanagudi
+DS_kr_puram,KR Puram 66/11 kV,KR Puram,distribution,66/11 kV,13.0005,77.694,60,,mahadevapura kr_puram
+DS_marathahalli,Marathahalli 66/11 kV,Marathahalli,distribution,66/11 kV,12.9594,77.7031,65,,marathahalli
+DS_shivajinagar,Shivajinagar 66/11 kV,Shivajinagar,distribution,66/11 kV,12.98327,77.612,135,,mg_road shivajinagar ulsoor

@@ -1,0 +1,81 @@
+id,from,to,distance_m,duration_s,from_name,to_name,segment_count,segment_ids
+majestic__malleshwaram,majestic,malleshwaram,2695,204,Majestic (KBS),Malleshwaram,10,R1 R2 R3 R4 R5 R6 R7 R8 R9 R10
+majestic__rajajinagar,majestic,rajajinagar,3580,286,Majestic (KBS),Rajajinagar,6,R11 R12 R13 R14 R15 R16
+lalbagh__majestic,lalbagh,majestic,5732,404,Lalbagh,Majestic (KBS),12,R17 R18 R19 R20 R21 R22 R23 R24 R25 R26 R27 R28
+mg_road__shivajinagar,mg_road,shivajinagar,1659,188,MG Road,Shivajinagar,5,R29 R30 R31 R32 R33
+mg_road__ulsoor,mg_road,ulsoor,3452,304,MG Road,Ulsoor,6,R34 R35 R36 R37 R38 R39
+lalbagh__mg_road,lalbagh,mg_road,6118,494,Lalbagh,MG Road,12,R40 R41 R42 R43 R44 R45 R46 R47 R48 R49 R50 R51
+shivajinagar__ulsoor,shivajinagar,ulsoor,3095,319,Shivajinagar,Ulsoor,9,R52 R53 R54 R55 R56 R57 R58 R59 R60
+majestic__shivajinagar,majestic,shivajinagar,5232,410,Majestic (KBS),Shivajinagar,11,R61 R62 R63 R64 R65 R66 R67 R68 R69 R70 R71
+indiranagar__ulsoor,indiranagar,ulsoor,4390,309,Indiranagar,Ulsoor,6,R72 R73 R74 R75 R76 R77
+domlur__indiranagar,domlur,indiranagar,1982,208,Domlur,Indiranagar,4,R78 R79 R80 R81
+indiranagar__mg_road,indiranagar,mg_road,5751,443,Indiranagar,MG Road,10,R82 R83 R84 R85 R86 R87 R88 R89 R90 R91
+domlur__ulsoor,domlur,ulsoor,3925,339,Domlur,Ulsoor,3,R92 R93 R94
+domlur__koramangala,domlur,koramangala,4348,534,Domlur,Koramangala,3,R95 R96 R97
+koramangala__silk_board,koramangala,silk_board,3659,355,Koramangala,Silk Board Jn,10,R98 R99 R100 R101 R102 R103 R104 R105 R106 R107
+btm__koramangala,btm,koramangala,6080,651,BTM Layout,Koramangala,12,R108 R109 R110 R111 R112 R113 R114 R115 R116 R117 R118 R119
+btm__silk_board,btm,silk_board,1681,190,BTM Layout,Silk Board Jn,4,R120 R121 R122 R123
+bommanahalli__silk_board,bommanahalli,silk_board,5007,474,Bommanahalli,Silk Board Jn,12,R124 R125 R126 R127 R128 R129 R130 R131 R132 R133 R134 R135
+bannerghatta__btm,bannerghatta,btm,7390,613,Bannerghatta Rd,BTM Layout,5,R136 R137 R138 R139 R140
+bommanahalli__hsr,bommanahalli,hsr,4343,434,Bommanahalli,HSR Layout,8,R141 R142 R143 R144 R145 R146 R147 R148
+hsr__silk_board,hsr,silk_board,4599,451,HSR Layout,Silk Board Jn,10,R149 R150 R151 R152 R153 R154 R155 R156 R157 R158
+bellandur__hsr,bellandur,hsr,5075,419,Bellandur,HSR Layout,4,R159 R160 R161 R162
+bellandur__sarjapur,bellandur,sarjapur,3557,380,Bellandur,Sarjapur Rd,6,R163 R164 R165 R166 R167 R168
+bellandur__marathahalli,bellandur,marathahalli,5431,463,Bellandur,Marathahalli,8,R169 R170 R171 R172 R173 R174 R175 R176
+mahadevapura__marathahalli,mahadevapura,marathahalli,4910,459,Mahadevapura,Marathahalli,9,R177 R178 R179 R180 R181 R182 R183 R184 R185
+marathahalli__varthur,marathahalli,varthur,7790,446,Marathahalli,Varthur,7,R186 R187 R188 R189 R190 R191 R192
+kadugodi__whitefield,kadugodi,whitefield,4560,302,Kadugodi,Whitefield,7,R193 R194 R195 R196 R197 R198 R199
+varthur__whitefield,varthur,whitefield,3466,212,Varthur,Whitefield,2,R200 R201
+marathahalli__whitefield,marathahalli,whitefield,7407,428,Marathahalli,Whitefield,5,R202 R203 R204 R205 R206
+kadugodi__varthur,kadugodi,varthur,7986,498,Kadugodi,Varthur,10,R207 R208 R209 R210 R211 R212 R213 R214 R215 R216
+kadugodi__kr_puram,kadugodi,kr_puram,8596,741,Kadugodi,KR Puram,14,R217 R218 R219 R220 R221 R222 R223 R224 R225 R226 R227 R228 R229 R230
+kr_puram__mahadevapura,kr_puram,mahadevapura,4668,402,KR Puram,Mahadevapura,9,R231 R232 R233 R234 R235 R236 R237 R238 R239
+banaswadi__mahadevapura,banaswadi,mahadevapura,6485,533,Banaswadi,Mahadevapura,7,R240 R241 R242 R243 R244 R245 R246
+banaswadi__kr_puram,banaswadi,kr_puram,6729,458,Banaswadi,KR Puram,9,R247 R248 R249 R250 R251 R252 R253 R254 R255
+kr_puram__marathahalli,kr_puram,marathahalli,11315,754,KR Puram,Marathahalli,10,R256 R257 R258 R259 R260 R261 R262 R263 R264 R265
+banaswadi__kalyan_nagar,banaswadi,kalyan_nagar,2406,225,Banaswadi,Kalyan Nagar,7,R266 R267 R268 R269 R270 R271 R272
+banaswadi__hennur,banaswadi,hennur,4841,416,Banaswadi,Hennur,12,R273 R274 R275 R276 R277 R278 R279 R280 R281 R282 R283 R284
+hennur__kalyan_nagar,hennur,kalyan_nagar,2327,229,Hennur,Kalyan Nagar,7,R285 R286 R287 R288 R289 R290 R291
+hebbal__kalyan_nagar,hebbal,kalyan_nagar,6590,604,Hebbal,Kalyan Nagar,13,R292 R293 R294 R295 R296 R297 R298 R299 R300 R301 R302 R303 R304
+hebbal__hennur,hebbal,hennur,6711,567,Hebbal,Hennur,15,R305 R306 R307 R308 R309 R310 R311 R312 R313 R314 R315 R316 R317 R318 R319
+hebbal__rt_nagar,hebbal,rt_nagar,2500,288,Hebbal,RT Nagar,8,R320 R321 R322 R323 R324 R325 R326 R327
+malleshwaram__rt_nagar,malleshwaram,rt_nagar,6893,556,Malleshwaram,RT Nagar,20,R328 R329 R330 R331 R332 R333 R334 R335 R336 R337 R338 R339 R340 R341 R342 R343 R344 R345 R346 R347
+rt_nagar__shivajinagar,rt_nagar,shivajinagar,4970,426,RT Nagar,Shivajinagar,8,R348 R349 R350 R351 R352 R353 R354 R355
+hebbal__yelahanka,hebbal,yelahanka,9365,702,Hebbal,Yelahanka,11,R356 R357 R358 R359 R360 R361 R362 R363 R364 R365 R366
+jalahalli__yelahanka,jalahalli,yelahanka,12045,826,Jalahalli,Yelahanka,8,R367 R368 R369 R370 R371 R372 R373 R374
+hennur__yelahanka,hennur,yelahanka,14194,915,Hennur,Yelahanka,11,R375 R376 R377 R378 R379 R380 R381 R382 R383 R384 R385
+jalahalli__yeshwanthpur,jalahalli,yeshwanthpur,5171,486,Jalahalli,Yeshwanthpur,6,R386 R387 R388 R389 R390 R391
+jalahalli__peenya,jalahalli,peenya,5247,495,Jalahalli,Peenya Industrial,10,R392 R393 R394 R395 R396 R397 R398 R399 R400 R401
+hebbal__jalahalli,hebbal,jalahalli,7319,634,Hebbal,Jalahalli,10,R402 R403 R404 R405 R406 R407 R408 R409 R410 R411
+peenya__yeshwanthpur,peenya,yeshwanthpur,4485,383,Peenya Industrial,Yeshwanthpur,5,R412 R413 R414 R415 R416
+peenya__rajajinagar,peenya,rajajinagar,7035,614,Peenya Industrial,Rajajinagar,12,R417 R418 R419 R420 R421 R422 R423 R424 R425 R426 R427 R428
+rajajinagar__yeshwanthpur,rajajinagar,yeshwanthpur,5828,430,Rajajinagar,Yeshwanthpur,10,R429 R430 R431 R432 R433 R434 R435 R436 R437 R438
+malleshwaram__rajajinagar,malleshwaram,rajajinagar,2318,219,Malleshwaram,Rajajinagar,8,R439 R440 R441 R442 R443 R444 R445 R446
+malleshwaram__yeshwanthpur,malleshwaram,yeshwanthpur,5933,450,Malleshwaram,Yeshwanthpur,9,R447 R448 R449 R450 R451 R452 R453 R454 R455
+rajajinagar__vijayanagar,rajajinagar,vijayanagar,4565,359,Rajajinagar,Vijayanagar,5,R456 R457 R458 R459 R460
+nagarbhavi__vijayanagar,nagarbhavi,vijayanagar,3314,289,Nagarbhavi,Vijayanagar,10,R461 R462 R463 R464 R465 R466 R467 R468 R469 R470
+rr_nagar__vijayanagar,rr_nagar,vijayanagar,6008,388,RR Nagar,Vijayanagar,13,R471 R472 R473 R474 R475 R476 R477 R478 R479 R480 R481 R482 R483
+nagarbhavi__rr_nagar,nagarbhavi,rr_nagar,5965,435,Nagarbhavi,RR Nagar,10,R484 R485 R486 R487 R488 R489 R490 R491 R492 R493
+banashankari__nagarbhavi,banashankari,nagarbhavi,6369,513,Banashankari,Nagarbhavi,8,R494 R495 R496 R497 R498 R499 R500 R501
+banashankari__rr_nagar,banashankari,rr_nagar,6072,502,Banashankari,RR Nagar,8,R502 R503 R504 R505 R506 R507 R508 R509
+kengeri__rr_nagar,kengeri,rr_nagar,6221,457,Kengeri,RR Nagar,4,R510 R511 R512 R513
+kengeri__nagarbhavi,kengeri,nagarbhavi,8185,582,Kengeri,Nagarbhavi,9,R514 R515 R516 R517 R518 R519 R520 R521 R522
+banashankari__kengeri,banashankari,kengeri,8964,714,Banashankari,Kengeri,6,R523 R524 R525 R526 R527 R528
+banashankari__basavanagudi,banashankari,basavanagudi,4726,450,Banashankari,Basavanagudi,12,R529 R530 R531 R532 R533 R534 R535 R536 R537 R538 R539 R540
+banashankari__jayanagar,banashankari,jayanagar,5636,499,Banashankari,Jayanagar,14,R541 R542 R543 R544 R545 R546 R547 R548 R549 R550 R551 R552 R553 R554
+basavanagudi__lalbagh,basavanagudi,lalbagh,2434,253,Basavanagudi,Lalbagh,8,R555 R556 R557 R558 R559 R560 R561 R562
+basavanagudi__jayanagar,basavanagudi,jayanagar,3164,239,Basavanagudi,Jayanagar,6,R563 R564 R565 R566 R567 R568
+jayanagar__lalbagh,jayanagar,lalbagh,3855,358,Jayanagar,Lalbagh,6,R569 R570 R571 R572 R573 R574
+jayanagar__jp_nagar,jayanagar,jp_nagar,3158,285,Jayanagar,JP Nagar,8,R575 R576 R577 R578 R579 R580 R581 R582
+bannerghatta__jp_nagar,bannerghatta,jp_nagar,3324,257,Bannerghatta Rd,JP Nagar,3,R583 R584 R585
+btm__jp_nagar,btm,jp_nagar,9322,798,BTM Layout,JP Nagar,13,R586 R587 R588 R589 R590 R591 R592 R593 R594 R595 R596 R597 R598
+bannerghatta__bommanahalli,bannerghatta,bommanahalli,4633,484,Bannerghatta Rd,Bommanahalli,13,R599 R600 R601 R602 R603 R604 R605 R606 R607 R608 R609 R610 R611
+bommanahalli__btm,bommanahalli,btm,9617,873,Bommanahalli,BTM Layout,10,R612 R613 R614 R615 R616 R617 R618 R619 R620 R621
+bommanahalli__electronic_city,bommanahalli,electronic_city,8742,704,Bommanahalli,Electronic City,9,R622 R623 R624 R625 R626 R627 R628 R629 R630
+electronic_city__hsr,electronic_city,hsr,9995,828,Electronic City,HSR Layout,12,R631 R632 R633 R634 R635 R636 R637 R638 R639 R640 R641 R642
+electronic_city__sarjapur,electronic_city,sarjapur,14257,1018,Electronic City,Sarjapur Rd,17,R643 R644 R645 R646 R647 R648 R649 R650 R651 R652 R653 R654 R655 R656 R657 R658 R659
+hsr__sarjapur,hsr,sarjapur,6253,516,HSR Layout,Sarjapur Rd,6,R660 R661 R662 R663 R664 R665
+marathahalli__sarjapur,marathahalli,sarjapur,8686,753,Marathahalli,Sarjapur Rd,14,R666 R667 R668 R669 R670 R671 R672 R673 R674 R675 R676 R677 R678 R679
+jp_nagar__kanakapura,jp_nagar,kanakapura,5488,398,JP Nagar,Kanakapura Rd,6,R680 R681 R682 R683 R684 R685
+bannerghatta__kanakapura,bannerghatta,kanakapura,5895,543,Bannerghatta Rd,Kanakapura Rd,12,R686 R687 R688 R689 R690 R691 R692 R693 R694 R695 R696 R697
+banashankari__kanakapura,banashankari,kanakapura,8478,609,Banashankari,Kanakapura Rd,11,R698 R699 R700 R701 R702 R703 R704 R705 R706 R707 R708

@@ -1,0 +1,43 @@
+id,name,lat,lng,floodProne,roadStress
+majestic,Majestic (KBS),12.9767,77.5713,0.6,0.5
+mg_road,MG Road,12.9756,77.605,0.1,0.2
+shivajinagar,Shivajinagar,12.9857,77.605,0.5,0.5
+ulsoor,Ulsoor,12.981,77.62,0.1,0.3
+indiranagar,Indiranagar,12.9719,77.6412,0.1,0.3
+domlur,Domlur,12.9609,77.6387,0.1,0.35
+koramangala,Koramangala,12.9352,77.6245,0.55,0.45
+silk_board,Silk Board Jn,12.9177,77.6233,0.9,0.8
+btm,BTM Layout,12.9166,77.6101,0.4,0.55
+hsr,HSR Layout,12.9116,77.6474,0.6,0.5
+bellandur,Bellandur,12.926,77.6762,0.95,0.85
+marathahalli,Marathahalli,12.9569,77.7011,0.5,0.7
+whitefield,Whitefield,12.9698,77.75,0.3,0.75
+varthur,Varthur,12.9406,77.747,0.7,0.8
+kadugodi,Kadugodi,12.997,77.76,0.1,0.6
+mahadevapura,Mahadevapura,12.991,77.688,0.65,0.7
+kr_puram,KR Puram,13.005,77.696,0.8,0.8
+banaswadi,Banaswadi,13.014,77.651,0.1,0.5
+kalyan_nagar,Kalyan Nagar,13.025,77.64,0.1,0.45
+hennur,Hennur,13.035,77.64,0.6,0.75
+hebbal,Hebbal,13.0358,77.597,0.7,0.4
+rt_nagar,RT Nagar,13.021,77.595,0.1,0.35
+yelahanka,Yelahanka,13.1007,77.5963,0.1,0.45
+jalahalli,Jalahalli,13.045,77.548,0.1,0.4
+peenya,Peenya Industrial,13.03,77.52,0.3,0.85
+yeshwanthpur,Yeshwanthpur,13.0237,77.5507,0.35,0.55
+malleshwaram,Malleshwaram,12.995,77.57,0.1,0.25
+rajajinagar,Rajajinagar,12.99,77.552,0.1,0.3
+vijayanagar,Vijayanagar,12.965,77.53,0.1,0.4
+nagarbhavi,Nagarbhavi,12.96,77.51,0.1,0.55
+rr_nagar,RR Nagar,12.9274,77.5155,0.1,0.6
+kengeri,Kengeri,12.9081,77.485,0.1,0.6
+banashankari,Banashankari,12.9255,77.5468,0.1,0.4
+basavanagudi,Basavanagudi,12.942,77.574,0.1,0.25
+lalbagh,Lalbagh,12.9507,77.5848,0.1,0.2
+jayanagar,Jayanagar,12.925,77.583,0.3,0.3
+jp_nagar,JP Nagar,12.9063,77.5857,0.1,0.4
+bannerghatta,Bannerghatta Rd,12.895,77.601,0.35,0.65
+bommanahalli,Bommanahalli,12.9,77.63,0.55,0.7
+electronic_city,Electronic City,12.8452,77.6602,0.4,0.6
+sarjapur,Sarjapur Rd,12.91,77.686,0.6,0.85
+kanakapura,Kanakapura Rd,12.88,77.56,0.1,0.5

@@ -1,0 +1,25 @@
+id,from,to,capacity_mld,diameter_mm,material,age_years,length_m,leak_events_30d,health,status
+P0-1,W0,W1,53.1,450,HDPE,6,7278,16,5,burst
+P1-2,W1,W2,84.2,600,Ductile iron,17,6225,16,5,burst
+P2-3,W2,W3,78.5,450,Cast iron,41,5893,15,5,at_risk
+P1-4,W1,W4,82.1,600,Cast iron,32,8568,16,5,burst
+P2-5,W2,W5,86,600,Cast iron,46,6408,0,69,ok
+P2-6,W2,W6,137,900,Cast iron,47,7081,0,76,ok
+P1-7,W1,W7,149.1,900,HDPE,5,8235,0,73,burst
+P0-8,W0,W8,123.6,900,Cast iron,35,8115,0,53,burst
+P5-9,W5,W9,95.4,600,Cast iron,48,2434,0,75,ok
+P3-10,W3,W10,86.4,600,Cast iron,33,6080,0,79,ok
+P3-11,W3,W11,72.2,450,HDPE,14,4216,0,97,ok
+P6-12,W6,W12,80.6,600,Cast iron,41,3088,0,77,ok
+P5-13,W5,W13,137.4,900,Cast iron,44,6172,0,74,ok
+P7-14,W7,W14,61.5,450,Ductile iron,17,6072,0,91,ok
+P6-15,W6,W15,115.9,600,Cast iron,38,8041,0,71,ok
+P12-16,W12,W16,55.4,450,Cast iron,36,10929,0,73,ok
+P12-17,W12,W17,127.2,900,Cast iron,45,9955,0,75,ok
+P1-18,W1,W18,138.9,900,HDPE,7,7042,0,74,burst
+P11-19,W11,W19,105.5,600,HDPE,14,8905,0,90,ok
+P16-20,W16,W20,53.7,450,Ductile iron,26,5751,0,90,ok
+P11-21,W11,W21,108.5,600,Cast iron,45,10434,0,76,ok
+P21-22,W21,W22,114.4,600,Cast iron,34,10345,0,84,ok
+P15-23,W15,W23,84.5,600,Ductile iron,16,3925,0,89,ok
+P19-24,W19,W24,71.3,450,Cast iron,36,5431,0,77,ok

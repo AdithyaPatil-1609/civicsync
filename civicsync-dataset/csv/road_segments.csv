@@ -1,0 +1,709 @@
+id,name,corridor,length_m,freeflow_s,condition,band,potholes,flood_risk,traffic_index,start_lat,start_lng,end_lat,end_lng,points
+R1,Gubbi Thotadappa Road,majestic__malleshwaram,152,11,67,fair,0,0.52,0.62,12.97666,77.57098,12.97529,77.57091,3
+R2,Gubbi Thotadappa Road,majestic__malleshwaram,528,35,55,fair,1,0.53,0.68,12.97529,77.57091,12.97995,77.571,5
+R3,Local road,majestic__malleshwaram,141,11,60,fair,0,0.32,0.62,12.98009,77.57122,12.98037,77.57249,2
+R4,Local road,majestic__malleshwaram,280,34,64,fair,1,0.36,0.52,12.98037,77.57249,12.98286,77.57284,2
+R5,Dhanvanthari Road,majestic__malleshwaram,257,20,65,fair,1,0.49,0.4,12.98286,77.57284,12.98509,77.57222,2
+R6,Railway Platform Road,majestic__malleshwaram,623,35,57,fair,2,0.56,0.73,12.98509,77.57222,12.9906,77.57167,5
+R7,Sampige Road,majestic__malleshwaram,204,12,86,good,0,0.39,0.5,12.9906,77.57167,12.99244,77.57151,2
+R8,Sampige Road,majestic__malleshwaram,107,13,65,fair,0,0.52,0.69,12.99244,77.57151,12.99336,77.57139,3
+R9,Mill Corner Road,majestic__malleshwaram,195,14,61,fair,1,0.33,0.41,12.99336,77.57139,12.99327,77.5696,2
+R10,4th Main Road,majestic__malleshwaram,164,15,62,fair,1,0.54,0.54,12.99327,77.5696,12.99469,77.56916,2
+R11,Gubbi Thotadappa Road,majestic__rajajinagar,152,11,85,good,0,0.51,0.54,12.97666,77.57098,12.97529,77.57091,3
+R12,Gubbi Thotadappa Road,majestic__rajajinagar,528,35,48,poor,4,0.36,0.75,12.97529,77.57091,12.97995,77.571,5
+R13,Old Mysuru Road,majestic__rajajinagar,695,61,80,good,1,0.46,0.47,12.98002,77.57098,12.98184,77.56615,7
+R14,Vatal Nagaraj Road Underpass,majestic__rajajinagar,1214,82,86,good,2,0.59,0.68,12.98184,77.56615,12.985,77.55582,12
+R15,10th Main Road,majestic__rajajinagar,544,55,71,fair,1,0.47,0.69,12.985,77.55582,12.9899,77.55605,2
+R16,41st Cross Road,majestic__rajajinagar,439,41,78,good,1,0.52,0.75,12.9899,77.55605,12.99004,77.552,2
+R17,Krumbiegal Road,lalbagh__majestic,73,5,65,fair,0,0.36,0.42,12.95155,77.58289,12.95095,77.58261,2
+R18,Local road,lalbagh__majestic,246,40,88,good,0,0.36,0.45,12.95095,77.58261,12.95103,77.58035,2
+R19,Rashtriya Vidyalaya Road,lalbagh__majestic,533,40,70,fair,2,0.4,0.72,12.95056,77.58005,12.95528,77.58007,3
+R20,JC Road,lalbagh__majestic,1110,68,86,good,1,0.62,0.61,12.95528,77.58007,12.96385,77.58524,5
+R21,JC Road,lalbagh__majestic,491,32,86,good,0,0.5,0.58,12.96385,77.58524,12.96748,77.58737,7
+R22,Kempegowda Road,lalbagh__majestic,1372,84,51,poor,9,0.59,0.73,12.96748,77.58737,12.9747,77.57735,6
+R23,Kempegowda Road,lalbagh__majestic,148,10,82,good,0,0.61,0.72,12.9747,77.57735,12.97517,77.57608,2
+R24,Tank Bund Road,lalbagh__majestic,113,7,69,fair,0,0.3,0.47,12.97517,77.57608,12.97447,77.57549,3
+R25,Tank Bund Road,lalbagh__majestic,522,33,83,good,1,0.48,0.46,12.97447,77.57549,12.97465,77.57076,5
+R26,Gubbi Thotadappa Road,lalbagh__majestic,603,37,54,poor,2,0.63,0.68,12.97465,77.57076,12.97995,77.571,6
+R27,Gubbi Thotadappa Road,lalbagh__majestic,81,15,59,fair,0,0.53,0.69,12.97995,77.571,12.97989,77.57107,5
+R28,Gubbi Thotadappa Road,lalbagh__majestic,359,20,58,fair,2,0.61,0.41,12.97989,77.57107,12.97666,77.57098,3
+R29,Mahatma Gandhi Road,mg_road__shivajinagar,362,60,72,fair,1,0.42,0.6,12.97579,77.60505,12.97652,77.6018,2
+R30,Central Street,mg_road__shivajinagar,907,78,58,fair,2,0.34,0.45,12.97652,77.6018,12.98413,77.60389,8
+R31,Meenakshi Kovil Street,mg_road__shivajinagar,108,11,86,good,0,0.27,0.53,12.98413,77.60389,12.98413,77.60488,2
+R32,MF Norrona Street,mg_road__shivajinagar,165,15,65,fair,1,0.48,0.61,12.98413,77.60488,12.98553,77.60535,2
+R33,Hazrat Kambal Posh Road,mg_road__shivajinagar,74,12,80,good,0,0.32,0.56,12.98553,77.60535,12.98606,77.60499,3
+R34,Mahatma Gandhi Road,mg_road__ulsoor,362,60,66,fair,1,0.06,0.69,12.97579,77.60505,12.97652,77.6018,2
+R35,Central Street,mg_road__ulsoor,305,22,63,fair,1,0.1,0.39,12.97652,77.6018,12.97921,77.60239,3
+R36,Cubbon Road,mg_road__ulsoor,1382,86,64,fair,3,0.07,0.67,12.97921,77.60239,12.9754,77.61439,4
+R37,Dickenson Road,mg_road__ulsoor,107,9,61,fair,0,0.05,0.56,12.9754,77.61439,12.97631,77.61468,2
+R38,Halasuru Road,mg_road__ulsoor,618,65,80,good,2,0.07,0.53,12.97631,77.61468,12.97472,77.62006,3
+R39,Bhaskaran Road,mg_road__ulsoor,604,43,80,good,1,0.1,0.53,12.97472,77.62006,12.97947,77.62167,7
+R40,Krumbiegal Road,lalbagh__mg_road,73,5,77,good,0,0.09,0.38,12.95155,77.58289,12.95095,77.58261,2
+R41,Local road,lalbagh__mg_road,246,40,74,fair,1,0.07,0.37,12.95095,77.58261,12.95103,77.58035,2
+R42,Rashtriya Vidyalaya Road,lalbagh__mg_road,533,40,67,fair,1,0.05,0.49,12.95056,77.58005,12.95528,77.58007,3
+R43,JC Road,lalbagh__mg_road,1110,68,79,good,1,0.06,0.42,12.95528,77.58007,12.96385,77.58524,5
+R44,JC Road,lalbagh__mg_road,428,28,88,good,1,0.07,0.37,12.96385,77.58524,12.96691,77.58742,7
+R45,Hudson Circle,lalbagh__mg_road,200,13,69,fair,1,0.1,0.64,12.96691,77.58742,12.96778,77.58838,4
+R46,Kasturba Road,lalbagh__mg_road,1541,100,89,good,1,0.07,0.47,12.96778,77.58838,12.97667,77.59919,7
+R47,Mahatma Gandhi Road,lalbagh__mg_road,282,50,98,good,0,0.07,0.67,12.97667,77.59919,12.97664,77.60179,2
+R48,Central Street,lalbagh__mg_road,292,21,80,good,0,0.08,0.61,12.97664,77.60179,12.97921,77.60239,2
+R49,Cubbon Road,lalbagh__mg_road,732,43,91,good,0,0.1,0.38,12.97921,77.60239,12.97728,77.60872,3
+R50,Kamaraj Road,lalbagh__mg_road,254,20,64,fair,1,0.06,0.38,12.97728,77.60872,12.97515,77.60808,4
+R51,Mahatma Gandhi Road,lalbagh__mg_road,346,53,61,fair,1,0.05,0.57,12.97515,77.60808,12.97579,77.60505,3
+R52,Hazrat Kambal Posh Road,shivajinagar__ulsoor,98,10,64,fair,0,0.41,0.43,12.98606,77.60499,12.98563,77.60569,4
+R53,Charminar Masjid Road,shivajinagar__ulsoor,165,26,62,fair,0,0.36,0.53,12.98563,77.60569,12.98706,77.60612,2
+R54,Mir Obaidulla Road,shivajinagar__ulsoor,567,71,66,fair,2,0.4,0.71,12.98706,77.60612,12.98486,77.6105,7
+R55,Sivanchetti Garden Road,shivajinagar__ulsoor,182,16,63,fair,1,0.29,0.67,12.98486,77.6105,12.98457,77.61202,5
+R56,Nala Road,shivajinagar__ulsoor,218,25,79,good,1,0.43,0.52,12.98457,77.61202,12.9829,77.61292,4
+R57,Ajantha Road,shivajinagar__ulsoor,293,27,76,good,1,0.29,0.66,12.98296,77.61299,12.98265,77.61559,4
+R58,Annaswamy Mudaliar Road,shivajinagar__ulsoor,142,13,75,good,0,0.28,0.75,12.98252,77.61576,12.98128,77.61567,3
+R59,Gangadhar Chetty Road,shivajinagar__ulsoor,750,58,67,fair,2,0.39,0.62,12.98088,77.61593,12.97601,77.62024,5
+R60,Bhaskaran Road,shivajinagar__ulsoor,459,32,75,good,2,0.36,0.54,12.97601,77.62024,12.97947,77.62167,6
+R61,Gubbi Thotadappa Road,majestic__shivajinagar,152,11,70,fair,1,0.3,0.8,12.97666,77.57098,12.97529,77.57091,3
+R62,Gubbi Thotadappa Road,majestic__shivajinagar,528,35,62,fair,1,0.4,0.78,12.97529,77.57091,12.97995,77.571,5
+R63,Local road,majestic__shivajinagar,141,8,63,fair,1,0.59,0.78,12.98009,77.57122,12.98037,77.57249,2
+R64,Ananda Rao Flyover,majestic__shivajinagar,726,74,77,good,1,0.42,0.69,12.98037,77.57249,12.98045,77.57914,3
+R65,Sheshadri Road,majestic__shivajinagar,1015,61,45,poor,4,0.52,0.6,12.98045,77.57914,12.97604,77.58714,4
+R66,Doctor B R Ambedkar Veedhi,majestic__shivajinagar,1455,90,74,fair,3,0.36,0.69,12.97604,77.58714,12.9844,77.59715,7
+R67,Venkataswamy Naidu Road,majestic__shivajinagar,504,46,75,good,1,0.38,0.63,12.98442,77.59728,12.98468,77.60173,4
+R68,Shivaji Road,majestic__shivajinagar,213,20,41,poor,1,0.34,0.73,12.98468,77.60173,12.98408,77.60355,3
+R69,Meenakshi Kovil Street,majestic__shivajinagar,108,11,62,fair,0,0.47,0.78,12.98413,77.60389,12.98413,77.60488,2
+R70,MF Norrona Street,majestic__shivajinagar,165,15,54,poor,1,0.62,0.78,12.98413,77.60488,12.98553,77.60535,2
+R71,Hazrat Kambal Posh Road,majestic__shivajinagar,74,12,76,good,0,0.58,0.79,12.98553,77.60535,12.98606,77.60499,3
+R72,100 Feet Road,indiranagar__ulsoor,183,12,91,good,0,0.06,0.57,12.9719,77.64125,12.97025,77.64133,2
+R73,100 Feet Road,indiranagar__ulsoor,1548,103,62,fair,3,0.07,0.41,12.97025,77.64133,12.98404,77.64053,3
+R74,Swamy Vivekananda Road,indiranagar__ulsoor,1028,61,76,good,1,0.1,0.57,12.98404,77.64053,12.98164,77.63148,4
+R75,Murphy Road,indiranagar__ulsoor,931,67,69,fair,3,0.06,0.42,12.98164,77.63148,12.98152,77.62309,6
+R76,Bhaskaran Road,indiranagar__ulsoor,450,30,77,good,1,0.1,0.66,12.98152,77.62309,12.97855,77.62056,6
+R77,Bhaskaran Road,indiranagar__ulsoor,175,17,69,fair,0,0.1,0.47,12.97855,77.62056,12.97947,77.62167,5
+R78,HAL Old Airport Road,domlur__indiranagar,169,11,67,fair,0,0.08,0.45,12.96093,77.63867,12.96086,77.64014,3
+R79,Domlur Flyover Ramp,domlur__indiranagar,290,35,77,good,1,0.05,0.41,12.96086,77.64014,12.96256,77.64162,6
+R80,100 Feet Road,domlur__indiranagar,1252,136,74,fair,3,0.07,0.47,12.96256,77.64162,12.97386,77.64104,2
+R81,100 Feet Road,domlur__indiranagar,226,15,90,good,0,0.09,0.4,12.97386,77.64104,12.9719,77.64125,3
+R82,100 Feet Road,indiranagar__mg_road,183,12,82,good,0,0.06,0.39,12.9719,77.64125,12.97025,77.64133,2
+R83,100 Feet Road,indiranagar__mg_road,917,65,75,good,3,0.09,0.52,12.97025,77.64133,12.97834,77.64082,3
+R84,Chinmaya Mission Hospital Road,indiranagar__mg_road,1339,90,60,fair,6,0.09,0.66,12.97834,77.64082,12.9782,77.62858,4
+R85,Swamy Vivekananda Road,indiranagar__mg_road,1132,67,86,good,2,0.09,0.41,12.9782,77.62858,12.97265,77.62022,9
+R86,Bhaskaran Road,indiranagar__mg_road,234,22,65,fair,1,0.06,0.59,12.97265,77.62022,12.97472,77.62006,3
+R87,Halasuru Road,indiranagar__mg_road,603,64,94,good,0,0.08,0.53,12.97472,77.62006,12.97629,77.61476,3
+R88,Dickenson Road,indiranagar__mg_road,107,9,74,fair,0,0.1,0.49,12.97629,77.61476,12.97537,77.61447,2
+R89,Cubbon Road,indiranagar__mg_road,661,45,73,fair,1,0.07,0.43,12.97537,77.61447,12.97712,77.60877,4
+R90,Kamaraj Road,indiranagar__mg_road,230,17,79,good,0,0.09,0.4,12.97712,77.60877,12.97515,77.60808,2
+R91,Mahatma Gandhi Road,indiranagar__mg_road,346,53,74,fair,1,0.1,0.5,12.97515,77.60808,12.97579,77.60505,3
+R92,HAL Old Airport Road,domlur__ulsoor,2250,132,59,fair,13,0.1,0.5,12.96093,77.63867,12.96669,77.62059,11
+R93,Trinity Church Road,domlur__ulsoor,665,104,77,good,1,0.05,0.53,12.96669,77.62059,12.97253,77.61946,4
+R94,Bhaskaran Road,domlur__ulsoor,833,61,81,good,2,0.09,0.49,12.97274,77.61984,12.97947,77.62167,8
+R95,Domlur Service Road,domlur__koramangala,343,33,87,good,0,0.38,0.52,12.96075,77.63867,12.96036,77.64179,2
+R96,Inner Ring Road,domlur__koramangala,3635,473,53,poor,17,0.42,0.71,12.96036,77.64179,12.93725,77.62701,19
+R97,Mahayogi Vemana Road,domlur__koramangala,354,22,77,good,1,0.37,0.43,12.93725,77.62701,12.9352,77.6245,2
+R98,Mahayogi Vemana Road,koramangala__silk_board,1410,92,48,poor,6,0.61,0.68,12.9352,77.6245,12.92461,77.61825,6
+R99,Local road,koramangala__silk_board,132,20,62,fair,0,0.7,0.59,12.92461,77.61825,12.92357,77.61887,2
+R100,Hosur Road,koramangala__silk_board,534,43,66,fair,1,0.63,0.52,12.92357,77.61887,12.91945,77.62141,2
+R101,Local road,koramangala__silk_board,135,12,35,poor,1,0.5,0.76,12.91945,77.62141,12.91851,77.62219,2
+R102,3rd cross Road,koramangala__silk_board,304,33,66,fair,1,0.92,0.83,12.91825,77.62198,12.91832,77.61927,4
+R103,34th Main Road,koramangala__silk_board,136,22,34,critical,1,0.48,0.56,12.918319,77.619274,12.917102,77.619108,2
+R104,Local road,koramangala__silk_board,90,19,61,fair,0,0.82,0.53,12.91717,77.61879,12.91635,77.61872,2
+R105,Outer Ring Road,koramangala__silk_board,161,14,71,fair,0,0.46,0.66,12.91635,77.61872,12.91655,77.62018,3
+R106,Silkboard Double Decker Flyover,koramangala__silk_board,483,55,62,fair,2,0.74,0.66,12.91682,77.62022,12.91811,77.62272,8
+R107,Silkboard Double Decker Flyover,koramangala__silk_board,78,9,66,fair,0,0.82,0.65,12.91811,77.62272,12.91771,77.6233,2
+R108,Ragigudda-Silk Board Integrated Flyover,btm__koramangala,1089,123,76,good,3,0.39,0.48,12.9166,77.6101,12.9166,77.62008,5
+R109,Ramp A,btm__koramangala,298,34,66,fair,1,0.39,0.63,12.9166,77.62008,12.91881,77.62138,5
+R110,Silkboard Double Decker Flyover,btm__koramangala,216,25,76,good,0,0.3,0.74,12.91881,77.62138,12.91811,77.62272,4
+R111,Silkboard Double Decker Flyover,btm__koramangala,739,93,55,fair,2,0.28,0.59,12.91811,77.62272,12.91694,77.62926,5
+R112,Service Road,btm__koramangala,263,43,40,poor,2,0.34,0.76,12.91694,77.62926,12.9168,77.63167,2
+R113,5th Main Road,btm__koramangala,298,48,73,fair,1,0.5,0.56,12.9168,77.63167,12.91899,77.63267,3
+R114,Venkatapura Main Road,btm__koramangala,227,33,55,fair,1,0.45,0.73,12.91899,77.63267,12.92094,77.63318,3
+R115,Venkatapura Main Road,btm__koramangala,530,77,53,poor,3,0.57,0.53,12.92094,77.63318,12.92469,77.63316,4
+R116,Sarjapura Road,btm__koramangala,195,13,55,fair,1,0.55,0.78,12.92469,77.63316,12.92439,77.63138,2
+R117,Sarjapura Road,btm__koramangala,254,24,52,poor,1,0.3,0.78,12.92439,77.63138,12.92487,77.63356,3
+R118,80 Feet Road,btm__koramangala,1625,118,74,fair,3,0.36,0.52,12.92487,77.63356,12.9372,77.62694,4
+R119,Mahayogi Vemana Road,btm__koramangala,345,21,60,fair,1,0.38,0.59,12.9372,77.62694,12.9352,77.6245,2
+R120,Ragigudda-Silk Board Integrated Flyover,btm__silk_board,1089,123,45,poor,4,0.85,0.7,12.9166,77.6101,12.9166,77.62008,5
+R121,Ramp A,btm__silk_board,298,34,44,poor,1,0.54,0.74,12.9166,77.62008,12.91881,77.62138,5
+R122,Silkboard Double Decker Flyover,btm__silk_board,216,25,57,fair,1,0.91,0.83,12.91881,77.62138,12.91811,77.62272,4
+R123,Silkboard Double Decker Flyover,btm__silk_board,78,9,49,poor,0,0.73,0.6,12.91811,77.62272,12.91771,77.6233,2
+R124,Local road,bommanahalli__silk_board,69,12,26,critical,1,0.48,0.7,12.900082,77.629502,12.899469,77.629396,2
+R125,Local road,bommanahalli__silk_board,280,26,31,critical,3,0.51,0.59,12.89947,77.6294,12.89996,77.62688,4
+R126,Begur Road,bommanahalli__silk_board,859,105,59,fair,4,0.65,0.7,12.89996,77.62688,12.90712,77.62876,7
+R127,Hosur Road,bommanahalli__silk_board,762,59,55,fair,4,0.69,0.81,12.90712,77.62876,12.91303,77.62516,2
+R128,Tank Bund Road,bommanahalli__silk_board,386,26,53,poor,2,0.76,0.73,12.91303,77.62516,12.91279,77.62175,6
+R129,Tank Bund Road,bommanahalli__silk_board,716,54,51,poor,3,0.77,0.69,12.91279,77.62175,12.91544,77.61652,6
+R130,2nd Cross Road,bommanahalli__silk_board,130,24,53,poor,1,0.84,0.7,12.9151,77.61634,12.91516,77.61514,2
+R131,29th Main Road,bommanahalli__silk_board,238,18,52,poor,1,0.79,0.55,12.91516,77.61514,12.91301,77.61497,2
+R132,29th Main Road,bommanahalli__silk_board,373,29,46,poor,1,0.77,0.87,12.91301,77.61497,12.91632,77.61518,3
+R133,Outer Ring Road,bommanahalli__silk_board,560,46,38,poor,4,0.48,0.69,12.91632,77.61518,12.91655,77.62018,5
+R134,Silkboard Double Decker Flyover,bommanahalli__silk_board,483,55,36,poor,1,0.59,0.84,12.91682,77.62022,12.91811,77.62272,8
+R135,Silkboard Double Decker Flyover,bommanahalli__silk_board,78,9,47,poor,0,0.66,0.85,12.91811,77.62272,12.91771,77.6233,2
+R136,Bannerghatta Road,bannerghatta__btm,147,10,72,fair,0,0.28,0.67,12.89539,77.59958,12.8941,77.59925,2
+R137,Bannerghatta Road,bannerghatta__btm,2592,195,71,fair,9,0.29,0.52,12.8941,77.59925,12.91666,77.59981,12
+R138,Marenahalli Road,bannerghatta__btm,1755,105,44,poor,9,0.35,0.78,12.91666,77.59981,12.91703,77.58366,5
+R139,Marenahalli Road,bannerghatta__btm,484,33,69,fair,2,0.36,0.55,12.91703,77.58366,12.91715,77.58789,4
+R140,Ragigudda-Silk Board Integrated Flyover,bannerghatta__btm,2412,269,71,fair,6,0.41,0.57,12.91715,77.58789,12.9166,77.6101,3
+R141,Local road,bommanahalli__hsr,69,12,46,poor,0,0.6,0.68,12.900082,77.629502,12.899469,77.629396,2
+R142,Local road,bommanahalli__hsr,280,26,70,fair,1,0.43,0.55,12.89947,77.6294,12.89996,77.62688,4
+R143,Begur Road,bommanahalli__hsr,859,101,37,poor,5,0.39,0.84,12.89996,77.62688,12.90712,77.62876,7
+R144,Hosur Road,bommanahalli__hsr,333,34,71,fair,1,0.62,0.72,12.90712,77.62876,12.90482,77.6304,3
+R145,Service Road,bommanahalli__hsr,189,21,47,poor,1,0.56,0.82,12.90486,77.63047,12.90631,77.62957,2
+R146,Mangammapalaya Road,bommanahalli__hsr,337,44,42,poor,1,0.44,0.61,12.90631,77.62957,12.9067,77.63256,3
+R147,5th Main Road,bommanahalli__hsr,642,62,50,poor,2,0.37,0.59,12.9067,77.63256,12.91249,77.63241,2
+R148,17th Cross Road,bommanahalli__hsr,1614,126,63,fair,3,0.58,0.82,12.91249,77.63241,12.91191,77.64724,3
+R149,17th Cross Road,hsr__silk_board,1611,126,57,fair,5,0.8,0.78,12.91191,77.64724,12.91241,77.63246,5
+R150,5th Main Road,hsr__silk_board,457,50,70,fair,1,0.56,0.84,12.91241,77.63246,12.91649,77.63229,2
+R151,Outer Ring Road,hsr__silk_board,1065,84,55,fair,3,0.64,0.66,12.91649,77.63229,12.91721,77.62266,5
+R152,Local road,hsr__silk_board,136,17,39,poor,1,0.81,0.61,12.91721,77.62266,12.91825,77.62198,2
+R153,3rd cross Road,hsr__silk_board,304,33,41,poor,2,0.49,0.85,12.91825,77.62198,12.91832,77.61927,4
+R154,34th Main Road,hsr__silk_board,136,22,59,fair,0,0.57,0.59,12.918319,77.619274,12.917102,77.619108,2
+R155,Local road,hsr__silk_board,90,19,44,poor,1,0.55,0.54,12.91717,77.61879,12.91635,77.61872,2
+R156,Outer Ring Road,hsr__silk_board,161,14,35,poor,1,0.52,0.54,12.91635,77.61872,12.91655,77.62018,3
+R157,Silkboard Double Decker Flyover,hsr__silk_board,483,55,57,fair,1,0.94,0.68,12.91682,77.62022,12.91811,77.62272,8
+R158,Silkboard Double Decker Flyover,hsr__silk_board,78,9,60,fair,0,0.86,0.84,12.91811,77.62272,12.91771,77.6233,2
+R159,Local road,bellandur__hsr,267,24,54,poor,1,0.79,0.6,12.92579,77.67617,12.92463,77.67403,3
+R160,Outer Ring Road,bellandur__hsr,3389,230,31,critical,18,0.84,0.75,12.92463,77.67403,12.92203,77.64498,11
+R161,19th Main Road,bellandur__hsr,1094,132,67,fair,4,0.79,0.76,12.92203,77.64498,12.91218,77.64467,4
+R162,17th Cross Road,bellandur__hsr,282,20,49,poor,1,0.91,0.71,12.91218,77.64467,12.91191,77.64724,2
+R163,Local road,bellandur__sarjapur,223,21,53,poor,1,0.7,0.8,12.92561,77.67612,12.92464,77.67432,2
+R164,Local road,bellandur__sarjapur,84,13,55,fair,0,0.55,0.74,12.92464,77.67432,12.92389,77.6742,2
+R165,Local road,bellandur__sarjapur,118,19,51,poor,0,0.82,0.87,12.92386,77.67411,12.92279,77.67402,2
+R166,Bellanduru Main Road,bellandur__sarjapur,738,90,54,poor,2,0.74,0.71,12.92279,77.67402,12.91871,77.66957,9
+R167,Sarjapura Road,bellandur__sarjapur,2193,206,28,critical,21,0.86,0.69,12.91871,77.66957,12.90975,77.68718,9
+R168,Sarjapura Road,bellandur__sarjapur,140,17,54,poor,1,0.6,0.84,12.90975,77.68718,12.91009,77.68604,3
+R169,Service Road,bellandur__marathahalli,551,53,26,critical,3,0.87,0.66,12.926,77.6762,12.92819,77.68076,2
+R170,Outer Ring Road,bellandur__marathahalli,2678,220,59,fair,5,0.67,0.85,12.92819,77.68076,12.94464,77.6979,9
+R171,Local road,bellandur__marathahalli,163,16,28,critical,1,0.58,0.56,12.94464,77.6979,12.94583,77.69821,5
+R172,Service Road,bellandur__marathahalli,1266,116,23,critical,6,0.76,0.74,12.94583,77.69821,12.95692,77.70093,5
+R173,Varthur Road,bellandur__marathahalli,231,15,23,critical,1,0.63,0.7,12.95692,77.70093,12.95685,77.70298,3
+R174,Local road,bellandur__marathahalli,150,16,27,critical,1,0.78,0.62,12.95685,77.70298,12.95687,77.70435,3
+R175,Munekolala Underpass,bellandur__marathahalli,143,13,47,poor,1,0.58,0.81,12.95687,77.70435,12.95662,77.70334,3
+R176,Varthur Road,bellandur__marathahalli,250,15,22,critical,1,0.97,0.59,12.95662,77.70334,12.9569,77.7011,3
+R177,ORR Service Road,mahadevapura__marathahalli,640,58,41,poor,4,0.44,0.72,12.99093,77.68789,12.98599,77.69094,3
+R178,Service Road,mahadevapura__marathahalli,1411,127,60,fair,8,0.67,0.61,12.98599,77.69094,12.97508,77.69766,2
+R179,Outer Ring Road,mahadevapura__marathahalli,878,100,41,poor,6,0.57,0.68,12.97479,77.69769,12.96795,77.7018,2
+R180,Service Road,mahadevapura__marathahalli,940,90,37,poor,6,0.4,0.55,12.96795,77.7018,12.95975,77.70147,6
+R181,1st Main Road,mahadevapura__marathahalli,320,29,66,fair,1,0.47,0.71,12.95975,77.70147,12.95696,77.70164,5
+R182,Varthur Road,mahadevapura__marathahalli,146,8,59,fair,1,0.65,0.81,12.95696,77.70164,12.95685,77.70298,2
+R183,Local road,mahadevapura__marathahalli,150,16,28,critical,1,0.65,0.68,12.95685,77.70298,12.95687,77.70435,3
+R184,Munekolala Underpass,mahadevapura__marathahalli,143,13,32,critical,1,0.33,0.7,12.95687,77.70435,12.95662,77.70334,3
+R185,Varthur Road,mahadevapura__marathahalli,250,15,37,poor,2,0.44,0.75,12.95662,77.70334,12.9569,77.7011,3
+R186,Varthur Road,marathahalli__varthur,515,33,44,poor,3,0.7,0.73,12.9569,77.7011,12.95657,77.6964,3
+R187,Varthur Road,marathahalli__varthur,1871,109,36,poor,14,0.69,0.57,12.95657,77.6964,12.95605,77.71344,4
+R188,Kundalahalli Underpass,marathahalli__varthur,392,22,28,critical,2,0.43,0.68,12.95605,77.71344,12.95581,77.71704,2
+R189,Varthur Road,marathahalli__varthur,3092,172,52,poor,21,0.51,0.75,12.95581,77.71704,12.9569,77.74539,7
+R190,Varthur Lake Road,marathahalli__varthur,364,20,32,critical,2,0.58,0.56,12.95675,77.74547,12.95382,77.74442,5
+R191,Varthur Lake Road,marathahalli__varthur,1079,60,50,poor,7,0.5,0.6,12.95382,77.74442,12.9446,77.74708,6
+R192,Varthur Main Road,marathahalli__varthur,421,26,54,poor,3,0.61,0.8,12.9446,77.74708,12.94082,77.7472,3
+R193,Local road,kadugodi__whitefield,198,18,57,fair,1,0.29,0.76,12.99701,77.75995,12.99673,77.75849,4
+R194,Local road,kadugodi__whitefield,438,30,52,poor,2,0.17,0.6,12.99673,77.75849,13.00048,77.75773,3
+R195,Whitefield - Hoskote Road,kadugodi__whitefield,164,11,57,fair,1,0.24,0.6,13.00048,77.75773,13.00193,77.7574,2
+R196,Kadugodi Main Road,kadugodi__whitefield,185,13,61,fair,1,0.19,0.67,13.00193,77.7574,13.00039,77.75781,3
+R197,Kadugodi Railway Bridge,kadugodi__whitefield,670,37,38,poor,3,0.22,0.84,13.00039,77.75781,12.99451,77.75781,4
+R198,WhiteField  - Hoskote Road,kadugodi__whitefield,1328,101,48,poor,5,0.22,0.59,12.99451,77.75781,12.98381,77.75251,4
+R199,Whitefield Main Road,kadugodi__whitefield,1576,91,66,fair,4,0.25,0.66,12.98381,77.75251,12.9698,77.74999,4
+R200,Varthur Main Road,varthur__whitefield,1891,108,41,poor,5,0.5,0.58,12.94082,77.7472,12.95678,77.74538,16
+R201,Whitefield Main Road,varthur__whitefield,1520,90,52,poor,3,0.42,0.73,12.95692,77.74544,12.96983,77.74992,7
+R202,Varthur Road,marathahalli__whitefield,515,33,56,fair,2,0.41,0.57,12.9569,77.7011,12.95657,77.6964,3
+R203,Varthur Road,marathahalli__whitefield,1871,109,52,poor,8,0.49,0.55,12.95657,77.6964,12.95605,77.71344,4
+R204,Kundalahalli Underpass,marathahalli__whitefield,392,22,33,critical,3,0.36,0.55,12.95605,77.71344,12.95581,77.71704,2
+R205,Varthur Road,marathahalli__whitefield,3092,172,49,poor,12,0.41,0.54,12.95581,77.71704,12.9569,77.74539,7
+R206,Whitefield Main Road,marathahalli__whitefield,1520,90,47,poor,5,0.39,0.55,12.95692,77.74544,12.96983,77.74992,7
+R207,Local road,kadugodi__varthur,198,18,44,poor,1,0.56,0.68,12.99701,77.75995,12.99673,77.75849,4
+R208,Local road,kadugodi__varthur,438,30,48,poor,2,0.48,0.84,12.99673,77.75849,13.00048,77.75773,3
+R209,Whitefield - Hoskote Road,kadugodi__varthur,164,11,58,fair,1,0.53,0.85,13.00048,77.75773,13.00193,77.7574,2
+R210,Kadugodi Main Road,kadugodi__varthur,185,13,36,poor,0,0.67,0.87,13.00193,77.7574,13.00039,77.75781,3
+R211,Kadugodi Railway Bridge,kadugodi__varthur,670,37,54,poor,2,0.44,0.63,13.00039,77.75781,12.99451,77.75781,4
+R212,WhiteField  - Hoskote Road,kadugodi__varthur,1328,101,65,fair,5,0.64,0.67,12.99451,77.75781,12.98381,77.75251,4
+R213,Whitefield Main Road,kadugodi__varthur,3108,179,49,poor,22,0.62,0.85,12.98381,77.75251,12.95679,77.74552,11
+R214,Varthur Lake Road,kadugodi__varthur,364,20,47,poor,2,0.57,0.67,12.95675,77.74547,12.95382,77.74442,5
+R215,Varthur Lake Road,kadugodi__varthur,1079,60,46,poor,3,0.59,0.57,12.95382,77.74442,12.9446,77.74708,6
+R216,Varthur Main Road,kadugodi__varthur,421,26,28,critical,3,0.59,0.73,12.9446,77.74708,12.94082,77.7472,3
+R217,Local road,kadugodi__kr_puram,198,18,57,fair,1,0.67,0.66,12.99701,77.75995,12.99673,77.75849,4
+R218,Local road,kadugodi__kr_puram,438,30,63,fair,1,0.49,0.77,12.99673,77.75849,13.00048,77.75773,3
+R219,Whitefield - Hoskote Road,kadugodi__kr_puram,415,26,47,poor,1,0.63,0.68,13.00048,77.75773,13.00415,77.75697,2
+R220,Belathur Main Road,kadugodi__kr_puram,228,23,44,poor,2,0.42,0.8,13.00415,77.75697,13.00518,77.75516,2
+R221,Belathur Main Road,kadugodi__kr_puram,1766,161,38,poor,13,0.65,0.82,13.00518,77.75516,13.00819,77.7408,18
+R222,Belathur Main Road,kadugodi__kr_puram,504,52,48,poor,2,0.56,0.8,13.00819,77.7408,13.00912,77.73628,4
+R223,Belathur Main Road,kadugodi__kr_puram,334,30,60,fair,1,0.79,0.71,13.00912,77.73628,13.00643,77.73555,4
+R224,Kodigehalli Road,kadugodi__kr_puram,560,54,56,fair,3,0.82,0.71,13.00643,77.73555,13.0055,77.73061,5
+R225,Kodigehalli Road,kadugodi__kr_puram,72,7,63,fair,0,0.54,0.71,13.0055,77.73061,13.0049,77.73037,2
+R226,Kodigehalli Road,kadugodi__kr_puram,130,12,32,critical,0,0.77,0.57,13.0049,77.73037,13.00545,77.72935,3
+R227,Kodigehalli Road,kadugodi__kr_puram,236,23,49,poor,1,0.82,0.77,13.00545,77.72935,13.00423,77.72779,5
+R228,Kodigehalli Road,kadugodi__kr_puram,1673,151,35,poor,6,0.58,0.79,13.00423,77.72779,13.0045,77.71268,8
+R229,Devasandra Main Road,kadugodi__kr_puram,1694,116,33,critical,15,0.77,0.81,13.0045,77.71268,13.00733,77.69775,9
+R230,Local road,kadugodi__kr_puram,322,30,64,fair,1,0.57,0.63,13.00733,77.69775,13.00481,77.69627,3
+R231,Local road,kr_puram__mahadevapura,322,35,39,poor,1,0.63,0.7,13.00481,77.69627,13.00733,77.69775,3
+R232,Devasandra Main Road,kr_puram__mahadevapura,232,20,33,critical,1,0.43,0.76,13.00733,77.69775,13.00833,77.69589,3
+R233,Old Madras Road,kr_puram__mahadevapura,1280,57,55,fair,4,0.72,0.79,13.00833,77.69589,13.00493,77.68486,6
+R234,Local road,kr_puram__mahadevapura,308,34,51,poor,2,0.68,0.56,13.00493,77.68486,13.00342,77.6825,2
+R235,Local road,kr_puram__mahadevapura,418,63,47,poor,2,0.83,0.74,13.00342,77.6825,13.00085,77.68228,4
+R236,Local road,kr_puram__mahadevapura,144,27,59,fair,0,0.41,0.58,13.00085,77.68228,13.00047,77.6813,3
+R237,Whitefield Road,kr_puram__mahadevapura,355,21,44,poor,2,0.44,0.59,13.00047,77.6813,13.00037,77.68457,2
+R238,Whitefield Road,kr_puram__mahadevapura,320,21,27,critical,3,0.61,0.61,13.00037,77.68457,13.00035,77.6817,3
+R239,Local road,kr_puram__mahadevapura,1264,114,60,fair,6,0.52,0.87,13.00035,77.6817,12.99093,77.68789,6
+R240,Banaswadi Main Road,banaswadi__mahadevapura,64,5,59,fair,0,0.47,0.55,13.01404,77.65086,13.01458,77.65106,2
+R241,Banaswadi Main Road,banaswadi__mahadevapura,128,10,46,poor,1,0.66,0.61,13.01458,77.65106,13.01435,77.6522,3
+R242,Banaswadi Main Road,banaswadi__mahadevapura,1160,80,69,fair,5,0.46,0.7,13.01435,77.6522,13.01333,77.66244,11
+R243,Service Road,banaswadi__mahadevapura,310,30,58,fair,1,0.54,0.56,13.01333,77.66244,13.01053,77.66258,2
+R244,Outer Ring Road,banaswadi__mahadevapura,2170,176,71,fair,8,0.48,0.56,13.01053,77.66258,12.99702,77.66939,12
+R245,Outer Ring Road,banaswadi__mahadevapura,2316,200,52,poor,10,0.62,0.81,12.99702,77.66939,12.99326,77.68603,9
+R246,Local road,banaswadi__mahadevapura,338,32,41,poor,1,0.34,0.52,12.99326,77.68603,12.99093,77.68789,3
+R247,Banaswadi Main Road,banaswadi__kr_puram,64,5,68,fair,0,0.73,0.68,13.01404,77.65086,13.01458,77.65106,2
+R248,Banaswadi Main Road,banaswadi__kr_puram,128,10,44,poor,1,0.65,0.61,13.01458,77.65106,13.01435,77.6522,3
+R249,Banaswadi Main Road,banaswadi__kr_puram,1282,89,57,fair,6,0.81,0.75,13.01435,77.6522,13.01337,77.66353,10
+R250,Ramamurthinagar Main Road,banaswadi__kr_puram,2363,159,40,poor,11,0.51,0.52,13.01297,77.66353,13.00787,77.68335,10
+R251,Ramamurthinagar Main Road,banaswadi__kr_puram,365,37,50,poor,2,0.49,0.82,13.00787,77.68335,13.00515,77.685,4
+R252,Old Madras Road,banaswadi__kr_puram,1567,68,65,fair,3,0.47,0.68,13.00515,77.685,13.01057,77.69769,8
+R253,Old Madras Road,banaswadi__kr_puram,335,27,46,poor,2,0.82,0.53,13.01057,77.69769,13.00833,77.69589,4
+R254,Devasandra Main Road,banaswadi__kr_puram,232,18,57,fair,1,0.53,0.6,13.00833,77.69589,13.00733,77.69775,3
+R255,Local road,banaswadi__kr_puram,322,30,36,poor,2,0.56,0.6,13.00733,77.69775,13.00481,77.69627,3
+R256,Local road,kr_puram__marathahalli,322,30,54,poor,2,0.54,0.75,13.00481,77.69627,13.00733,77.69775,3
+R257,Devasandra Main Road,kr_puram__marathahalli,1695,114,46,poor,6,0.64,0.86,13.00733,77.69775,13.0045,77.71268,9
+R258,Devasandra Main Road,kr_puram__marathahalli,1022,67,55,fair,5,0.5,0.58,13.0045,77.71268,12.99883,77.71738,11
+R259,Hoodi Main Road Flyover,kr_puram__marathahalli,1129,73,31,critical,4,0.43,0.78,12.99883,77.71738,12.9904,77.71391,8
+R260,Hoodi Main Road,kr_puram__marathahalli,872,58,56,fair,3,0.76,0.86,12.9904,77.71391,12.9852,77.70835,7
+R261,Kundalahalli Main Road,kr_puram__marathahalli,837,46,27,critical,4,0.51,0.83,12.9852,77.70835,12.97821,77.71025,6
+R262,2nd Road,kr_puram__marathahalli,430,32,31,critical,4,0.8,0.78,12.97821,77.71025,12.97782,77.71419,3
+R263,2nd Road,kr_puram__marathahalli,503,37,24,critical,2,0.49,0.6,12.97782,77.71419,12.97795,77.70973,5
+R264,Kundalahalli Main Road,kr_puram__marathahalli,2987,192,35,poor,17,0.55,0.71,12.97795,77.70973,12.95579,77.71481,15
+R265,Varthur Road,kr_puram__marathahalli,1493,93,25,critical,5,0.66,0.84,12.95579,77.71481,12.9569,77.7011,3
+R266,Banaswadi Main Road,banaswadi__kalyan_nagar,64,11,60,fair,0,0.1,0.68,13.01404,77.65086,13.01458,77.65106,2
+R267,Local road,banaswadi__kalyan_nagar,160,18,71,fair,0,0.07,0.6,13.01458,77.65106,13.01506,77.64968,3
+R268,Banaswadi Main Road,banaswadi__kalyan_nagar,94,14,47,poor,0,0.06,0.65,13.01506,77.64968,13.01438,77.64917,2
+R269,2nd Cross Road,banaswadi__kalyan_nagar,698,66,61,fair,1,0.09,0.51,13.01438,77.64917,13.01524,77.64284,2
+R270,7th Main Road,banaswadi__kalyan_nagar,644,48,64,fair,2,0.06,0.5,13.01524,77.64284,13.02096,77.64322,4
+R271,CMR Road,banaswadi__kalyan_nagar,408,38,77,good,1,0.1,0.6,13.02096,77.64322,13.02196,77.6396,2
+R272,5th Main Road,banaswadi__kalyan_nagar,339,31,75,good,1,0.06,0.7,13.02196,77.6396,13.02501,77.6399,2
+R273,Banaswadi Main Road,banaswadi__hennur,64,11,62,fair,0,0.6,0.57,13.01404,77.65086,13.01458,77.65106,2
+R274,Local road,banaswadi__hennur,160,18,38,poor,1,0.33,0.69,13.01458,77.65106,13.01506,77.64968,3
+R275,Banaswadi Main Road,banaswadi__hennur,94,14,43,poor,1,0.52,0.71,13.01506,77.64968,13.01438,77.64917,2
+R276,2nd Cross Road,banaswadi__hennur,698,66,35,poor,5,0.46,0.72,13.01438,77.64917,13.01524,77.64284,2
+R277,7th Main Road,banaswadi__hennur,644,48,35,poor,2,0.61,0.54,13.01524,77.64284,13.02096,77.64322,4
+R278,CMR Road,banaswadi__hennur,1343,125,39,poor,9,0.58,0.63,13.02096,77.64322,13.02468,77.63144,3
+R279,Hennur Main Road,banaswadi__hennur,431,31,70,fair,1,0.33,0.71,13.02468,77.63144,13.02805,77.6328,4
+R280,Hennuru - Bagaluru Road,banaswadi__hennur,491,27,48,poor,2,0.45,0.83,13.02805,77.6328,13.03145,77.6357,3
+R281,Hennur Road,banaswadi__hennur,198,13,69,fair,1,0.32,0.64,13.03145,77.6357,13.03268,77.63701,3
+R282,Hennuru - Bagaluru Road,banaswadi__hennur,509,33,69,fair,2,0.44,0.8,13.03268,77.63701,13.03617,77.64001,4
+R283,Hennuru - Bagaluru Road,banaswadi__hennur,126,14,66,fair,0,0.36,0.83,13.03617,77.64001,13.0352,77.63954,3
+R284,Local road,banaswadi__hennur,62,9,41,poor,0,0.37,0.61,13.03509,77.6397,13.03499,77.64001,4
+R285,Local road,hennur__kalyan_nagar,62,11,35,poor,0,0.51,0.79,13.03499,77.64001,13.03509,77.6397,4
+R286,Hennuru - Bagaluru Road,hennur__kalyan_nagar,806,54,55,fair,1,0.55,0.57,13.03509,77.6397,13.03,77.63468,6
+R287,Hennuru - Bagaluru Road,hennur__kalyan_nagar,288,16,40,poor,2,0.36,0.57,13.03,77.63468,13.02799,77.63305,3
+R288,Hennur Main Road,hennur__kalyan_nagar,173,17,69,fair,1,0.52,0.5,13.02799,77.63305,13.0267,77.63214,2
+R289,2nd Cross Road,hennur__kalyan_nagar,174,29,44,poor,1,0.53,0.69,13.0267,77.63214,13.02618,77.63365,2
+R290,5th A Cross,hennur__kalyan_nagar,364,56,42,poor,2,0.58,0.54,13.02648,77.6338,13.02618,77.6366,5
+R291,5th A Cross Road,hennur__kalyan_nagar,371,34,51,poor,2,0.45,0.8,13.02618,77.6366,13.02549,77.63994,3
+R292,SS Ashram Road,hebbal__kalyan_nagar,841,77,49,poor,5,0.6,0.67,13.03584,77.59702,13.03486,77.60465,5
+R293,Sulthanpalya Main Road,hebbal__kalyan_nagar,549,54,50,poor,3,0.41,0.46,13.03486,77.60465,13.0299,77.60472,3
+R294,Manorayana Palya Main Road,hebbal__kalyan_nagar,313,32,57,fair,1,0.72,0.66,13.0299,77.60472,13.02926,77.60753,3
+R295,KHB Main Road,hebbal__kalyan_nagar,114,8,55,fair,1,0.71,0.52,13.02926,77.60753,13.03015,77.60805,2
+R296,Local road,hebbal__kalyan_nagar,781,72,77,good,2,0.64,0.54,13.03005,77.60849,13.02649,77.61443,7
+R297,Shampura Main Road,hebbal__kalyan_nagar,968,88,53,poor,4,0.45,0.71,13.02649,77.61443,13.02845,77.6206,11
+R298,Local road,hebbal__kalyan_nagar,171,19,61,fair,1,0.57,0.45,13.02845,77.6206,13.02698,77.62032,3
+R299,80 Feet Road,hebbal__kalyan_nagar,1117,77,53,poor,4,0.52,0.6,13.02698,77.62032,13.02546,77.63049,2
+R300,80 Feet Main Road,hebbal__kalyan_nagar,125,8,57,fair,1,0.48,0.73,13.02546,77.63049,13.02646,77.63101,2
+R301,Local road,hebbal__kalyan_nagar,86,12,84,good,0,0.61,0.49,13.02646,77.63101,13.02625,77.63178,2
+R302,Hennur Main Road,hebbal__kalyan_nagar,197,21,70,fair,1,0.37,0.52,13.02625,77.63178,13.02468,77.63144,3
+R303,CMR Road,hebbal__kalyan_nagar,935,95,62,fair,3,0.63,0.62,13.02468,77.63144,13.02196,77.6396,2
+R304,5th Main Road,hebbal__kalyan_nagar,339,31,81,good,0,0.65,0.53,13.02196,77.6396,13.02501,77.6399,2
+R305,SS Ashram Road,hebbal__hennur,841,77,60,fair,4,0.53,0.81,13.03584,77.59702,13.03486,77.60465,5
+R306,Sulthanpalya Main Road,hebbal__hennur,549,54,71,fair,1,0.6,0.57,13.03486,77.60465,13.0299,77.60472,3
+R307,Manorayana Palya Main Road,hebbal__hennur,313,32,69,fair,1,0.47,0.58,13.0299,77.60472,13.02926,77.60753,3
+R308,KHB Main Road,hebbal__hennur,114,8,64,fair,0,0.52,0.68,13.02926,77.60753,13.03015,77.60805,2
+R309,Local road,hebbal__hennur,781,72,58,fair,2,0.48,0.79,13.03005,77.60849,13.02649,77.61443,7
+R310,Shampura Main Road,hebbal__hennur,968,88,44,poor,6,0.53,0.51,13.02649,77.61443,13.02845,77.6206,11
+R311,Local road,hebbal__hennur,171,19,66,fair,1,0.59,0.58,13.02845,77.6206,13.02698,77.62032,3
+R312,80 Feet Road,hebbal__hennur,1117,77,59,fair,5,0.64,0.68,13.02698,77.62032,13.02546,77.63049,2
+R313,80 Feet Main Road,hebbal__hennur,335,22,75,good,1,0.54,0.71,13.02546,77.63049,13.02761,77.63247,5
+R314,Hennur Main Road,hebbal__hennur,60,3,46,poor,0,0.7,0.77,13.02761,77.63247,13.02805,77.6328,2
+R315,Hennuru - Bagaluru Road,hebbal__hennur,491,27,48,poor,3,0.44,0.67,13.02805,77.6328,13.03145,77.6357,3
+R316,Hennur Road,hebbal__hennur,198,13,49,poor,0,0.58,0.72,13.03145,77.6357,13.03268,77.63701,3
+R317,Hennuru - Bagaluru Road,hebbal__hennur,509,33,64,fair,1,0.35,0.61,13.03268,77.63701,13.03617,77.64001,4
+R318,Hennuru - Bagaluru Road,hebbal__hennur,126,14,73,fair,0,0.67,0.51,13.03617,77.64001,13.0352,77.63954,3
+R319,Local road,hebbal__hennur,62,9,40,poor,0,0.51,0.69,13.03509,77.6397,13.03499,77.64001,4
+R320,SS Ashram Road,hebbal__rt_nagar,278,27,55,fair,1,0.66,0.64,13.03584,77.59702,13.03522,77.5995,2
+R321,4th Main Road,hebbal__rt_nagar,346,52,65,fair,1,0.49,0.73,13.03522,77.5995,13.03212,77.59914,2
+R322,4th Cross Road,hebbal__rt_nagar,115,22,70,fair,0,0.48,0.47,13.03212,77.59914,13.03214,77.59808,2
+R323,Local road,hebbal__rt_nagar,409,42,65,fair,2,0.64,0.71,13.03214,77.59808,13.02845,77.59796,2
+R324,Local road,hebbal__rt_nagar,519,50,67,fair,1,0.65,0.64,13.02845,77.59796,13.02419,77.59702,3
+R325,Dinnur Main Road,hebbal__rt_nagar,256,22,82,good,0,0.45,0.56,13.02419,77.59702,13.02471,77.59472,2
+R326,9th Cross Road,hebbal__rt_nagar,422,43,57,fair,1,0.48,0.56,13.02471,77.59472,13.02102,77.59374,2
+R327,4th Main Road,hebbal__rt_nagar,118,22,66,fair,0,0.42,0.69,13.02102,77.59374,13.02075,77.59479,2
+R328,4th Main Road,malleshwaram__rt_nagar,164,19,72,fair,0,0.05,0.44,12.99469,77.56916,12.99327,77.5696,2
+R329,Mill Corner Road,malleshwaram__rt_nagar,206,15,61,fair,1,0.08,0.72,12.99327,77.5696,12.99342,77.57149,2
+R330,South End Road,malleshwaram__rt_nagar,274,22,75,good,1,0.09,0.67,12.99342,77.57149,12.99391,77.57394,3
+R331,Link Road,malleshwaram__rt_nagar,292,23,64,fair,1,0.09,0.61,12.99391,77.57394,12.99191,77.57542,3
+R332,Sheshadripuram Main Road,malleshwaram__rt_nagar,1019,77,75,good,2,0.07,0.7,12.99191,77.57542,12.99851,77.58195,4
+R333,Sheshadripuram Main Road,malleshwaram__rt_nagar,138,11,56,fair,1,0.07,0.55,12.99857,77.58194,12.99936,77.58289,2
+R334,Gutahalli Palace Main Road,malleshwaram__rt_nagar,63,6,84,good,0,0.08,0.58,12.99936,77.58289,12.99938,77.58347,2
+R335,Local road,malleshwaram__rt_nagar,152,14,56,fair,0,0.1,0.45,12.99938,77.58347,13.0004,77.58408,3
+R336,Sankey Road,malleshwaram__rt_nagar,271,15,68,fair,1,0.07,0.38,13.0004,77.58408,13.00285,77.58405,2
+R337,Bellary Road,malleshwaram__rt_nagar,876,49,93,good,0,0.1,0.42,13.00285,77.58405,13.01075,77.58379,3
+R338,Local road,malleshwaram__rt_nagar,381,34,77,good,0,0.07,0.68,13.01075,77.58379,13.01418,77.58379,3
+R339,Jayamahal Road,malleshwaram__rt_nagar,982,65,64,fair,3,0.07,0.49,13.0145,77.58384,13.01003,77.59066,8
+R340,CQAL Road,malleshwaram__rt_nagar,377,33,60,fair,1,0.07,0.47,13.01003,77.59066,13.01197,77.59346,2
+R341,CQAL Road,malleshwaram__rt_nagar,219,17,91,good,0,0.09,0.59,13.01189,77.5935,13.0119,77.59552,2
+R342,JC Nagar Main Road,malleshwaram__rt_nagar,543,38,74,fair,2,0.08,0.52,13.0119,77.59552,13.01626,77.59766,4
+R343,2nd Main Road,malleshwaram__rt_nagar,229,24,63,fair,0,0.1,0.43,13.01626,77.59766,13.0171,77.59573,2
+R344,14th A Cross Road,malleshwaram__rt_nagar,305,35,60,fair,1,0.06,0.57,13.0171,77.59573,13.01958,77.59684,4
+R345,Taralabalu Marg,malleshwaram__rt_nagar,118,13,89,good,0,0.08,0.61,13.01958,77.59684,13.0199,77.5958,2
+R346,9th Cross Road,malleshwaram__rt_nagar,63,15,70,fair,0,0.09,0.71,13.019899,77.595802,13.020447,77.59597,2
+R347,4th Main Road,malleshwaram__rt_nagar,132,21,78,good,0,0.05,0.56,13.02045,77.59597,13.02075,77.59479,2
+R348,4th Main Road,rt_nagar__shivajinagar,261,40,71,fair,1,0.45,0.53,13.02075,77.59479,13.02015,77.59712,2
+R349,14th A Cross Road,rt_nagar__shivajinagar,376,44,79,good,1,0.37,0.57,13.02015,77.59712,13.0171,77.59573,5
+R350,2nd Main Road,rt_nagar__shivajinagar,229,21,82,good,0,0.43,0.58,13.0171,77.59573,13.01626,77.59766,2
+R351,JC Nagar Main Road,rt_nagar__shivajinagar,1250,101,55,fair,3,0.37,0.44,13.01626,77.59766,13.00607,77.59311,8
+R352,Jayamahal Road,rt_nagar__shivajinagar,1366,86,46,poor,5,0.4,0.64,13.00607,77.59311,12.99421,77.59588,4
+R353,Cantonment Station Road,rt_nagar__shivajinagar,87,5,56,fair,0,0.44,0.45,12.99421,77.59588,12.99404,77.59666,2
+R354,Cantonment Station Road,rt_nagar__shivajinagar,430,25,64,fair,2,0.44,0.69,12.99404,77.59666,12.99229,77.60004,5
+R355,Hazrat Kambal Posh Road,rt_nagar__shivajinagar,845,79,52,poor,5,0.49,0.46,12.99184,77.59993,12.98606,77.60499,4
+R356,SS Ashram Road,hebbal__yelahanka,846,82,67,fair,1,0.35,0.65,13.03584,77.59702,13.03757,77.58949,6
+R357,Local road,hebbal__yelahanka,599,56,85,good,0,0.41,0.7,13.03757,77.58949,13.03242,77.588,5
+R358,Local road,hebbal__yelahanka,809,73,64,fair,3,0.67,0.45,13.03257,77.58769,13.03961,77.58937,6
+R359,Hebbal Flyover,hebbal__yelahanka,259,23,61,fair,1,0.5,0.7,13.03961,77.58937,13.04186,77.58994,2
+R360,Hebbal Flyover,hebbal__yelahanka,235,35,61,fair,1,0.64,0.68,13.04186,77.58994,13.04384,77.59072,3
+R361,Hebbal Flyover,hebbal__yelahanka,287,26,76,good,1,0.38,0.5,13.04384,77.59072,13.04636,77.59125,3
+R362,Bellary Road,hebbal__yelahanka,5081,288,75,good,12,0.64,0.53,13.04636,77.59125,13.09123,77.59667,13
+R363,Local road,hebbal__yelahanka,799,59,51,poor,4,0.51,0.47,13.09123,77.59667,13.0981,77.59865,5
+R364,Shivanahalli Main Road,hebbal__yelahanka,177,16,57,fair,0,0.55,0.72,13.098099,77.598647,13.099047,77.597336,2
+R365,Railway Station Road,hebbal__yelahanka,141,14,60,fair,0,0.49,0.58,13.09905,77.59734,13.09989,77.59635,2
+R366,Local road,hebbal__yelahanka,91,14,64,fair,0,0.54,0.66,13.09989,77.59635,13.1007,77.59641,2
+R367,Jalahalli 1st Main Road,jalahalli__yelahanka,379,42,80,good,1,0.1,0.74,13.04507,77.54779,13.0417,77.5472,3
+R368,Outer Ring Road,jalahalli__yelahanka,4990,378,64,fair,16,0.07,0.54,13.0417,77.5472,13.04306,77.59027,20
+R369,Srinagar - Kanyakumari Highway,jalahalli__yelahanka,411,17,69,fair,2,0.09,0.67,13.04306,77.59027,13.04655,77.59137,4
+R370,Bellary Road,jalahalli__yelahanka,5057,287,63,fair,9,0.08,0.7,13.04655,77.59137,13.09123,77.59667,13
+R371,Local road,jalahalli__yelahanka,799,59,50,poor,2,0.05,0.42,13.09123,77.59667,13.0981,77.59865,5
+R372,Shivanahalli Main Road,jalahalli__yelahanka,177,16,66,fair,0,0.06,0.64,13.098099,77.598647,13.099047,77.597336,2
+R373,Railway Station Road,jalahalli__yelahanka,141,14,56,fair,0,0.1,0.73,13.09905,77.59734,13.09989,77.59635,2
+R374,Local road,jalahalli__yelahanka,91,14,52,poor,1,0.05,0.65,13.09989,77.59635,13.1007,77.59641,2
+R375,Local road,hennur__yelahanka,62,11,39,poor,0,0.53,0.77,13.03499,77.64001,13.03509,77.6397,4
+R376,Hennuru - Bagaluru Road,hennur__yelahanka,132,16,67,fair,1,0.31,0.84,13.03509,77.6397,13.03437,77.63896,3
+R377,Hennuru - Bagaluru Road,hennur__yelahanka,979,63,38,poor,5,0.6,0.59,13.03437,77.63896,13.04216,77.64194,8
+R378,Hennur Bagalur Road,hennur__yelahanka,5100,284,35,poor,26,0.61,0.72,13.04216,77.64194,13.0841,77.65416,31
+R379,Hennur Bagalur Main Road,hennur__yelahanka,1046,60,56,fair,3,0.47,0.71,13.0841,77.65416,13.09322,77.65427,8
+R380,Kannur Main Road,hennur__yelahanka,179,12,50,poor,0,0.4,0.61,13.09322,77.65427,13.09378,77.65283,3
+R381,Kannuru Main Road,hennur__yelahanka,2018,132,43,poor,6,0.33,0.52,13.09378,77.65283,13.10135,77.63615,11
+R382,Kogilu Main Road Underpass,hennur__yelahanka,2215,146,42,poor,12,0.55,0.54,13.10135,77.63615,13.10354,77.61636,6
+R383,Kogilu Main Road,hennur__yelahanka,1775,120,50,poor,10,0.35,0.56,13.10354,77.61636,13.10364,77.60025,9
+R384,Bhagyada Bagilu Road,hennur__yelahanka,473,39,71,fair,2,0.51,0.8,13.10364,77.60025,13.10006,77.59799,3
+R385,Local road,hennur__yelahanka,176,27,50,poor,1,0.3,0.64,13.10006,77.59799,13.10034,77.59641,3
+R386,Jalahalli 1st Main Road,jalahalli__yeshwanthpur,379,42,79,good,1,0.25,0.7,13.04507,77.54779,13.0417,77.5472,3
+R387,Outer Ring Road,jalahalli__yeshwanthpur,848,66,63,fair,3,0.35,0.5,13.0417,77.5472,13.04412,77.55462,3
+R388,Outer Ring Road,jalahalli__yeshwanthpur,863,67,73,fair,3,0.23,0.79,13.04412,77.55462,13.04162,77.54719,4
+R389,Outer Ring Road,jalahalli__yeshwanthpur,1743,184,65,fair,7,0.23,0.63,13.04162,77.54719,13.02896,77.54008,4
+R390,Tumkur Road,jalahalli__yeshwanthpur,1201,95,46,poor,3,0.24,0.69,13.02896,77.54008,13.02349,77.54964,2
+R391,Local road,jalahalli__yeshwanthpur,136,33,71,fair,0,0.24,0.49,13.02349,77.54964,13.02363,77.55056,5
+R392,Sharadambal Temple Road,jalahalli__peenya,245,35,37,poor,1,0.2,0.58,13.04541,77.54791,13.04633,77.54585,2
+R393,Raghavendra Temple Road,jalahalli__peenya,401,62,39,poor,2,0.2,0.83,13.04633,77.54585,13.04747,77.54235,3
+R394,HMT Main Road,jalahalli__peenya,507,46,51,poor,1,0.23,0.73,13.04747,77.54235,13.04392,77.53947,4
+R395,Local road,jalahalli__peenya,97,9,43,poor,0,0.22,0.76,13.04392,77.53947,13.04314,77.53924,3
+R396,HMT Link Road,jalahalli__peenya,918,85,60,fair,4,0.24,0.73,13.04314,77.53924,13.03669,77.53515,8
+R397,Pipeline Road,jalahalli__peenya,1335,97,46,poor,5,0.18,0.6,13.03669,77.53515,13.04372,77.52532,8
+R398,1st Cross Road,jalahalli__peenya,725,52,50,poor,5,0.26,0.77,13.04372,77.52532,13.03786,77.52239,3
+R399,Tumkur Road,jalahalli__peenya,79,20,33,critical,1,0.27,0.77,13.03786,77.52239,13.03794,77.52182,3
+R400,Police Station Road,jalahalli__peenya,681,61,36,poor,4,0.22,0.5,13.03794,77.52182,13.03195,77.5204,2
+R401,1st Main Road,jalahalli__peenya,220,20,62,fair,0,0.29,0.85,13.03195,77.5204,13.03,77.51998,2
+R402,Local road,hebbal__jalahalli,439,44,62,fair,2,0.73,0.72,13.0358,77.59701,13.03921,77.59623,5
+R403,Vishwanatha Nagenhalli Main Road,hebbal__jalahalli,768,69,86,good,1,0.66,0.55,13.03921,77.59623,13.04125,77.58968,7
+R404,Bhoopasandra Main Road,hebbal__jalahalli,1796,166,85,good,1,0.44,0.42,13.04125,77.58968,13.04255,77.57326,7
+R405,Sanjaynagar Main Road,hebbal__jalahalli,191,17,75,good,1,0.65,0.73,13.04255,77.57326,13.04404,77.5741,3
+R406,D Rajgopal Road,hebbal__jalahalli,429,41,53,poor,1,0.65,0.68,13.04404,77.5741,13.0467,77.57189,7
+R407,Local road,hebbal__jalahalli,135,14,86,good,0,0.65,0.59,13.0467,77.57189,13.04709,77.57097,5
+R408,Outer Ring Road,hebbal__jalahalli,2727,204,80,good,4,0.55,0.65,13.04709,77.57097,13.04162,77.54719,10
+R409,Local road,hebbal__jalahalli,236,24,49,poor,1,0.46,0.72,13.04162,77.54719,13.04113,77.54527,3
+R410,Local road,hebbal__jalahalli,214,19,78,good,0,0.65,0.74,13.04113,77.54527,13.04168,77.54716,3
+R411,Jalahalli 1st Main Road,hebbal__jalahalli,379,34,55,fair,2,0.7,0.74,13.0417,77.5472,13.04507,77.54779,3
+R412,1st Main Road,peenya__yeshwanthpur,220,20,33,critical,1,0.31,0.61,13.03,77.51998,13.03195,77.5204,2
+R413,Police Station Road,peenya__yeshwanthpur,681,63,65,fair,2,0.3,0.63,13.03195,77.5204,13.03794,77.52182,2
+R414,Tumkur Road,peenya__yeshwanthpur,2048,154,57,fair,10,0.19,0.78,13.03794,77.52182,13.02987,77.53849,7
+R415,Tumkur Road,peenya__yeshwanthpur,1400,112,43,poor,9,0.21,0.85,13.02987,77.53849,13.02349,77.54964,2
+R416,Local road,peenya__yeshwanthpur,136,33,28,critical,1,0.36,0.62,13.02349,77.54964,13.02363,77.55056,5
+R417,1st Main Road,peenya__rajajinagar,148,14,68,fair,1,0.16,0.65,13.03,77.51998,13.0287,77.51971,2
+R418,Peenya Inner Ring Road,peenya__rajajinagar,1892,213,44,poor,13,0.2,0.7,13.0287,77.51971,13.0221,77.53286,9
+R419,Kanteerava Studio Main Road,peenya__rajajinagar,1193,89,61,fair,3,0.15,0.73,13.0221,77.53286,13.01818,77.5428,5
+R420,Shankarnagar Main Road,peenya__rajajinagar,762,69,48,poor,2,0.23,0.7,13.01818,77.5428,13.01161,77.54406,8
+R421,7th Main Road,peenya__rajajinagar,340,36,43,poor,3,0.19,0.63,13.01161,77.54406,13.00858,77.54354,2
+R422,12th Cross Road,peenya__rajajinagar,562,39,70,fair,1,0.25,0.82,13.00858,77.54354,13.00768,77.54863,2
+R423,Chord Road,peenya__rajajinagar,337,25,59,fair,1,0.18,0.7,13.00768,77.54863,13.00483,77.54905,4
+R424,Rajajinagar 1st Block Flyover,peenya__rajajinagar,323,18,67,fair,1,0.29,0.6,13.00483,77.54905,13.00198,77.54952,3
+R425,Chord Road,peenya__rajajinagar,745,41,70,fair,2,0.15,0.77,13.00198,77.54952,12.99538,77.55082,3
+R426,Manjunath Nagar Flyover,peenya__rajajinagar,381,27,45,poor,2,0.18,0.66,12.99538,77.55082,12.99196,77.55104,3
+R427,Chord Road,peenya__rajajinagar,218,30,41,poor,1,0.18,0.69,12.99196,77.55104,12.9901,77.55077,4
+R428,41st Cross Road,peenya__rajajinagar,134,14,65,fair,0,0.19,0.79,12.9901,77.55077,12.99004,77.552,2
+R429,41st Cross Road,rajajinagar__yeshwanthpur,134,14,76,good,0,0.29,0.62,12.99004,77.552,12.9901,77.55077,2
+R430,Chord Road,rajajinagar__yeshwanthpur,610,59,53,poor,3,0.19,0.67,12.9901,77.55077,12.99532,77.55061,5
+R431,Chord Road,rajajinagar__yeshwanthpur,739,44,48,poor,4,0.29,0.44,12.99532,77.55061,13.0018,77.5494,4
+R432,Rajajinagar 1st Block Flyover,rajajinagar__yeshwanthpur,334,19,55,fair,2,0.33,0.63,13.0018,77.5494,13.00477,77.54891,2
+R433,Chord Road,rajajinagar__yeshwanthpur,1198,73,76,good,2,0.23,0.66,13.00477,77.54891,13.01312,77.55377,9
+R434,Local road,rajajinagar__yeshwanthpur,190,11,48,poor,1,0.31,0.48,13.01356,77.55393,13.01526,77.55391,3
+R435,Local road,rajajinagar__yeshwanthpur,526,34,63,fair,1,0.21,0.71,13.01526,77.55391,13.01985,77.55276,5
+R436,Nelamangala - Majestic Service Road,rajajinagar__yeshwanthpur,1201,79,66,fair,3,0.31,0.7,13.01985,77.55276,13.02631,77.5442,4
+R437,Tumkur Road,rajajinagar__yeshwanthpur,686,58,50,poor,4,0.25,0.44,13.02645,77.54422,13.02349,77.54964,3
+R438,Local road,rajajinagar__yeshwanthpur,136,33,61,fair,1,0.23,0.62,13.02349,77.54964,13.02363,77.55056,5
+R439,4th Main Road,malleshwaram__rajajinagar,164,18,71,fair,0,0.05,0.57,12.99469,77.56916,12.99327,77.5696,2
+R440,Mill Corner Road,malleshwaram__rajajinagar,139,11,69,fair,0,0.1,0.38,12.99327,77.5696,12.99337,77.56836,3
+R441,7th Main Road,malleshwaram__rajajinagar,370,24,93,good,0,0.1,0.5,12.99337,77.56836,12.99352,77.56495,2
+R442,Puttaswamy Road,malleshwaram__rajajinagar,163,15,56,fair,1,0.1,0.46,12.99352,77.56495,12.99372,77.56346,2
+R443,Local road,malleshwaram__rajajinagar,209,27,86,good,0,0.08,0.64,12.99372,77.56346,12.99186,77.56311,2
+R444,2nd Main Road,malleshwaram__rajajinagar,594,59,81,good,1,0.08,0.37,12.99186,77.56311,12.99102,77.5579,4
+R445,Local road,malleshwaram__rajajinagar,75,7,93,good,0,0.08,0.38,12.991,77.55791,12.99066,77.55731,2
+R446,41st Cross Road,malleshwaram__rajajinagar,600,56,75,good,1,0.08,0.62,12.99066,77.55731,12.99004,77.552,3
+R447,4th Main Road,malleshwaram__yeshwanthpur,164,18,83,good,0,0.27,0.62,12.99469,77.56916,12.99327,77.5696,2
+R448,Mill Corner Road,malleshwaram__yeshwanthpur,139,9,60,fair,1,0.33,0.52,12.99327,77.5696,12.99337,77.56836,3
+R449,1st Main Road,malleshwaram__yeshwanthpur,298,21,83,good,0,0.34,0.58,12.99337,77.56836,12.99486,77.56637,3
+R450,1st Main Road,malleshwaram__yeshwanthpur,2641,173,59,fair,11,0.27,0.47,12.99486,77.56637,13.01552,77.55536,11
+R451,Tumkur Road,malleshwaram__yeshwanthpur,525,45,47,poor,2,0.21,0.7,13.01552,77.55536,13.01891,77.5532,5
+R452,Local road,malleshwaram__yeshwanthpur,122,10,83,good,0,0.23,0.63,13.01891,77.5532,13.01985,77.55276,3
+R453,Nelamangala - Majestic Service Road,malleshwaram__yeshwanthpur,1201,79,63,fair,5,0.25,0.44,13.01985,77.55276,13.02631,77.5442,4
+R454,Tumkur Road,malleshwaram__yeshwanthpur,686,58,77,good,2,0.18,0.55,13.02645,77.54422,13.02349,77.54964,3
+R455,Local road,malleshwaram__yeshwanthpur,136,33,86,good,0,0.29,0.7,13.02349,77.54964,13.02363,77.55056,5
+R456,41st Cross Road,rajajinagar__vijayanagar,134,19,60,fair,1,0.1,0.47,12.99004,77.552,12.9901,77.55077,2
+R457,Chord Road,rajajinagar__vijayanagar,1313,125,60,fair,6,0.06,0.42,12.9901,77.55077,12.97845,77.54909,3
+R458,Magadi Road Tollgate Underpass,rajajinagar__vijayanagar,681,44,64,fair,1,0.1,0.48,12.97845,77.54909,12.97413,77.5462,7
+R459,Chord Road,rajajinagar__vijayanagar,1881,116,86,good,3,0.07,0.4,12.97413,77.5462,12.96435,77.53475,8
+R460,Subbanna Garden Main road,rajajinagar__vijayanagar,541,53,79,good,1,0.08,0.7,12.96435,77.53475,12.96487,77.52987,4
+R461,Local road,nagarbhavi__vijayanagar,122,24,55,fair,0,0.1,0.5,12.95998,77.51008,12.96106,77.5103,2
+R462,Mallathahalli Road,nagarbhavi__vijayanagar,349,28,80,good,0,0.09,0.51,12.96101,77.50992,12.96098,77.51298,5
+R463,Local road,nagarbhavi__vijayanagar,673,61,79,good,2,0.07,0.49,12.96098,77.51298,12.95849,77.5186,5
+R464,Local road,nagarbhavi__vijayanagar,84,9,78,good,0,0.09,0.64,12.95849,77.5186,12.95896,77.51912,3
+R465,Nagarabhavi Road,nagarbhavi__vijayanagar,79,5,52,poor,0,0.09,0.5,12.95896,77.51912,12.95963,77.51937,2
+R466,80 Feet Road,nagarbhavi__vijayanagar,1015,70,52,poor,3,0.09,0.44,12.95963,77.51937,12.95731,77.52822,5
+R467,Local road,nagarbhavi__vijayanagar,401,31,60,fair,1,0.05,0.62,12.95731,77.52822,12.96055,77.52964,3
+R468,6th Cross Road,nagarbhavi__vijayanagar,355,32,76,good,1,0.06,0.68,12.96055,77.52964,12.96367,77.5304,3
+R469,1st Main Road,nagarbhavi__vijayanagar,115,13,49,poor,0,0.09,0.68,12.96367,77.5304,12.96471,77.53044,2
+R470,Local road,nagarbhavi__vijayanagar,64,10,81,good,0,0.1,0.46,12.964709,77.530435,12.964865,77.529869,2
+R471,10th Cross Road,rr_nagar__vijayanagar,63,10,78,good,0,0.09,0.63,12.927172,77.515438,12.927316,77.514881,2
+R472,Local road,rr_nagar__vijayanagar,208,31,76,good,0,0.06,0.48,12.92732,77.51488,12.92918,77.51508,2
+R473,18th Cross Road,rr_nagar__vijayanagar,60,6,56,fair,0,0.05,0.73,12.92918,77.51508,12.92951,77.51463,2
+R474,Kenchenahalli Main Road,rr_nagar__vijayanagar,872,62,50,poor,6,0.1,0.75,12.92951,77.51463,12.93631,77.51825,7
+R475,Mysore Road,rr_nagar__vijayanagar,1210,58,56,fair,5,0.06,0.6,12.93631,77.51825,12.94337,77.52622,10
+R476,Bangalore-Mysore Road,rr_nagar__vijayanagar,80,3,68,fair,0,0.1,0.57,12.94337,77.52622,12.94389,77.52673,2
+R477,Nayandahalli Flyover,rr_nagar__vijayanagar,779,33,57,fair,2,0.06,0.74,12.94389,77.52673,12.94741,77.53281,5
+R478,Mysore Road,rr_nagar__vijayanagar,838,37,77,good,2,0.08,0.67,12.94741,77.53281,12.95231,77.5369,7
+R479,Chord Road,rr_nagar__vijayanagar,971,62,73,fair,2,0.06,0.74,12.95231,77.5369,12.95999,77.533,6
+R480,Chandra Layout Main Road,rr_nagar__vijayanagar,379,28,58,fair,1,0.07,0.73,12.95999,77.533,12.96055,77.52964,3
+R481,6th Cross Road,rr_nagar__vijayanagar,355,32,72,fair,1,0.08,0.49,12.96055,77.52964,12.96367,77.5304,3
+R482,1st Main Road,rr_nagar__vijayanagar,115,13,60,fair,0,0.07,0.8,12.96367,77.5304,12.96471,77.53044,2
+R483,Local road,rr_nagar__vijayanagar,64,10,46,poor,0,0.1,0.63,12.964709,77.530435,12.964865,77.529869,2
+R484,Local road,nagarbhavi__rr_nagar,122,24,44,poor,1,0.1,0.61,12.95998,77.51008,12.96106,77.5103,2
+R485,Mallathahalli Road,nagarbhavi__rr_nagar,349,28,53,poor,1,0.06,0.79,12.96101,77.50992,12.96098,77.51298,5
+R486,Local road,nagarbhavi__rr_nagar,440,42,51,poor,1,0.08,0.59,12.96098,77.51298,12.95931,77.51664,4
+R487,Nagarabhavi Underpass,nagarbhavi__rr_nagar,1045,51,53,poor,2,0.07,0.64,12.95931,77.51664,12.95186,77.52099,10
+R488,Outer Ring Road,nagarbhavi__rr_nagar,593,25,70,fair,2,0.09,0.74,12.95186,77.52099,12.94758,77.52427,2
+R489,Nayandahalli Underpass,nagarbhavi__rr_nagar,321,14,54,poor,2,0.09,0.56,12.94758,77.52427,12.94603,77.52672,4
+R490,Outer Ring Road,nagarbhavi__rr_nagar,230,21,38,poor,1,0.06,0.69,12.94603,77.52672,12.94594,77.52876,3
+R491,Mysore Road,nagarbhavi__rr_nagar,1546,122,36,poor,11,0.09,0.73,12.9457,77.52893,12.93639,77.51873,11
+R492,Kenchenahalli Main Road,nagarbhavi__rr_nagar,1130,79,41,poor,5,0.06,0.52,12.93639,77.51873,12.92743,77.51441,7
+R493,10th Cross Road,nagarbhavi__rr_nagar,115,17,54,poor,0,0.1,0.61,12.92743,77.51441,12.92717,77.51544,2
+R494,Local road,banashankari__nagarbhavi,65,12,81,good,0,0.09,0.65,12.92567,77.54635,12.92621,77.54658,2
+R495,Local road,banashankari__nagarbhavi,83,18,59,fair,0,0.07,0.55,12.92621,77.54658,12.92579,77.54721,2
+R496,Local road,banashankari__nagarbhavi,129,24,72,fair,0,0.09,0.51,12.92579,77.54721,12.92669,77.54796,2
+R497,Outer Ring Road,banashankari__nagarbhavi,4159,314,72,fair,10,0.1,0.56,12.92669,77.54796,12.95181,77.52087,18
+R498,Nagarabhavi Underpass,banashankari__nagarbhavi,987,46,62,fair,5,0.05,0.56,12.95181,77.52087,12.95893,77.51683,9
+R499,Local road,banashankari__nagarbhavi,494,47,68,fair,2,0.07,0.61,12.95885,77.51678,12.96081,77.51272,4
+R500,Mallathahalli Road,banashankari__nagarbhavi,269,21,61,fair,1,0.1,0.52,12.96081,77.51272,12.96106,77.5103,4
+R501,Local road,banashankari__nagarbhavi,122,18,63,fair,0,0.06,0.75,12.96106,77.5103,12.95998,77.51008,2
+R502,Local road,banashankari__rr_nagar,65,12,51,poor,0,0.07,0.53,12.92567,77.54635,12.92621,77.54658,2
+R503,Local road,banashankari__rr_nagar,83,18,53,poor,0,0.05,0.56,12.92621,77.54658,12.92579,77.54721,2
+R504,Local road,banashankari__rr_nagar,129,24,58,fair,0,0.06,0.58,12.92579,77.54721,12.92669,77.54796,2
+R505,Outer Ring Road,banashankari__rr_nagar,2786,206,45,poor,18,0.05,0.68,12.92669,77.54796,12.94391,77.53012,12
+R506,Outer Ring Road,banashankari__rr_nagar,257,26,49,poor,1,0.06,0.45,12.94391,77.53012,12.94523,77.52825,3
+R507,Mysore Road,banashankari__rr_nagar,1455,110,71,fair,3,0.1,0.69,12.94523,77.52825,12.93639,77.51873,10
+R508,Kenchenahalli Main Road,banashankari__rr_nagar,1130,79,64,fair,3,0.09,0.58,12.93639,77.51873,12.92743,77.51441,7
+R509,10th Cross Road,banashankari__rr_nagar,115,17,58,fair,0,0.05,0.57,12.92743,77.51441,12.92717,77.51544,2
+R510,Local road,kengeri__rr_nagar,254,37,39,poor,1,0.07,0.7,12.90807,77.48506,12.90847,77.4873,3
+R511,Dr. Vishnuvardhan Road,kengeri__rr_nagar,3083,215,70,fair,5,0.09,0.51,12.90847,77.4873,12.90408,77.51243,19
+R512,Kenchenahalli Main Road,kengeri__rr_nagar,2722,180,49,poor,19,0.07,0.62,12.90408,77.51243,12.92774,77.51429,18
+R513,10th Cross Road,kengeri__rr_nagar,115,17,36,poor,1,0.07,0.5,12.92743,77.51441,12.92717,77.51544,2
+R514,Local road,kengeri__nagarbhavi,254,44,66,fair,1,0.1,0.57,12.90807,77.48506,12.90847,77.4873,3
+R515,Dr. Vishnuvardhan Road,kengeri__nagarbhavi,522,34,48,poor,2,0.07,0.57,12.90847,77.4873,12.91266,77.48527,4
+R516,Local road,kengeri__nagarbhavi,187,19,54,poor,1,0.09,0.54,12.91266,77.48527,12.91256,77.48373,4
+R517,Local road,kengeri__nagarbhavi,385,52,38,poor,1,0.07,0.69,12.91256,77.48373,12.91523,77.48247,4
+R518,Local road,kengeri__nagarbhavi,67,16,69,fair,0,0.05,0.51,12.91523,77.48247,12.91545,77.48189,2
+R519,Kengeri Main Road,kengeri__nagarbhavi,5857,333,71,fair,16,0.06,0.54,12.91537,77.48187,12.96046,77.50428,21
+R520,Mallathahalli Road,kengeri__nagarbhavi,720,56,63,fair,3,0.05,0.81,12.96046,77.50428,12.96116,77.5108,5
+R521,Mallathahalli Road,kengeri__nagarbhavi,62,9,48,poor,0,0.09,0.49,12.96116,77.5108,12.96106,77.5103,3
+R522,Local road,kengeri__nagarbhavi,122,18,60,fair,0,0.09,0.77,12.96106,77.5103,12.95998,77.51008,2
+R523,Local road,banashankari__kengeri,71,13,41,poor,0,0.09,0.76,12.92567,77.54635,12.92507,77.54612,2
+R524,Local road,banashankari__kengeri,126,20,45,poor,1,0.09,0.62,12.92507,77.54612,12.92548,77.54504,2
+R525,Local road,banashankari__kengeri,121,23,74,fair,0,0.1,0.76,12.92548,77.54504,12.92605,77.54438,3
+R526,Arehalli Main Road,banashankari__kengeri,2095,189,53,poor,11,0.08,0.67,12.92605,77.54438,12.90859,77.53856,14
+R527,Dr. Vishnuvardhan Road,banashankari__kengeri,6245,419,79,good,18,0.07,0.68,12.90859,77.53856,12.90847,77.4873,34
+R528,Local road,banashankari__kengeri,254,37,76,good,1,0.05,0.66,12.90847,77.4873,12.90807,77.48506,3
+R529,Local road,banashankari__basavanagudi,65,12,53,poor,0,0.1,0.64,12.92567,77.54635,12.92621,77.54658,2
+R530,Local road,banashankari__basavanagudi,172,26,83,good,0,0.1,0.7,12.92621,77.54658,12.92527,77.54783,3
+R531,Local road,banashankari__basavanagudi,123,20,87,good,0,0.07,0.45,12.92527,77.54783,12.9252,77.54895,2
+R532,7th A Cross Road,banashankari__basavanagudi,157,28,84,good,0,0.07,0.65,12.9252,77.54895,12.9238,77.54874,2
+R533,Dr Vishnuvardhan Road,banashankari__basavanagudi,198,20,57,fair,1,0.08,0.52,12.92376,77.54901,12.92531,77.54992,2
+R534,Kathriguppe Main Road,banashankari__basavanagudi,1697,116,68,fair,7,0.05,0.59,12.92531,77.54992,12.93521,77.56072,12
+R535,Mount Joy Road,banashankari__basavanagudi,333,38,72,fair,1,0.08,0.57,12.93533,77.56083,12.9376,77.5628,3
+R536,Subbarama Chetty Street,banashankari__basavanagudi,1171,85,75,good,2,0.1,0.44,12.9376,77.5628,12.94002,77.57297,5
+R537,Krishna Rajendra Road,banashankari__basavanagudi,113,6,71,fair,0,0.06,0.52,12.94002,77.57297,12.94063,77.57346,5
+R538,Krishna Rajendra Road,banashankari__basavanagudi,124,7,71,fair,0,0.08,0.6,12.94064,77.57369,12.94176,77.57376,2
+R539,Krishna Rajendra Road,banashankari__basavanagudi,216,30,54,poor,0,0.06,0.55,12.94176,77.57376,12.9437,77.57368,2
+R540,Krishna Rajendra Road,banashankari__basavanagudi,214,33,54,poor,1,0.06,0.69,12.9437,77.57368,12.94199,77.57393,3
+R541,Local road,banashankari__jayanagar,65,12,69,fair,0,0.21,0.5,12.92567,77.54635,12.92621,77.54658,2
+R542,Local road,banashankari__jayanagar,172,26,67,fair,0,0.28,0.5,12.92621,77.54658,12.92527,77.54783,3
+R543,Local road,banashankari__jayanagar,123,20,58,fair,0,0.24,0.44,12.92527,77.54783,12.9252,77.54895,2
+R544,7th A Cross Road,banashankari__jayanagar,157,28,55,fair,0,0.19,0.44,12.9252,77.54895,12.9238,77.54874,2
+R545,Dr Vishnuvardhan Road,banashankari__jayanagar,205,21,71,fair,1,0.3,0.62,12.92376,77.54901,12.92537,77.54991,2
+R546,Outer Ring Road,banashankari__jayanagar,1009,82,67,fair,2,0.29,0.68,12.92537,77.54991,12.9223,77.55856,5
+R547,Outer Ring Road,banashankari__jayanagar,163,16,64,fair,1,0.28,0.6,12.9223,77.55856,12.922,77.56002,2
+R548,30th Main Road,banashankari__jayanagar,912,65,84,good,1,0.24,0.54,12.922,77.56002,12.92955,77.56285,6
+R549,13th Cross Road,banashankari__jayanagar,562,41,53,poor,1,0.17,0.61,12.92955,77.56285,12.9286,77.56793,2
+R550,9th Main Road,banashankari__jayanagar,657,48,79,good,2,0.22,0.48,12.9286,77.56793,12.92413,77.57044,9
+R551,23rd Cross Road,banashankari__jayanagar,345,24,70,fair,1,0.29,0.59,12.92413,77.57044,12.9236,77.57356,3
+R552,13th Cross Road,banashankari__jayanagar,288,21,82,good,1,0.22,0.53,12.9236,77.57356,12.92355,77.57621,2
+R553,36th Cross Road,banashankari__jayanagar,709,52,77,good,1,0.27,0.41,12.92355,77.57621,12.92341,77.58274,2
+R554,Local road,banashankari__jayanagar,161,25,53,poor,0,0.18,0.72,12.92341,77.58274,12.92486,77.58274,2
+R555,Krishna Rajendra Road,basavanagudi__lalbagh,152,18,64,fair,1,0.09,0.4,12.94199,77.57393,12.94063,77.5738,2
+R556,Local road,basavanagudi__lalbagh,336,26,97,good,0,0.07,0.39,12.94063,77.5738,12.94059,77.57687,2
+R557,Kanakapura Main Road,basavanagudi__lalbagh,364,24,64,fair,1,0.06,0.39,12.94059,77.57687,12.94387,77.57687,2
+R558,Local road,basavanagudi__lalbagh,453,32,78,good,1,0.07,0.37,12.94415,77.57686,12.94824,77.57678,3
+R559,Vasavi Temple Road,basavanagudi__lalbagh,251,18,83,good,0,0.09,0.69,12.94824,77.57678,12.95051,77.57677,2
+R560,Krishna Rao Sindhya Road,basavanagudi__lalbagh,386,61,59,fair,2,0.07,0.56,12.95051,77.57677,12.95056,77.58033,2
+R561,Susheela Road,basavanagudi__lalbagh,158,24,62,fair,1,0.09,0.64,12.95056,77.58033,12.95197,77.58055,2
+R562,Local road,basavanagudi__lalbagh,266,43,90,good,0,0.06,0.59,12.95197,77.58055,12.95177,77.58299,2
+R563,Krishna Rajendra Road,basavanagudi__jayanagar,152,18,92,good,0,0.22,0.47,12.94199,77.57393,12.94063,77.5738,2
+R564,Local road,basavanagudi__jayanagar,168,10,71,fair,0,0.26,0.57,12.94063,77.5738,12.94061,77.57532,2
+R565,Kanakapura Road,basavanagudi__jayanagar,459,30,66,fair,2,0.18,0.37,12.94061,77.57532,12.93653,77.57541,3
+R566,Kanakapura Road,basavanagudi__jayanagar,1492,98,64,fair,3,0.27,0.56,12.93653,77.57541,12.92355,77.57632,11
+R567,36th Cross Road,basavanagudi__jayanagar,697,51,83,good,1,0.26,0.48,12.92355,77.57632,12.92341,77.58274,2
+R568,Local road,basavanagudi__jayanagar,161,25,88,good,0,0.23,0.58,12.92341,77.58274,12.92486,77.58274,2
+R569,34th A Cross,jayanagar__lalbagh,80,17,73,fair,0,0.21,0.6,12.92486,77.583,12.92485,77.58374,2
+R570,9th Main Road,jayanagar__lalbagh,1321,96,94,good,0,0.23,0.67,12.92485,77.58374,12.93662,77.58399,7
+R571,15th Cross Road,jayanagar__lalbagh,420,30,78,good,0,0.31,0.49,12.93662,77.58399,12.93669,77.58013,2
+R572,Rashtriya Vidyalaya Road,jayanagar__lalbagh,1544,137,92,good,1,0.3,0.58,12.93669,77.58013,12.95056,77.57997,4
+R573,Susheela Road,jayanagar__lalbagh,158,24,84,good,0,0.29,0.37,12.95056,77.58033,12.95197,77.58055,2
+R574,Local road,jayanagar__lalbagh,266,43,93,good,0,0.31,0.39,12.95197,77.58055,12.95177,77.58299,2
+R575,34th A Cross,jayanagar__jp_nagar,80,17,52,poor,0,0.21,0.48,12.92486,77.583,12.92485,77.58374,2
+R576,9th Main Road,jayanagar__jp_nagar,222,23,59,fair,1,0.24,0.74,12.92533,77.58374,12.92339,77.58377,3
+R577,36th Cross Road,jayanagar__jp_nagar,231,15,81,good,0,0.22,0.64,12.92339,77.58377,12.92336,77.58589,2
+R578,11th Main Road,jayanagar__jp_nagar,701,50,62,fair,3,0.31,0.49,12.92336,77.58589,12.91709,77.58586,3
+R579,24th Main Road,jayanagar__jp_nagar,1256,91,76,good,2,0.19,0.65,12.91709,77.58586,12.90574,77.58576,3
+R580,17th Cross Road,jayanagar__jp_nagar,274,45,61,fair,1,0.3,0.72,12.90574,77.58576,12.90574,77.58829,2
+R581,20th Main Road,jayanagar__jp_nagar,61,14,62,fair,0,0.15,0.73,12.90574,77.58829,12.90629,77.58828,2
+R582,Outer Ring Road,jayanagar__jp_nagar,280,25,90,good,0,0.26,0.48,12.90629,77.58828,12.9063,77.5857,2
+R583,Bannerghatta Road,bannerghatta__jp_nagar,147,10,61,fair,1,0.24,0.69,12.89539,77.59958,12.8941,77.59925,2
+R584,Bannerghatta Road,bannerghatta__jp_nagar,1543,98,53,poor,4,0.18,0.69,12.8941,77.59925,12.90727,77.60057,9
+R585,Outer Ring Road,bannerghatta__jp_nagar,1634,149,44,poor,9,0.27,0.53,12.90727,77.60057,12.9063,77.5857,4
+R586,Ragigudda-Silk Board Integrated Flyover,btm__jp_nagar,1089,123,61,fair,4,0.26,0.74,12.9166,77.6101,12.9166,77.62008,5
+R587,Ramp A,btm__jp_nagar,298,34,64,fair,1,0.25,0.49,12.9166,77.62008,12.91881,77.62138,5
+R588,Silkboard Double Decker Flyover,btm__jp_nagar,655,74,73,fair,2,0.22,0.69,12.91881,77.62138,12.91452,77.62439,9
+R589,Hosur Road,btm__jp_nagar,623,35,70,fair,3,0.28,0.55,12.91452,77.62439,12.9097,77.62736,2
+R590,Hosur Road,btm__jp_nagar,322,26,79,good,0,0.31,0.52,12.9097,77.62736,12.90723,77.62893,2
+R591,Hosur Road,btm__jp_nagar,800,65,71,fair,3,0.39,0.67,12.90723,77.62893,12.91303,77.62516,4
+R592,Tank Bund Road,btm__jp_nagar,386,26,75,good,1,0.27,0.79,12.91303,77.62516,12.91279,77.62175,6
+R593,Tank Bund Road,btm__jp_nagar,716,54,48,poor,4,0.31,0.61,12.91279,77.62175,12.91544,77.61652,6
+R594,2nd Cross Road,btm__jp_nagar,130,24,78,good,0,0.29,0.56,12.9151,77.61634,12.91516,77.61514,2
+R595,29th Main Road,btm__jp_nagar,2122,144,80,good,4,0.36,0.53,12.91516,77.61514,12.90575,77.60386,9
+R596,7th Cross Road,btm__jp_nagar,208,14,54,poor,1,0.23,0.63,12.90547,77.60384,12.90544,77.60192,2
+R597,Bannerghatta Road,btm__jp_nagar,266,21,44,poor,1,0.23,0.72,12.90544,77.60192,12.90727,77.60057,4
+R598,Outer Ring Road,btm__jp_nagar,1634,149,47,poor,11,0.2,0.51,12.90727,77.60057,12.9063,77.5857,4
+R599,Bannerghatta Road,bannerghatta__bommanahalli,299,25,35,poor,2,0.56,0.69,12.89539,77.59958,12.89276,77.59897,2
+R600,M Viswesvaraya Road,bannerghatta__bommanahalli,630,58,30,critical,2,0.3,0.56,12.89276,77.59897,12.89169,77.60451,7
+R601,M Viswesvaraya Road,bannerghatta__bommanahalli,696,65,54,poor,4,0.48,0.64,12.89169,77.60451,12.89283,77.61045,7
+R602,Kodichikkanahalli Main Road,bannerghatta__bommanahalli,584,58,59,fair,1,0.36,0.8,12.89283,77.61045,12.89803,77.61099,3
+R603,Kodichikkanahalli Road,bannerghatta__bommanahalli,483,44,62,fair,1,0.45,0.52,12.89803,77.61099,12.89842,77.61509,4
+R604,Kodichikkanahalli Road,bannerghatta__bommanahalli,363,37,58,fair,1,0.32,0.75,12.89842,77.61509,12.898,77.61808,6
+R605,Kodichikkanahalli Road,bannerghatta__bommanahalli,383,40,33,critical,2,0.36,0.85,12.898,77.61808,12.89768,77.62143,5
+R606,Deverachikkanahalli Main Road,bannerghatta__bommanahalli,199,25,61,fair,1,0.41,0.64,12.89768,77.62143,12.89936,77.62206,2
+R607,Local road,bannerghatta__bommanahalli,97,19,68,fair,0,0.54,0.73,12.89936,77.62206,12.89908,77.6229,2
+R608,Local road,bannerghatta__bommanahalli,397,50,40,poor,2,0.48,0.76,12.89929,77.62299,12.89882,77.62659,4
+R609,Begur Road,bannerghatta__bommanahalli,130,18,45,poor,0,0.32,0.75,12.89882,77.62659,12.89996,77.62688,2
+R610,Local road,bannerghatta__bommanahalli,280,31,33,critical,3,0.42,0.64,12.89996,77.62688,12.89947,77.6294,4
+R611,Local road,bannerghatta__bommanahalli,69,10,62,fair,0,0.51,0.66,12.899469,77.629396,12.900082,77.629502,2
+R612,Local road,bommanahalli__btm,69,12,33,critical,1,0.31,0.66,12.900082,77.629502,12.899469,77.629396,2
+R613,Local road,bommanahalli__btm,280,26,62,fair,1,0.49,0.56,12.89947,77.6294,12.89996,77.62688,4
+R614,Begur Road,bommanahalli__btm,859,105,57,fair,2,0.31,0.55,12.89996,77.62688,12.90712,77.62876,7
+R615,Hosur Road,bommanahalli__btm,964,65,63,fair,4,0.51,0.84,12.90712,77.62876,12.9146,77.6242,2
+R616,Srinagar - Kanyakumari Highway,bommanahalli__btm,230,14,39,poor,1,0.4,0.79,12.91472,77.62396,12.91655,77.62295,2
+R617,NH48,bommanahalli__btm,115,18,67,fair,0,0.52,0.77,12.91655,77.62295,12.91693,77.62197,2
+R618,Outer Ring Road,bommanahalli__btm,2388,219,36,poor,13,0.52,0.83,12.91693,77.62197,12.91665,77.60009,5
+R619,Marenahalli Road,bommanahalli__btm,1785,109,43,poor,6,0.52,0.75,12.91665,77.60009,12.91703,77.58366,5
+R620,Marenahalli Road,bommanahalli__btm,484,33,64,fair,2,0.32,0.52,12.91703,77.58366,12.91715,77.58789,4
+R621,Ragigudda-Silk Board Integrated Flyover,bommanahalli__btm,2412,269,67,fair,4,0.41,0.78,12.91715,77.58789,12.9166,77.6101,3
+R622,Local road,bommanahalli__electronic_city,69,15,32,critical,1,0.34,0.51,12.900082,77.629502,12.899469,77.629396,2
+R623,Local road,bommanahalli__electronic_city,973,88,33,critical,9,0.51,0.75,12.89947,77.6294,12.8952,77.63601,7
+R624,Hosur Road,bommanahalli__electronic_city,345,44,68,fair,1,0.28,0.75,12.8952,77.63601,12.89252,77.63764,2
+R625,Hosur Road,bommanahalli__electronic_city,235,28,36,poor,1,0.46,0.63,12.89252,77.63764,12.89432,77.63664,3
+R626,Hosur Road,bommanahalli__electronic_city,5212,338,45,poor,22,0.32,0.57,12.89432,77.63664,12.85615,77.66437,5
+R627,Hewlett Packard Avenue,bommanahalli__electronic_city,848,85,46,poor,3,0.42,0.74,12.85615,77.66437,12.85077,77.66024,6
+R628,Local road,bommanahalli__electronic_city,367,33,43,poor,2,0.53,0.63,12.85077,77.66024,12.84955,77.66312,4
+R629,Infosys Drive,bommanahalli__electronic_city,535,50,35,poor,3,0.39,0.8,12.84955,77.66312,12.84552,77.6616,5
+R630,1st Cross Road,bommanahalli__electronic_city,157,22,36,poor,1,0.53,0.82,12.84552,77.6616,12.84515,77.66021,3
+R631,1st Cross Road,electronic_city__hsr,165,25,65,fair,0,0.5,0.54,12.84515,77.66021,12.8457,77.65905,3
+R632,Velankani Drive,electronic_city__hsr,638,75,59,fair,1,0.34,0.67,12.8457,77.65905,12.85118,77.65745,3
+R633,Velankani Drive,electronic_city__hsr,296,27,55,fair,1,0.56,0.79,12.85118,77.65745,12.85085,77.66014,2
+R634,Hewlett Packard Avenue,electronic_city__hsr,819,81,53,poor,3,0.47,0.69,12.85085,77.66014,12.85602,77.66425,6
+R635,Hosur Road,electronic_city__hsr,4524,259,44,poor,17,0.61,0.75,12.85602,77.66425,12.88908,77.63987,4
+R636,Kudlu Road,electronic_city__hsr,470,47,76,good,1,0.53,0.74,12.88908,77.63987,12.89061,77.64382,4
+R637,Hosapalya Main Road,electronic_city__hsr,170,15,41,poor,1,0.57,0.7,12.89061,77.64382,12.89208,77.64416,3
+R638,Hosapalya Main Road,electronic_city__hsr,1021,97,61,fair,3,0.62,0.57,12.89227,77.64467,12.90131,77.6456,6
+R639,Mangammanapalaya Main Road,electronic_city__hsr,176,19,52,poor,1,0.42,0.58,12.90131,77.6456,12.90035,77.64688,3
+R640,Local road,electronic_city__hsr,192,33,66,fair,1,0.45,0.63,12.90035,77.64688,12.90067,77.64862,2
+R641,24th Main Road,electronic_city__hsr,1256,120,43,poor,6,0.5,0.48,12.90067,77.64862,12.91191,77.64904,6
+R642,17th Cross Road,electronic_city__hsr,196,21,70,fair,1,0.39,0.7,12.91191,77.64904,12.91191,77.64724,2
+R643,1st Cross Road,electronic_city__sarjapur,165,25,25,critical,1,0.31,0.85,12.84515,77.66021,12.8457,77.65905,3
+R644,Velankani Drive,electronic_city__sarjapur,638,75,60,fair,2,0.59,0.77,12.8457,77.65905,12.85118,77.65745,3
+R645,Velankani Drive,electronic_city__sarjapur,296,27,32,critical,2,0.36,0.75,12.85118,77.65745,12.85085,77.66014,2
+R646,Hewlett Packard Avenue,electronic_city__sarjapur,819,76,64,fair,3,0.5,0.84,12.85085,77.66014,12.85602,77.66425,6
+R647,Hosur Road,electronic_city__sarjapur,190,19,28,critical,2,0.56,0.56,12.85602,77.66425,12.85493,77.66534,3
+R648,Govinda Shetty Palya Road,electronic_city__sarjapur,779,50,37,poor,4,0.45,0.6,12.85497,77.66542,12.85386,77.67196,7
+R649,SH271,electronic_city__sarjapur,240,15,60,fair,1,0.53,0.79,12.85386,77.67196,12.8558,77.67255,6
+R650,SH271,electronic_city__sarjapur,167,12,29,critical,1,0.36,0.77,12.8558,77.67255,12.85574,77.67408,3
+R651,1st Main Road,electronic_city__sarjapur,715,44,55,fair,2,0.33,0.63,12.85574,77.67408,12.86147,77.67518,8
+R652,SH271,electronic_city__sarjapur,133,8,31,critical,1,0.61,0.82,12.86147,77.67518,12.86265,77.67531,2
+R653,SH271,electronic_city__sarjapur,3146,177,31,critical,18,0.34,0.72,12.86265,77.67531,12.8592,77.70365,14
+R654,Huskur Main Road,electronic_city__sarjapur,379,28,35,poor,1,0.48,0.78,12.8592,77.70365,12.86144,77.70569,4
+R655,Gattahalli Road,electronic_city__sarjapur,1008,66,27,critical,4,0.47,0.87,12.86144,77.70569,12.86978,77.7027,8
+R656,Gattahalli Road,electronic_city__sarjapur,2493,163,25,critical,8,0.33,0.69,12.86978,77.7027,12.89058,77.69574,19
+R657,Chikkanayakanahalli Road,electronic_city__sarjapur,411,30,28,critical,4,0.34,0.56,12.89058,77.69574,12.89319,77.69401,6
+R658,Chikkanayakanahalli Road,electronic_city__sarjapur,1585,107,59,fair,3,0.36,0.87,12.89319,77.69401,12.90715,77.69556,11
+R659,Sarjapura Road,electronic_city__sarjapur,1085,98,41,poor,8,0.58,0.86,12.90715,77.69556,12.91009,77.68604,3
+R660,17th Cross Road,hsr__sarjapur,498,42,50,poor,2,0.61,0.8,12.91191,77.64724,12.91199,77.65183,2
+R661,27th Main Road,hsr__sarjapur,1362,91,31,critical,12,0.33,0.72,12.91199,77.65183,12.92424,77.65178,3
+R662,Sarjapur Road,hsr__sarjapur,280,48,58,fair,0,0.39,0.79,12.92424,77.65178,12.92375,77.65426,2
+R663,Outer Ring Road,hsr__sarjapur,1199,52,56,fair,7,0.62,0.81,12.92375,77.65426,12.92081,77.66485,5
+R664,Sarjapura Road,hsr__sarjapur,2761,259,40,poor,13,0.55,0.61,12.92081,77.66485,12.90975,77.68718,13
+R665,Sarjapura Road,hsr__sarjapur,140,17,46,poor,0,0.33,0.65,12.90975,77.68718,12.91009,77.68604,3
+R666,Varthur Road,marathahalli__sarjapur,332,24,31,critical,1,0.45,0.73,12.9569,77.7011,12.95686,77.69807,3
+R667,Tulsi Theatre Road,marathahalli__sarjapur,152,19,22,critical,1,0.46,0.78,12.95686,77.69807,12.95549,77.69794,2
+R668,2nd Cross Road,marathahalli__sarjapur,288,46,55,fair,2,0.36,0.6,12.95549,77.69794,12.95512,77.70046,4
+R669,Local road,marathahalli__sarjapur,188,20,48,poor,1,0.41,0.82,12.95512,77.70046,12.95675,77.70094,2
+R670,Local road,marathahalli__sarjapur,478,43,35,poor,3,0.57,0.63,12.95672,77.7013,12.95254,77.70019,3
+R671,Service Road,marathahalli__sarjapur,1019,99,38,poor,8,0.39,0.84,12.95254,77.70019,12.94366,77.6978,3
+R672,Local road,marathahalli__sarjapur,196,22,55,fair,1,0.4,0.68,12.94366,77.6978,12.94275,77.69927,3
+R673,2nd Main Road,marathahalli__sarjapur,514,51,40,poor,2,0.51,0.66,12.94275,77.69927,12.93853,77.69745,4
+R674,Gear School road,marathahalli__sarjapur,2187,147,59,fair,11,0.49,0.73,12.93837,77.69779,12.91998,77.69643,9
+R675,Gear School Road,marathahalli__sarjapur,268,17,55,fair,2,0.49,0.8,12.91998,77.69643,12.91804,77.69789,3
+R676,Gear School road,marathahalli__sarjapur,1203,81,45,poor,7,0.62,0.76,12.91804,77.69789,12.90869,77.69573,9
+R677,Gear School road,marathahalli__sarjapur,159,15,34,critical,0,0.54,0.86,12.90869,77.69573,12.90726,77.69557,3
+R678,Sarjapura Road,marathahalli__sarjapur,259,26,41,poor,1,0.32,0.71,12.90726,77.69557,12.90661,77.69786,2
+R679,Sarjapura Road,marathahalli__sarjapur,1353,126,33,critical,8,0.38,0.83,12.90661,77.69786,12.91009,77.68604,4
+R680,Outer Ring Road Underpass,jp_nagar__kanakapura,1341,133,69,fair,3,0.08,0.58,12.9063,77.5857,12.90642,77.57334,2
+R681,Kanakapura Road,jp_nagar__kanakapura,2275,105,45,poor,17,0.07,0.71,12.90642,77.57334,12.88962,77.56354,10
+R682,Amruth Nagar Main Road,jp_nagar__kanakapura,995,65,46,poor,4,0.1,0.63,12.88962,77.56354,12.88219,77.56598,8
+R683,Local road,jp_nagar__kanakapura,128,18,74,fair,0,0.08,0.66,12.88219,77.56598,12.88208,77.56484,3
+R684,Local road,jp_nagar__kanakapura,233,23,77,good,0,0.1,0.73,12.88208,77.56484,12.88,77.5645,2
+R685,Local road,jp_nagar__kanakapura,471,48,65,fair,1,0.1,0.73,12.88,77.5645,12.88041,77.56019,3
+R686,Bannerghatta Road,bannerghatta__kanakapura,557,35,66,fair,2,0.21,0.64,12.89539,77.59958,12.89056,77.59817,3
+R687,Arekere Mico Layout Main Road,bannerghatta__kanakapura,1373,124,66,fair,3,0.32,0.81,12.89065,77.5977,12.89181,77.58566,7
+R688,Brigade Millenium Road,bannerghatta__kanakapura,409,37,45,poor,3,0.27,0.77,12.89181,77.58566,12.89218,77.58192,2
+R689,1st Cross Road,bannerghatta__kanakapura,623,56,41,poor,2,0.29,0.51,12.89218,77.58192,12.89141,77.57624,3
+R690,Chunchagatta Main Road,bannerghatta__kanakapura,461,45,41,poor,3,0.28,0.82,12.89141,77.57624,12.8919,77.57203,2
+R691,Chunchagatta Main Road,bannerghatta__kanakapura,634,60,60,fair,3,0.32,0.56,12.8919,77.57203,12.88635,77.57067,3
+R692,Local road,bannerghatta__kanakapura,385,37,44,poor,2,0.3,0.75,12.88635,77.57067,12.88661,77.56715,3
+R693,Local road,bannerghatta__kanakapura,120,18,35,poor,1,0.35,0.82,12.88661,77.56715,12.88554,77.56695,2
+R694,Amruth Nagar Main Road,bannerghatta__kanakapura,388,26,40,poor,3,0.32,0.58,12.88552,77.56686,12.88219,77.56598,4
+R695,Local road,bannerghatta__kanakapura,128,18,35,poor,0,0.26,0.57,12.88219,77.56598,12.88208,77.56484,3
+R696,Local road,bannerghatta__kanakapura,233,23,44,poor,1,0.31,0.79,12.88208,77.56484,12.88,77.5645,2
+R697,Local road,bannerghatta__kanakapura,471,48,49,poor,3,0.36,0.58,12.88,77.5645,12.88041,77.56019,3
+R698,Local road,banashankari__kanakapura,65,12,52,poor,0,0.07,0.78,12.92567,77.54635,12.92621,77.54658,2
+R699,Local road,banashankari__kanakapura,172,26,72,fair,0,0.1,0.58,12.92621,77.54658,12.92527,77.54783,3
+R700,Local road,banashankari__kanakapura,123,20,48,poor,1,0.1,0.78,12.92527,77.54783,12.9252,77.54895,2
+R701,7th A Cross Road,banashankari__kanakapura,157,28,74,fair,0,0.1,0.58,12.9252,77.54895,12.9238,77.54874,2
+R702,Dr Vishnuvardhan Road,banashankari__kanakapura,205,21,72,fair,0,0.1,0.57,12.92376,77.54901,12.92537,77.54991,2
+R703,Outer Ring Road,banashankari__kanakapura,3499,219,64,fair,16,0.08,0.61,12.92537,77.54991,12.90656,77.57318,16
+R704,Kanakapura Road,banashankari__kanakapura,2304,107,65,fair,8,0.06,0.77,12.90656,77.57318,12.88962,77.56354,11
+R705,Amruth Nagar Main Road,banashankari__kanakapura,995,65,44,poor,5,0.05,0.5,12.88962,77.56354,12.88219,77.56598,8
+R706,Local road,banashankari__kanakapura,128,18,80,good,0,0.08,0.47,12.88219,77.56598,12.88208,77.56484,3
+R707,Local road,banashankari__kanakapura,233,23,78,good,0,0.1,0.71,12.88208,77.56484,12.88,77.5645,2
+R708,Local road,banashankari__kanakapura,471,48,73,fair,1,0.06,0.77,12.88,77.5645,12.88041,77.56019,3

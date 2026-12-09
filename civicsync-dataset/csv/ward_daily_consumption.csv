@@ -1,0 +1,4501 @@
+ward_id,area,day,consumption_kl
+Ward-01-A,Majestic (KBS),1,938.3
+Ward-01-A,Majestic (KBS),2,942.4
+Ward-01-A,Majestic (KBS),3,947.4
+Ward-01-A,Majestic (KBS),4,1115.6
+Ward-01-A,Majestic (KBS),5,1122.3
+Ward-01-A,Majestic (KBS),6,945.9
+Ward-01-A,Majestic (KBS),7,953.1
+Ward-01-A,Majestic (KBS),8,957.7
+Ward-01-A,Majestic (KBS),9,955.2
+Ward-01-A,Majestic (KBS),10,953.4
+Ward-01-A,Majestic (KBS),11,1129.8
+Ward-01-A,Majestic (KBS),12,1126.1
+Ward-01-A,Majestic (KBS),13,965.1
+Ward-01-A,Majestic (KBS),14,961.5
+Ward-01-A,Majestic (KBS),15,954.1
+Ward-01-A,Majestic (KBS),16,961.1
+Ward-01-A,Majestic (KBS),17,968.1
+Ward-01-A,Majestic (KBS),18,1149.1
+Ward-01-A,Majestic (KBS),19,1143.8
+Ward-01-A,Majestic (KBS),20,966.7
+Ward-01-A,Majestic (KBS),21,970.5
+Ward-01-A,Majestic (KBS),22,978.1
+Ward-01-A,Majestic (KBS),23,977.8
+Ward-01-A,Majestic (KBS),24,977.5
+Ward-01-A,Majestic (KBS),25,1156.8
+Ward-01-A,Majestic (KBS),26,1158.2
+Ward-01-A,Majestic (KBS),27,988.5
+Ward-01-A,Majestic (KBS),28,982.7
+Ward-01-A,Majestic (KBS),29,992.5
+Ward-01-A,Majestic (KBS),30,988.8
+Ward-01-B,Majestic (KBS),1,547.4
+Ward-01-B,Majestic (KBS),2,551.5
+Ward-01-B,Majestic (KBS),3,552.3
+Ward-01-B,Majestic (KBS),4,655.9
+Ward-01-B,Majestic (KBS),5,652.5
+Ward-01-B,Majestic (KBS),6,553.5
+Ward-01-B,Majestic (KBS),7,549.6
+Ward-01-B,Majestic (KBS),8,555.4
+Ward-01-B,Majestic (KBS),9,555.3
+Ward-01-B,Majestic (KBS),10,558.1
+Ward-01-B,Majestic (KBS),11,660.2
+Ward-01-B,Majestic (KBS),12,656.8
+Ward-01-B,Majestic (KBS),13,555.8
+Ward-01-B,Majestic (KBS),14,560.2
+Ward-01-B,Majestic (KBS),15,562.9
+Ward-01-B,Majestic (KBS),16,560.8
+Ward-01-B,Majestic (KBS),17,559.6
+Ward-01-B,Majestic (KBS),18,669.3
+Ward-01-B,Majestic (KBS),19,665.1
+Ward-01-B,Majestic (KBS),20,567.2
+Ward-01-B,Majestic (KBS),21,567.5
+Ward-01-B,Majestic (KBS),22,567.5
+Ward-01-B,Majestic (KBS),23,565.6
+Ward-01-B,Majestic (KBS),24,571.2
+Ward-01-B,Majestic (KBS),25,674
+Ward-01-B,Majestic (KBS),26,674.6
+Ward-01-B,Majestic (KBS),27,574.5
+Ward-01-B,Majestic (KBS),28,573.3
+Ward-01-B,Majestic (KBS),29,574.4
+Ward-01-B,Majestic (KBS),30,575.2
+Ward-01-C,Majestic (KBS),1,709
+Ward-01-C,Majestic (KBS),2,710.1
+Ward-01-C,Majestic (KBS),3,708.7
+Ward-01-C,Majestic (KBS),4,841.8
+Ward-01-C,Majestic (KBS),5,840.4
+Ward-01-C,Majestic (KBS),6,718.9
+Ward-01-C,Majestic (KBS),7,714
+Ward-01-C,Majestic (KBS),8,716.7
+Ward-01-C,Majestic (KBS),9,716.7
+Ward-01-C,Majestic (KBS),10,723.7
+Ward-01-C,Majestic (KBS),11,849
+Ward-01-C,Majestic (KBS),12,848.9
+Ward-01-C,Majestic (KBS),13,720.2
+Ward-01-C,Majestic (KBS),14,719.7
+Ward-01-C,Majestic (KBS),15,728.7
+Ward-01-C,Majestic (KBS),16,723.5
+Ward-01-C,Majestic (KBS),17,724.9
+Ward-01-C,Majestic (KBS),18,863.2
+Ward-01-C,Majestic (KBS),19,862.4
+Ward-01-C,Majestic (KBS),20,731.8
+Ward-01-C,Majestic (KBS),21,732.7
+Ward-01-C,Majestic (KBS),22,733.7
+Ward-01-C,Majestic (KBS),23,732.3
+Ward-01-C,Majestic (KBS),24,733.1
+Ward-01-C,Majestic (KBS),25,870.7
+Ward-01-C,Majestic (KBS),26,874.7
+Ward-01-C,Majestic (KBS),27,730.3
+Ward-01-C,Majestic (KBS),28,734.6
+Ward-01-C,Majestic (KBS),29,742.7
+Ward-01-C,Majestic (KBS),30,745.5
+Ward-01-D,Majestic (KBS),1,676.6
+Ward-01-D,Majestic (KBS),2,673
+Ward-01-D,Majestic (KBS),3,674.6
+Ward-01-D,Majestic (KBS),4,801.8
+Ward-01-D,Majestic (KBS),5,797.8
+Ward-01-D,Majestic (KBS),6,678.8
+Ward-01-D,Majestic (KBS),7,683.6
+Ward-01-D,Majestic (KBS),8,688
+Ward-01-D,Majestic (KBS),9,683.9
+Ward-01-D,Majestic (KBS),10,682.5
+Ward-01-D,Majestic (KBS),11,808.1
+Ward-01-D,Majestic (KBS),12,809.6
+Ward-01-D,Majestic (KBS),13,690.1
+Ward-01-D,Majestic (KBS),14,689.9
+Ward-01-D,Majestic (KBS),15,690
+Ward-01-D,Majestic (KBS),16,692
+Ward-01-D,Majestic (KBS),17,693.5
+Ward-01-D,Majestic (KBS),18,818.8
+Ward-01-D,Majestic (KBS),19,820.2
+Ward-01-D,Majestic (KBS),20,694.7
+Ward-01-D,Majestic (KBS),21,694.3
+Ward-01-D,Majestic (KBS),22,698.2
+Ward-01-D,Majestic (KBS),23,695.5
+Ward-01-D,Majestic (KBS),24,702.9
+Ward-01-D,Majestic (KBS),25,834.4
+Ward-01-D,Majestic (KBS),26,828.7
+Ward-01-D,Majestic (KBS),27,707.9
+Ward-01-D,Majestic (KBS),28,709.7
+Ward-01-D,Majestic (KBS),29,705.3
+Ward-01-D,Majestic (KBS),30,706
+Ward-01-E,Majestic (KBS),1,995.5
+Ward-01-E,Majestic (KBS),2,1006.2
+Ward-01-E,Majestic (KBS),3,1014.6
+Ward-01-E,Majestic (KBS),4,1191.4
+Ward-01-E,Majestic (KBS),5,1190.1
+Ward-01-E,Majestic (KBS),6,1014.5
+Ward-01-E,Majestic (KBS),7,1011.1
+Ward-01-E,Majestic (KBS),8,1015.4
+Ward-01-E,Majestic (KBS),9,1019.7
+Ward-01-E,Majestic (KBS),10,1023.4
+Ward-01-E,Majestic (KBS),11,1202.6
+Ward-01-E,Majestic (KBS),12,1202.7
+Ward-01-E,Majestic (KBS),13,1017.2
+Ward-01-E,Majestic (KBS),14,1027.3
+Ward-01-E,Majestic (KBS),15,1025
+Ward-01-E,Majestic (KBS),16,1023.6
+Ward-01-E,Majestic (KBS),17,1024.7
+Ward-01-E,Majestic (KBS),18,1217.8
+Ward-01-E,Majestic (KBS),19,1219.3
+Ward-01-E,Majestic (KBS),20,1035.8
+Ward-01-E,Majestic (KBS),21,1031.2
+Ward-01-E,Majestic (KBS),22,1037.3
+Ward-01-E,Majestic (KBS),23,1043.4
+Ward-01-E,Majestic (KBS),24,1047
+Ward-01-E,Majestic (KBS),25,1231.1
+Ward-01-E,Majestic (KBS),26,1240.7
+Ward-01-E,Majestic (KBS),27,1050.1
+Ward-01-E,Majestic (KBS),28,1041.5
+Ward-01-E,Majestic (KBS),29,1057.7
+Ward-01-E,Majestic (KBS),30,1054.4
+Ward-02-A,MG Road,1,964.1
+Ward-02-A,MG Road,2,969.8
+Ward-02-A,MG Road,3,972.2
+Ward-02-A,MG Road,4,1138.3
+Ward-02-A,MG Road,5,1141.6
+Ward-02-A,MG Road,6,977.3
+Ward-02-A,MG Road,7,971.6
+Ward-02-A,MG Road,8,974.7
+Ward-02-A,MG Road,9,970.9
+Ward-02-A,MG Road,10,979.2
+Ward-02-A,MG Road,11,1156
+Ward-02-A,MG Road,12,1156.5
+Ward-02-A,MG Road,13,987.4
+Ward-02-A,MG Road,14,981.5
+Ward-02-A,MG Road,15,983.6
+Ward-02-A,MG Road,16,992.4
+Ward-02-A,MG Road,17,989.4
+Ward-02-A,MG Road,18,1174.2
+Ward-02-A,MG Road,19,1178.1
+Ward-02-A,MG Road,20,989.5
+Ward-02-A,MG Road,21,999.1
+Ward-02-A,MG Road,22,999.2
+Ward-02-A,MG Road,23,995.9
+Ward-02-A,MG Road,24,996.7
+Ward-02-A,MG Road,25,1186.6
+Ward-02-A,MG Road,26,1179.7
+Ward-02-A,MG Road,27,1002.7
+Ward-02-A,MG Road,28,1012.4
+Ward-02-A,MG Road,29,1011.7
+Ward-02-A,MG Road,30,1008.3
+Ward-02-B,MG Road,1,1102.3
+Ward-02-B,MG Road,2,1101.3
+Ward-02-B,MG Road,3,1107.4
+Ward-02-B,MG Road,4,1304.1
+Ward-02-B,MG Road,5,1313.3
+Ward-02-B,MG Road,6,1108.9
+Ward-02-B,MG Road,7,1117.2
+Ward-02-B,MG Road,8,1106.1
+Ward-02-B,MG Road,9,1112.9
+Ward-02-B,MG Road,10,1118.9
+Ward-02-B,MG Road,11,1313.8
+Ward-02-B,MG Road,12,1320.1
+Ward-02-B,MG Road,13,1127.1
+Ward-02-B,MG Road,14,1132.9
+Ward-02-B,MG Road,15,1130.3
+Ward-02-B,MG Road,16,1129.3
+Ward-02-B,MG Road,17,1134.6
+Ward-02-B,MG Road,18,1337.5
+Ward-02-B,MG Road,19,1343.7
+Ward-02-B,MG Road,20,1135.4
+Ward-02-B,MG Road,21,1138.7
+Ward-02-B,MG Road,22,1144.9
+Ward-02-B,MG Road,23,1142.5
+Ward-02-B,MG Road,24,1146.4
+Ward-02-B,MG Road,25,1361.3
+Ward-02-B,MG Road,26,1355.7
+Ward-02-B,MG Road,27,1148.8
+Ward-02-B,MG Road,28,1141
+Ward-02-B,MG Road,29,1160.9
+Ward-02-B,MG Road,30,1157.7
+Ward-02-C,MG Road,1,590.4
+Ward-02-C,MG Road,2,588.2
+Ward-02-C,MG Road,3,589.6
+Ward-02-C,MG Road,4,697.6
+Ward-02-C,MG Road,5,698.2
+Ward-02-C,MG Road,6,595.1
+Ward-02-C,MG Road,7,590.3
+Ward-02-C,MG Road,8,595.5
+Ward-02-C,MG Road,9,598.1
+Ward-02-C,MG Road,10,595.3
+Ward-02-C,MG Road,11,710.3
+Ward-02-C,MG Road,12,706.2
+Ward-02-C,MG Road,13,603.4
+Ward-02-C,MG Road,14,601.4
+Ward-02-C,MG Road,15,600
+Ward-02-C,MG Road,16,600.8
+Ward-02-C,MG Road,17,604.9
+Ward-02-C,MG Road,18,714.6
+Ward-02-C,MG Road,19,713.4
+Ward-02-C,MG Road,20,607.3
+Ward-02-C,MG Road,21,606.7
+Ward-02-C,MG Road,22,610.7
+Ward-02-C,MG Road,23,609
+Ward-02-C,MG Road,24,612.5
+Ward-02-C,MG Road,25,720.2
+Ward-02-C,MG Road,26,724.9
+Ward-02-C,MG Road,27,613.7
+Ward-02-C,MG Road,28,614.4
+Ward-02-C,MG Road,29,612.8
+Ward-02-C,MG Road,30,616.8
+Ward-02-D,MG Road,1,805
+Ward-02-D,MG Road,2,804.3
+Ward-02-D,MG Road,3,802.8
+Ward-02-D,MG Road,4,949.6
+Ward-02-D,MG Road,5,952.5
+Ward-02-D,MG Road,6,811.1
+Ward-02-D,MG Road,7,806.5
+Ward-02-D,MG Road,8,809.6
+Ward-02-D,MG Road,9,807
+Ward-02-D,MG Road,10,811.5
+Ward-02-D,MG Road,11,963.6
+Ward-02-D,MG Road,12,962.6
+Ward-02-D,MG Road,13,818.2
+Ward-02-D,MG Road,14,816.3
+Ward-02-D,MG Road,15,822.9
+Ward-02-D,MG Road,16,821
+Ward-02-D,MG Road,17,826.6
+Ward-02-D,MG Road,18,968.7
+Ward-02-D,MG Road,19,976.7
+Ward-02-D,MG Road,20,827.2
+Ward-02-D,MG Road,21,836.9
+Ward-02-D,MG Road,22,835
+Ward-02-D,MG Road,23,834.6
+Ward-02-D,MG Road,24,838
+Ward-02-D,MG Road,25,984
+Ward-02-D,MG Road,26,983.5
+Ward-02-D,MG Road,27,839.6
+Ward-02-D,MG Road,28,839.7
+Ward-02-D,MG Road,29,838.3
+Ward-02-D,MG Road,30,843.6
+Ward-02-E,MG Road,1,552.2
+Ward-02-E,MG Road,2,553.8
+Ward-02-E,MG Road,3,552.2
+Ward-02-E,MG Road,4,649.1
+Ward-02-E,MG Road,5,656.7
+Ward-02-E,MG Road,6,554.8
+Ward-02-E,MG Road,7,560.4
+Ward-02-E,MG Road,8,556.9
+Ward-02-E,MG Road,9,557.5
+Ward-02-E,MG Road,10,557.9
+Ward-02-E,MG Road,11,662.6
+Ward-02-E,MG Road,12,660.5
+Ward-02-E,MG Road,13,563.6
+Ward-02-E,MG Road,14,563.2
+Ward-02-E,MG Road,15,565.4
+Ward-02-E,MG Road,16,565.1
+Ward-02-E,MG Road,17,567.8
+Ward-02-E,MG Road,18,668.9
+Ward-02-E,MG Road,19,674.9
+Ward-02-E,MG Road,20,568.1
+Ward-02-E,MG Road,21,563.8
+Ward-02-E,MG Road,22,569.4
+Ward-02-E,MG Road,23,573.4
+Ward-02-E,MG Road,24,571.4
+Ward-02-E,MG Road,25,678.3
+Ward-02-E,MG Road,26,675.8
+Ward-02-E,MG Road,27,574.4
+Ward-02-E,MG Road,28,579.3
+Ward-02-E,MG Road,29,572.3
+Ward-02-E,MG Road,30,575.5
+Ward-03-A,Shivajinagar,1,671.9
+Ward-03-A,Shivajinagar,2,673.2
+Ward-03-A,Shivajinagar,3,673.5
+Ward-03-A,Shivajinagar,4,791.5
+Ward-03-A,Shivajinagar,5,802.4
+Ward-03-A,Shivajinagar,6,678
+Ward-03-A,Shivajinagar,7,679.8
+Ward-03-A,Shivajinagar,8,678.9
+Ward-03-A,Shivajinagar,9,684.1
+Ward-03-A,Shivajinagar,10,683.6
+Ward-03-A,Shivajinagar,11,809.3
+Ward-03-A,Shivajinagar,12,801
+Ward-03-A,Shivajinagar,13,683.8
+Ward-03-A,Shivajinagar,14,689.8
+Ward-03-A,Shivajinagar,15,688.1
+Ward-03-A,Shivajinagar,16,686
+Ward-03-A,Shivajinagar,17,690.9
+Ward-03-A,Shivajinagar,18,809.1
+Ward-03-A,Shivajinagar,19,822
+Ward-03-A,Shivajinagar,20,693.4
+Ward-03-A,Shivajinagar,21,697.1
+Ward-03-A,Shivajinagar,22,691
+Ward-03-A,Shivajinagar,23,698.7
+Ward-03-A,Shivajinagar,24,697.7
+Ward-03-A,Shivajinagar,25,828.7
+Ward-03-A,Shivajinagar,26,828.7
+Ward-03-A,Shivajinagar,27,700.4
+Ward-03-A,Shivajinagar,28,699.9
+Ward-03-A,Shivajinagar,29,705.4
+Ward-03-A,Shivajinagar,30,705.2
+Ward-03-B,Shivajinagar,1,856.2
+Ward-03-B,Shivajinagar,2,858.8
+Ward-03-B,Shivajinagar,3,859
+Ward-03-B,Shivajinagar,4,1017.5
+Ward-03-B,Shivajinagar,5,1021
+Ward-03-B,Shivajinagar,6,865.4
+Ward-03-B,Shivajinagar,7,868.6
+Ward-03-B,Shivajinagar,8,866
+Ward-03-B,Shivajinagar,9,867.4
+Ward-03-B,Shivajinagar,10,1169
+Ward-03-B,Shivajinagar,11,1742.2
+Ward-03-B,Shivajinagar,12,2131.2
+Ward-03-B,Shivajinagar,13,2088.7
+Ward-03-B,Shivajinagar,14,2391.2
+Ward-03-B,Shivajinagar,15,2710.6
+Ward-03-B,Shivajinagar,16,3011.9
+Ward-03-B,Shivajinagar,17,3345.4
+Ward-03-B,Shivajinagar,18,4179
+Ward-03-B,Shivajinagar,19,4139.6
+Ward-03-B,Shivajinagar,20,879.3
+Ward-03-B,Shivajinagar,21,888
+Ward-03-B,Shivajinagar,22,885.2
+Ward-03-B,Shivajinagar,23,889.1
+Ward-03-B,Shivajinagar,24,890
+Ward-03-B,Shivajinagar,25,1049.8
+Ward-03-B,Shivajinagar,26,1054.5
+Ward-03-B,Shivajinagar,27,890.2
+Ward-03-B,Shivajinagar,28,895.1
+Ward-03-B,Shivajinagar,29,899.8
+Ward-03-B,Shivajinagar,30,894.7
+Ward-03-C,Shivajinagar,1,551.4
+Ward-03-C,Shivajinagar,2,551.1
+Ward-03-C,Shivajinagar,3,549
+Ward-03-C,Shivajinagar,4,650.7
+Ward-03-C,Shivajinagar,5,651.8
+Ward-03-C,Shivajinagar,6,554.5
+Ward-03-C,Shivajinagar,7,557.7
+Ward-03-C,Shivajinagar,8,555.7
+Ward-03-C,Shivajinagar,9,560.1
+Ward-03-C,Shivajinagar,10,557.9
+Ward-03-C,Shivajinagar,11,659.8
+Ward-03-C,Shivajinagar,12,659.6
+Ward-03-C,Shivajinagar,13,558.8
+Ward-03-C,Shivajinagar,14,564.1
+Ward-03-C,Shivajinagar,15,559.2
+Ward-03-C,Shivajinagar,16,564
+Ward-03-C,Shivajinagar,17,565.9
+Ward-03-C,Shivajinagar,18,665.6
+Ward-03-C,Shivajinagar,19,668
+Ward-03-C,Shivajinagar,20,564.9
+Ward-03-C,Shivajinagar,21,568.3
+Ward-03-C,Shivajinagar,22,567.4
+Ward-03-C,Shivajinagar,23,567.6
+Ward-03-C,Shivajinagar,24,568
+Ward-03-C,Shivajinagar,25,677.1
+Ward-03-C,Shivajinagar,26,680.8
+Ward-03-C,Shivajinagar,27,575.1
+Ward-03-C,Shivajinagar,28,570.6
+Ward-03-C,Shivajinagar,29,572.4
+Ward-03-C,Shivajinagar,30,575
+Ward-03-D,Shivajinagar,1,655.8
+Ward-03-D,Shivajinagar,2,656.7
+Ward-03-D,Shivajinagar,3,663.8
+Ward-03-D,Shivajinagar,4,784.2
+Ward-03-D,Shivajinagar,5,785.7
+Ward-03-D,Shivajinagar,6,667
+Ward-03-D,Shivajinagar,7,666.1
+Ward-03-D,Shivajinagar,8,663.8
+Ward-03-D,Shivajinagar,9,668.2
+Ward-03-D,Shivajinagar,10,672.3
+Ward-03-D,Shivajinagar,11,792.2
+Ward-03-D,Shivajinagar,12,790.4
+Ward-03-D,Shivajinagar,13,674.6
+Ward-03-D,Shivajinagar,14,671.6
+Ward-03-D,Shivajinagar,15,676.5
+Ward-03-D,Shivajinagar,16,675.5
+Ward-03-D,Shivajinagar,17,675.3
+Ward-03-D,Shivajinagar,18,796.8
+Ward-03-D,Shivajinagar,19,801.8
+Ward-03-D,Shivajinagar,20,680.3
+Ward-03-D,Shivajinagar,21,681.3
+Ward-03-D,Shivajinagar,22,682.7
+Ward-03-D,Shivajinagar,23,688.2
+Ward-03-D,Shivajinagar,24,685.5
+Ward-03-D,Shivajinagar,25,806.5
+Ward-03-D,Shivajinagar,26,814.1
+Ward-03-D,Shivajinagar,27,689.9
+Ward-03-D,Shivajinagar,28,690.6
+Ward-03-D,Shivajinagar,29,686.1
+Ward-03-D,Shivajinagar,30,691.7
+Ward-03-E,Shivajinagar,1,947
+Ward-03-E,Shivajinagar,2,947.9
+Ward-03-E,Shivajinagar,3,948.1
+Ward-03-E,Shivajinagar,4,1118
+Ward-03-E,Shivajinagar,5,1125.3
+Ward-03-E,Shivajinagar,6,956.5
+Ward-03-E,Shivajinagar,7,957.3
+Ward-03-E,Shivajinagar,8,954.3
+Ward-03-E,Shivajinagar,9,958.8
+Ward-03-E,Shivajinagar,10,961.8
+Ward-03-E,Shivajinagar,11,1144.6
+Ward-03-E,Shivajinagar,12,1131.8
+Ward-03-E,Shivajinagar,13,970.7
+Ward-03-E,Shivajinagar,14,973.1
+Ward-03-E,Shivajinagar,15,967.8
+Ward-03-E,Shivajinagar,16,965.9
+Ward-03-E,Shivajinagar,17,973.9
+Ward-03-E,Shivajinagar,18,1144.4
+Ward-03-E,Shivajinagar,19,1161.2
+Ward-03-E,Shivajinagar,20,973.8
+Ward-03-E,Shivajinagar,21,982.7
+Ward-03-E,Shivajinagar,22,980.1
+Ward-03-E,Shivajinagar,23,983.3
+Ward-03-E,Shivajinagar,24,983
+Ward-03-E,Shivajinagar,25,1156.9
+Ward-03-E,Shivajinagar,26,1171.1
+Ward-03-E,Shivajinagar,27,988.5
+Ward-03-E,Shivajinagar,28,987.2
+Ward-03-E,Shivajinagar,29,990.7
+Ward-03-E,Shivajinagar,30,994.3
+Ward-04-A,Ulsoor,1,882.3
+Ward-04-A,Ulsoor,2,885.8
+Ward-04-A,Ulsoor,3,887
+Ward-04-A,Ulsoor,4,1042.6
+Ward-04-A,Ulsoor,5,1042.6
+Ward-04-A,Ulsoor,6,886.9
+Ward-04-A,Ulsoor,7,888.6
+Ward-04-A,Ulsoor,8,890.6
+Ward-04-A,Ulsoor,9,888.1
+Ward-04-A,Ulsoor,10,895.3
+Ward-04-A,Ulsoor,11,1056.6
+Ward-04-A,Ulsoor,12,1063.2
+Ward-04-A,Ulsoor,13,899.9
+Ward-04-A,Ulsoor,14,899.2
+Ward-04-A,Ulsoor,15,895
+Ward-04-A,Ulsoor,16,899
+Ward-04-A,Ulsoor,17,913.2
+Ward-04-A,Ulsoor,18,1064.5
+Ward-04-A,Ulsoor,19,1069.2
+Ward-04-A,Ulsoor,20,907.4
+Ward-04-A,Ulsoor,21,913.3
+Ward-04-A,Ulsoor,22,912
+Ward-04-A,Ulsoor,23,913.4
+Ward-04-A,Ulsoor,24,912.6
+Ward-04-A,Ulsoor,25,1077.6
+Ward-04-A,Ulsoor,26,1085.1
+Ward-04-A,Ulsoor,27,919
+Ward-04-A,Ulsoor,28,922.5
+Ward-04-A,Ulsoor,29,925.2
+Ward-04-A,Ulsoor,30,921.8
+Ward-04-B,Ulsoor,1,676.4
+Ward-04-B,Ulsoor,2,675.9
+Ward-04-B,Ulsoor,3,679.4
+Ward-04-B,Ulsoor,4,801.2
+Ward-04-B,Ulsoor,5,802.5
+Ward-04-B,Ulsoor,6,681.3
+Ward-04-B,Ulsoor,7,682.4
+Ward-04-B,Ulsoor,8,686
+Ward-04-B,Ulsoor,9,685.9
+Ward-04-B,Ulsoor,10,686.4
+Ward-04-B,Ulsoor,11,808.1
+Ward-04-B,Ulsoor,12,808.5
+Ward-04-B,Ulsoor,13,686.6
+Ward-04-B,Ulsoor,14,690.8
+Ward-04-B,Ulsoor,15,690.8
+Ward-04-B,Ulsoor,16,689.9
+Ward-04-B,Ulsoor,17,693.2
+Ward-04-B,Ulsoor,18,818.5
+Ward-04-B,Ulsoor,19,820.6
+Ward-04-B,Ulsoor,20,695.1
+Ward-04-B,Ulsoor,21,695.3
+Ward-04-B,Ulsoor,22,693.2
+Ward-04-B,Ulsoor,23,701.1
+Ward-04-B,Ulsoor,24,700.7
+Ward-04-B,Ulsoor,25,824.9
+Ward-04-B,Ulsoor,26,825.7
+Ward-04-B,Ulsoor,27,703.4
+Ward-04-B,Ulsoor,28,703.2
+Ward-04-B,Ulsoor,29,711.5
+Ward-04-B,Ulsoor,30,703.6
+Ward-04-C,Ulsoor,1,912.7
+Ward-04-C,Ulsoor,2,910.5
+Ward-04-C,Ulsoor,3,907.2
+Ward-04-C,Ulsoor,4,1077.6
+Ward-04-C,Ulsoor,5,1079.7
+Ward-04-C,Ulsoor,6,918.8
+Ward-04-C,Ulsoor,7,913.3
+Ward-04-C,Ulsoor,8,915.8
+Ward-04-C,Ulsoor,9,921.5
+Ward-04-C,Ulsoor,10,922.2
+Ward-04-C,Ulsoor,11,1094.4
+Ward-04-C,Ulsoor,12,1089.4
+Ward-04-C,Ulsoor,13,924.5
+Ward-04-C,Ulsoor,14,925.2
+Ward-04-C,Ulsoor,15,928.7
+Ward-04-C,Ulsoor,16,926.9
+Ward-04-C,Ulsoor,17,934.3
+Ward-04-C,Ulsoor,18,1096
+Ward-04-C,Ulsoor,19,1108.1
+Ward-04-C,Ulsoor,20,940.4
+Ward-04-C,Ulsoor,21,942
+Ward-04-C,Ulsoor,22,946.7
+Ward-04-C,Ulsoor,23,949
+Ward-04-C,Ulsoor,24,938.1
+Ward-04-C,Ulsoor,25,1109.2
+Ward-04-C,Ulsoor,26,1116.9
+Ward-04-C,Ulsoor,27,950.4
+Ward-04-C,Ulsoor,28,951.3
+Ward-04-C,Ulsoor,29,950.3
+Ward-04-C,Ulsoor,30,948.2
+Ward-04-D,Ulsoor,1,1048.5
+Ward-04-D,Ulsoor,2,1053.3
+Ward-04-D,Ulsoor,3,1058.8
+Ward-04-D,Ulsoor,4,1245.1
+Ward-04-D,Ulsoor,5,1247.4
+Ward-04-D,Ulsoor,6,1059.4
+Ward-04-D,Ulsoor,7,1060.3
+Ward-04-D,Ulsoor,8,1056.8
+Ward-04-D,Ulsoor,9,1065.9
+Ward-04-D,Ulsoor,10,1063.2
+Ward-04-D,Ulsoor,11,1260.9
+Ward-04-D,Ulsoor,12,1261.6
+Ward-04-D,Ulsoor,13,1064.2
+Ward-04-D,Ulsoor,14,1074.5
+Ward-04-D,Ulsoor,15,1070.5
+Ward-04-D,Ulsoor,16,1077.3
+Ward-04-D,Ulsoor,17,1070.5
+Ward-04-D,Ulsoor,18,1272.4
+Ward-04-D,Ulsoor,19,1281.4
+Ward-04-D,Ulsoor,20,1090.2
+Ward-04-D,Ulsoor,21,1081.7
+Ward-04-D,Ulsoor,22,1082.2
+Ward-04-D,Ulsoor,23,1087.9
+Ward-04-D,Ulsoor,24,1091.2
+Ward-04-D,Ulsoor,25,1284.4
+Ward-04-D,Ulsoor,26,1285.3
+Ward-04-D,Ulsoor,27,1100.5
+Ward-04-D,Ulsoor,28,1104.5
+Ward-04-D,Ulsoor,29,1098.4
+Ward-04-D,Ulsoor,30,1098.5
+Ward-04-E,Ulsoor,1,537.4
+Ward-04-E,Ulsoor,2,538.8
+Ward-04-E,Ulsoor,3,539.6
+Ward-04-E,Ulsoor,4,639.4
+Ward-04-E,Ulsoor,5,632
+Ward-04-E,Ulsoor,6,542.2
+Ward-04-E,Ulsoor,7,540.1
+Ward-04-E,Ulsoor,8,542.7
+Ward-04-E,Ulsoor,9,541.6
+Ward-04-E,Ulsoor,10,544.6
+Ward-04-E,Ulsoor,11,642.6
+Ward-04-E,Ulsoor,12,643.4
+Ward-04-E,Ulsoor,13,550.1
+Ward-04-E,Ulsoor,14,550.7
+Ward-04-E,Ulsoor,15,550.8
+Ward-04-E,Ulsoor,16,552.2
+Ward-04-E,Ulsoor,17,549.7
+Ward-04-E,Ulsoor,18,651.4
+Ward-04-E,Ulsoor,19,652.1
+Ward-04-E,Ulsoor,20,552.2
+Ward-04-E,Ulsoor,21,550.6
+Ward-04-E,Ulsoor,22,557
+Ward-04-E,Ulsoor,23,551.5
+Ward-04-E,Ulsoor,24,556.5
+Ward-04-E,Ulsoor,25,657.8
+Ward-04-E,Ulsoor,26,656.9
+Ward-04-E,Ulsoor,27,559.4
+Ward-04-E,Ulsoor,28,561.7
+Ward-04-E,Ulsoor,29,559
+Ward-04-E,Ulsoor,30,564
+Ward-05-A,Indiranagar,1,1039.8
+Ward-05-A,Indiranagar,2,1051.1
+Ward-05-A,Indiranagar,3,1046.2
+Ward-05-A,Indiranagar,4,1243.3
+Ward-05-A,Indiranagar,5,1246.4
+Ward-05-A,Indiranagar,6,1065.5
+Ward-05-A,Indiranagar,7,1065.9
+Ward-05-A,Indiranagar,8,1058.2
+Ward-05-A,Indiranagar,9,1063.3
+Ward-05-A,Indiranagar,10,1067.2
+Ward-05-A,Indiranagar,11,1258.3
+Ward-05-A,Indiranagar,12,1248.3
+Ward-05-A,Indiranagar,13,1075.1
+Ward-05-A,Indiranagar,14,1071.6
+Ward-05-A,Indiranagar,15,1070.9
+Ward-05-A,Indiranagar,16,1080
+Ward-05-A,Indiranagar,17,1079.8
+Ward-05-A,Indiranagar,18,1269.5
+Ward-05-A,Indiranagar,19,1269.8
+Ward-05-A,Indiranagar,20,1083.3
+Ward-05-A,Indiranagar,21,1084.2
+Ward-05-A,Indiranagar,22,1090.7
+Ward-05-A,Indiranagar,23,1085.2
+Ward-05-A,Indiranagar,24,1093
+Ward-05-A,Indiranagar,25,1286.6
+Ward-05-A,Indiranagar,26,1279.4
+Ward-05-A,Indiranagar,27,1095.8
+Ward-05-A,Indiranagar,28,1092.9
+Ward-05-A,Indiranagar,29,1101.1
+Ward-05-A,Indiranagar,30,1096.8
+Ward-05-B,Indiranagar,1,979.3
+Ward-05-B,Indiranagar,2,969.6
+Ward-05-B,Indiranagar,3,986.3
+Ward-05-B,Indiranagar,4,1166
+Ward-05-B,Indiranagar,5,1163.5
+Ward-05-B,Indiranagar,6,986.4
+Ward-05-B,Indiranagar,7,991.8
+Ward-05-B,Indiranagar,8,2765.4
+Ward-05-B,Indiranagar,9,2833.5
+Ward-05-B,Indiranagar,10,2804.8
+Ward-05-B,Indiranagar,11,1168.2
+Ward-05-B,Indiranagar,12,1169.8
+Ward-05-B,Indiranagar,13,995.9
+Ward-05-B,Indiranagar,14,1002.8
+Ward-05-B,Indiranagar,15,994.9
+Ward-05-B,Indiranagar,16,1000.2
+Ward-05-B,Indiranagar,17,1013.9
+Ward-05-B,Indiranagar,18,1187.7
+Ward-05-B,Indiranagar,19,1192.9
+Ward-05-B,Indiranagar,20,1009.3
+Ward-05-B,Indiranagar,21,1006.1
+Ward-05-B,Indiranagar,22,1012
+Ward-05-B,Indiranagar,23,1017.6
+Ward-05-B,Indiranagar,24,1009.4
+Ward-05-B,Indiranagar,25,1208.2
+Ward-05-B,Indiranagar,26,1200.1
+Ward-05-B,Indiranagar,27,1014.9
+Ward-05-B,Indiranagar,28,1023.3
+Ward-05-B,Indiranagar,29,1023.4
+Ward-05-B,Indiranagar,30,1027.8
+Ward-05-C,Indiranagar,1,751.5
+Ward-05-C,Indiranagar,2,749.4
+Ward-05-C,Indiranagar,3,752.5
+Ward-05-C,Indiranagar,4,889
+Ward-05-C,Indiranagar,5,893.4
+Ward-05-C,Indiranagar,6,755.4
+Ward-05-C,Indiranagar,7,760.1
+Ward-05-C,Indiranagar,8,759.5
+Ward-05-C,Indiranagar,9,758.5
+Ward-05-C,Indiranagar,10,760
+Ward-05-C,Indiranagar,11,898.3
+Ward-05-C,Indiranagar,12,901.6
+Ward-05-C,Indiranagar,13,765.3
+Ward-05-C,Indiranagar,14,767.5
+Ward-05-C,Indiranagar,15,768.9
+Ward-05-C,Indiranagar,16,770
+Ward-05-C,Indiranagar,17,769.9
+Ward-05-C,Indiranagar,18,911.3
+Ward-05-C,Indiranagar,19,907.3
+Ward-05-C,Indiranagar,20,776.8
+Ward-05-C,Indiranagar,21,773.6
+Ward-05-C,Indiranagar,22,780.9
+Ward-05-C,Indiranagar,23,774.1
+Ward-05-C,Indiranagar,24,778.1
+Ward-05-C,Indiranagar,25,919.1
+Ward-05-C,Indiranagar,26,922.8
+Ward-05-C,Indiranagar,27,789.2
+Ward-05-C,Indiranagar,28,782.8
+Ward-05-C,Indiranagar,29,782.4
+Ward-05-C,Indiranagar,30,784.5
+Ward-05-D,Indiranagar,1,635.5
+Ward-05-D,Indiranagar,2,630.1
+Ward-05-D,Indiranagar,3,635.4
+Ward-05-D,Indiranagar,4,749.7
+Ward-05-D,Indiranagar,5,746.1
+Ward-05-D,Indiranagar,6,632.5
+Ward-05-D,Indiranagar,7,633.9
+Ward-05-D,Indiranagar,8,639.9
+Ward-05-D,Indiranagar,9,642.2
+Ward-05-D,Indiranagar,10,635.4
+Ward-05-D,Indiranagar,11,761.5
+Ward-05-D,Indiranagar,12,758.3
+Ward-05-D,Indiranagar,13,647.8
+Ward-05-D,Indiranagar,14,648
+Ward-05-D,Indiranagar,15,650.7
+Ward-05-D,Indiranagar,16,646.7
+Ward-05-D,Indiranagar,17,651.2
+Ward-05-D,Indiranagar,18,766.6
+Ward-05-D,Indiranagar,19,767.8
+Ward-05-D,Indiranagar,20,652.9
+Ward-05-D,Indiranagar,21,651
+Ward-05-D,Indiranagar,22,656.8
+Ward-05-D,Indiranagar,23,660.7
+Ward-05-D,Indiranagar,24,657.4
+Ward-05-D,Indiranagar,25,774.7
+Ward-05-D,Indiranagar,26,770.3
+Ward-05-D,Indiranagar,27,658.6
+Ward-05-D,Indiranagar,28,663.1
+Ward-05-D,Indiranagar,29,660.5
+Ward-05-D,Indiranagar,30,662.7
+Ward-05-E,Indiranagar,1,1143.5
+Ward-05-E,Indiranagar,2,1148.5
+Ward-05-E,Indiranagar,3,1152.6
+Ward-05-E,Indiranagar,4,1350.5
+Ward-05-E,Indiranagar,5,1361.5
+Ward-05-E,Indiranagar,6,1148.7
+Ward-05-E,Indiranagar,7,1160.8
+Ward-05-E,Indiranagar,8,1158.4
+Ward-05-E,Indiranagar,9,1156.3
+Ward-05-E,Indiranagar,10,1156.4
+Ward-05-E,Indiranagar,11,1376.2
+Ward-05-E,Indiranagar,12,1377.4
+Ward-05-E,Indiranagar,13,1167.4
+Ward-05-E,Indiranagar,14,1173.7
+Ward-05-E,Indiranagar,15,1170
+Ward-05-E,Indiranagar,16,1172
+Ward-05-E,Indiranagar,17,1172.1
+Ward-05-E,Indiranagar,18,1389.6
+Ward-05-E,Indiranagar,19,1391.6
+Ward-05-E,Indiranagar,20,1179.1
+Ward-05-E,Indiranagar,21,1175
+Ward-05-E,Indiranagar,22,1186.5
+Ward-05-E,Indiranagar,23,1182.7
+Ward-05-E,Indiranagar,24,1198.4
+Ward-05-E,Indiranagar,25,1405.4
+Ward-05-E,Indiranagar,26,1407.7
+Ward-05-E,Indiranagar,27,1197.4
+Ward-05-E,Indiranagar,28,1191.2
+Ward-05-E,Indiranagar,29,1198.4
+Ward-05-E,Indiranagar,30,1199.7
+Ward-06-A,Domlur,1,746
+Ward-06-A,Domlur,2,751.4
+Ward-06-A,Domlur,3,748.5
+Ward-06-A,Domlur,4,886.9
+Ward-06-A,Domlur,5,884.4
+Ward-06-A,Domlur,6,757.3
+Ward-06-A,Domlur,7,749.9
+Ward-06-A,Domlur,8,755.1
+Ward-06-A,Domlur,9,757.1
+Ward-06-A,Domlur,10,758.7
+Ward-06-A,Domlur,11,899.6
+Ward-06-A,Domlur,12,904.4
+Ward-06-A,Domlur,13,764.8
+Ward-06-A,Domlur,14,764.6
+Ward-06-A,Domlur,15,770.7
+Ward-06-A,Domlur,16,768.1
+Ward-06-A,Domlur,17,768.4
+Ward-06-A,Domlur,18,912.3
+Ward-06-A,Domlur,19,904.3
+Ward-06-A,Domlur,20,772.7
+Ward-06-A,Domlur,21,776.3
+Ward-06-A,Domlur,22,777.8
+Ward-06-A,Domlur,23,774
+Ward-06-A,Domlur,24,776.3
+Ward-06-A,Domlur,25,915.9
+Ward-06-A,Domlur,26,912.4
+Ward-06-A,Domlur,27,777.4
+Ward-06-A,Domlur,28,776.5
+Ward-06-A,Domlur,29,783.5
+Ward-06-A,Domlur,30,783.4
+Ward-06-B,Domlur,1,591.6
+Ward-06-B,Domlur,2,594.6
+Ward-06-B,Domlur,3,593.4
+Ward-06-B,Domlur,4,695.7
+Ward-06-B,Domlur,5,705.1
+Ward-06-B,Domlur,6,600.2
+Ward-06-B,Domlur,7,596.3
+Ward-06-B,Domlur,8,599.3
+Ward-06-B,Domlur,9,596.6
+Ward-06-B,Domlur,10,597.1
+Ward-06-B,Domlur,11,712.4
+Ward-06-B,Domlur,12,709.3
+Ward-06-B,Domlur,13,607
+Ward-06-B,Domlur,14,604.5
+Ward-06-B,Domlur,15,604.7
+Ward-06-B,Domlur,16,610.7
+Ward-06-B,Domlur,17,607
+Ward-06-B,Domlur,18,717.1
+Ward-06-B,Domlur,19,716.7
+Ward-06-B,Domlur,20,612.9
+Ward-06-B,Domlur,21,611.9
+Ward-06-B,Domlur,22,614.8
+Ward-06-B,Domlur,23,618.6
+Ward-06-B,Domlur,24,614.1
+Ward-06-B,Domlur,25,728.8
+Ward-06-B,Domlur,26,727.7
+Ward-06-B,Domlur,27,616.3
+Ward-06-B,Domlur,28,615.7
+Ward-06-B,Domlur,29,619.1
+Ward-06-B,Domlur,30,619.7
+Ward-06-C,Domlur,1,590.1
+Ward-06-C,Domlur,2,593.5
+Ward-06-C,Domlur,3,598.5
+Ward-06-C,Domlur,4,704.6
+Ward-06-C,Domlur,5,705.2
+Ward-06-C,Domlur,6,600.1
+Ward-06-C,Domlur,7,599.4
+Ward-06-C,Domlur,8,601
+Ward-06-C,Domlur,9,602.4
+Ward-06-C,Domlur,10,602.5
+Ward-06-C,Domlur,11,713.3
+Ward-06-C,Domlur,12,713.4
+Ward-06-C,Domlur,13,608.1
+Ward-06-C,Domlur,14,610
+Ward-06-C,Domlur,15,606.1
+Ward-06-C,Domlur,16,611.4
+Ward-06-C,Domlur,17,604.8
+Ward-06-C,Domlur,18,720.7
+Ward-06-C,Domlur,19,718.9
+Ward-06-C,Domlur,20,610.4
+Ward-06-C,Domlur,21,613.3
+Ward-06-C,Domlur,22,614
+Ward-06-C,Domlur,23,616.3
+Ward-06-C,Domlur,24,616.3
+Ward-06-C,Domlur,25,726.3
+Ward-06-C,Domlur,26,732.7
+Ward-06-C,Domlur,27,621.4
+Ward-06-C,Domlur,28,621.1
+Ward-06-C,Domlur,29,624.8
+Ward-06-C,Domlur,30,622.5
+Ward-06-D,Domlur,1,1077.1
+Ward-06-D,Domlur,2,1071.9
+Ward-06-D,Domlur,3,1076.3
+Ward-06-D,Domlur,4,1272.9
+Ward-06-D,Domlur,5,1275
+Ward-06-D,Domlur,6,1083
+Ward-06-D,Domlur,7,1087.2
+Ward-06-D,Domlur,8,1083.4
+Ward-06-D,Domlur,9,1091.7
+Ward-06-D,Domlur,10,1091.7
+Ward-06-D,Domlur,11,1289.5
+Ward-06-D,Domlur,12,1299.3
+Ward-06-D,Domlur,13,1097.5
+Ward-06-D,Domlur,14,1093.5
+Ward-06-D,Domlur,15,1096.6
+Ward-06-D,Domlur,16,1104.9
+Ward-06-D,Domlur,17,1099.9
+Ward-06-D,Domlur,18,1303.7
+Ward-06-D,Domlur,19,1302.1
+Ward-06-D,Domlur,20,1105.8
+Ward-06-D,Domlur,21,1105.6
+Ward-06-D,Domlur,22,1118.3
+Ward-06-D,Domlur,23,1107.1
+Ward-06-D,Domlur,24,1112.8
+Ward-06-D,Domlur,25,1318
+Ward-06-D,Domlur,26,1322.1
+Ward-06-D,Domlur,27,1112.9
+Ward-06-D,Domlur,28,1120.3
+Ward-06-D,Domlur,29,1122.1
+Ward-06-D,Domlur,30,1123.9
+Ward-06-E,Domlur,1,919.1
+Ward-06-E,Domlur,2,917.6
+Ward-06-E,Domlur,3,924
+Ward-06-E,Domlur,4,1084.1
+Ward-06-E,Domlur,5,1095.4
+Ward-06-E,Domlur,6,928.3
+Ward-06-E,Domlur,7,928.5
+Ward-06-E,Domlur,8,933.2
+Ward-06-E,Domlur,9,932.3
+Ward-06-E,Domlur,10,928.4
+Ward-06-E,Domlur,11,1101.2
+Ward-06-E,Domlur,12,1107.2
+Ward-06-E,Domlur,13,937.6
+Ward-06-E,Domlur,14,934
+Ward-06-E,Domlur,15,935.3
+Ward-06-E,Domlur,16,937.8
+Ward-06-E,Domlur,17,945.2
+Ward-06-E,Domlur,18,1115.4
+Ward-06-E,Domlur,19,1117.9
+Ward-06-E,Domlur,20,948.7
+Ward-06-E,Domlur,21,949.6
+Ward-06-E,Domlur,22,954.3
+Ward-06-E,Domlur,23,951.1
+Ward-06-E,Domlur,24,960.2
+Ward-06-E,Domlur,25,1121.3
+Ward-06-E,Domlur,26,1134.3
+Ward-06-E,Domlur,27,960.4
+Ward-06-E,Domlur,28,958.2
+Ward-06-E,Domlur,29,965.5
+Ward-06-E,Domlur,30,965.1
+Ward-07-A,Koramangala,1,1053.1
+Ward-07-A,Koramangala,2,1049.2
+Ward-07-A,Koramangala,3,1047.9
+Ward-07-A,Koramangala,4,1246.8
+Ward-07-A,Koramangala,5,1237.3
+Ward-07-A,Koramangala,6,1519.9
+Ward-07-A,Koramangala,7,1529.8
+Ward-07-A,Koramangala,8,1612.9
+Ward-07-A,Koramangala,9,1553.2
+Ward-07-A,Koramangala,10,1640.7
+Ward-07-A,Koramangala,11,1887.4
+Ward-07-A,Koramangala,12,1899.6
+Ward-07-A,Koramangala,13,1628
+Ward-07-A,Koramangala,14,1570.7
+Ward-07-A,Koramangala,15,1539.4
+Ward-07-A,Koramangala,16,1573.8
+Ward-07-A,Koramangala,17,1563.8
+Ward-07-A,Koramangala,18,1909.2
+Ward-07-A,Koramangala,19,1896.4
+Ward-07-A,Koramangala,20,1617.9
+Ward-07-A,Koramangala,21,1603.5
+Ward-07-A,Koramangala,22,1654.3
+Ward-07-A,Koramangala,23,1595.8
+Ward-07-A,Koramangala,24,1551.9
+Ward-07-A,Koramangala,25,1918.7
+Ward-07-A,Koramangala,26,1910.8
+Ward-07-A,Koramangala,27,1097.9
+Ward-07-A,Koramangala,28,1085.9
+Ward-07-A,Koramangala,29,1088.9
+Ward-07-A,Koramangala,30,1097.1
+Ward-07-B,Koramangala,1,1001.1
+Ward-07-B,Koramangala,2,1000
+Ward-07-B,Koramangala,3,997.2
+Ward-07-B,Koramangala,4,1193.1
+Ward-07-B,Koramangala,5,1183.5
+Ward-07-B,Koramangala,6,1008.7
+Ward-07-B,Koramangala,7,1015.6
+Ward-07-B,Koramangala,8,1006.6
+Ward-07-B,Koramangala,9,1005.9
+Ward-07-B,Koramangala,10,1013.1
+Ward-07-B,Koramangala,11,1198.7
+Ward-07-B,Koramangala,12,1197.7
+Ward-07-B,Koramangala,13,1014.2
+Ward-07-B,Koramangala,14,1029.2
+Ward-07-B,Koramangala,15,1024.4
+Ward-07-B,Koramangala,16,1025.2
+Ward-07-B,Koramangala,17,1023.6
+Ward-07-B,Koramangala,18,1215
+Ward-07-B,Koramangala,19,1212.9
+Ward-07-B,Koramangala,20,1030.7
+Ward-07-B,Koramangala,21,1032.6
+Ward-07-B,Koramangala,22,1035.1
+Ward-07-B,Koramangala,23,1032.5
+Ward-07-B,Koramangala,24,1040.1
+Ward-07-B,Koramangala,25,1228.8
+Ward-07-B,Koramangala,26,1225.6
+Ward-07-B,Koramangala,27,1044.1
+Ward-07-B,Koramangala,28,1040.8
+Ward-07-B,Koramangala,29,1040.3
+Ward-07-B,Koramangala,30,1043.7
+Ward-07-C,Koramangala,1,878.5
+Ward-07-C,Koramangala,2,874
+Ward-07-C,Koramangala,3,878.5
+Ward-07-C,Koramangala,4,1038.9
+Ward-07-C,Koramangala,5,1033.7
+Ward-07-C,Koramangala,6,881.6
+Ward-07-C,Koramangala,7,884.8
+Ward-07-C,Koramangala,8,885.3
+Ward-07-C,Koramangala,9,882.5
+Ward-07-C,Koramangala,10,893.8
+Ward-07-C,Koramangala,11,1046.5
+Ward-07-C,Koramangala,12,1053.2
+Ward-07-C,Koramangala,13,883.1
+Ward-07-C,Koramangala,14,892.1
+Ward-07-C,Koramangala,15,890.1
+Ward-07-C,Koramangala,16,893.1
+Ward-07-C,Koramangala,17,896.2
+Ward-07-C,Koramangala,18,1058.7
+Ward-07-C,Koramangala,19,1058
+Ward-07-C,Koramangala,20,899.4
+Ward-07-C,Koramangala,21,906.1
+Ward-07-C,Koramangala,22,905.2
+Ward-07-C,Koramangala,23,907.8
+Ward-07-C,Koramangala,24,911.1
+Ward-07-C,Koramangala,25,1077.1
+Ward-07-C,Koramangala,26,1074.4
+Ward-07-C,Koramangala,27,909.8
+Ward-07-C,Koramangala,28,918.4
+Ward-07-C,Koramangala,29,914.9
+Ward-07-C,Koramangala,30,923.2
+Ward-07-D,Koramangala,1,1156.6
+Ward-07-D,Koramangala,2,1155
+Ward-07-D,Koramangala,3,1163
+Ward-07-D,Koramangala,4,1363.6
+Ward-07-D,Koramangala,5,1369.2
+Ward-07-D,Koramangala,6,1157.7
+Ward-07-D,Koramangala,7,1173.2
+Ward-07-D,Koramangala,8,1171
+Ward-07-D,Koramangala,9,1173.3
+Ward-07-D,Koramangala,10,1174
+Ward-07-D,Koramangala,11,1380.5
+Ward-07-D,Koramangala,12,1382.5
+Ward-07-D,Koramangala,13,1177.4
+Ward-07-D,Koramangala,14,1175.2
+Ward-07-D,Koramangala,15,1182.6
+Ward-07-D,Koramangala,16,1175
+Ward-07-D,Koramangala,17,1187.7
+Ward-07-D,Koramangala,18,1404.8
+Ward-07-D,Koramangala,19,1404
+Ward-07-D,Koramangala,20,1193.4
+Ward-07-D,Koramangala,21,1185.7
+Ward-07-D,Koramangala,22,1195.7
+Ward-07-D,Koramangala,23,1198.6
+Ward-07-D,Koramangala,24,1205.3
+Ward-07-D,Koramangala,25,1412.9
+Ward-07-D,Koramangala,26,1416.2
+Ward-07-D,Koramangala,27,1202.8
+Ward-07-D,Koramangala,28,1205.8
+Ward-07-D,Koramangala,29,1213.7
+Ward-07-D,Koramangala,30,1210.4
+Ward-07-E,Koramangala,1,774.9
+Ward-07-E,Koramangala,2,777.7
+Ward-07-E,Koramangala,3,779.6
+Ward-07-E,Koramangala,4,921.3
+Ward-07-E,Koramangala,5,927.1
+Ward-07-E,Koramangala,6,778.9
+Ward-07-E,Koramangala,7,785.5
+Ward-07-E,Koramangala,8,784.5
+Ward-07-E,Koramangala,9,781.2
+Ward-07-E,Koramangala,10,782.2
+Ward-07-E,Koramangala,11,930.6
+Ward-07-E,Koramangala,12,936
+Ward-07-E,Koramangala,13,790.4
+Ward-07-E,Koramangala,14,792.4
+Ward-07-E,Koramangala,15,796.4
+Ward-07-E,Koramangala,16,795.6
+Ward-07-E,Koramangala,17,798.5
+Ward-07-E,Koramangala,18,944.3
+Ward-07-E,Koramangala,19,938.9
+Ward-07-E,Koramangala,20,798.2
+Ward-07-E,Koramangala,21,798.1
+Ward-07-E,Koramangala,22,808.7
+Ward-07-E,Koramangala,23,808.8
+Ward-07-E,Koramangala,24,804.5
+Ward-07-E,Koramangala,25,952.1
+Ward-07-E,Koramangala,26,939.7
+Ward-07-E,Koramangala,27,808.2
+Ward-07-E,Koramangala,28,809.8
+Ward-07-E,Koramangala,29,809.7
+Ward-07-E,Koramangala,30,810.8
+Ward-08-A,Silk Board Jn,1,879.4
+Ward-08-A,Silk Board Jn,2,888.8
+Ward-08-A,Silk Board Jn,3,886.3
+Ward-08-A,Silk Board Jn,4,1052.8
+Ward-08-A,Silk Board Jn,5,1055.3
+Ward-08-A,Silk Board Jn,6,894.1
+Ward-08-A,Silk Board Jn,7,894.5
+Ward-08-A,Silk Board Jn,8,895.8
+Ward-08-A,Silk Board Jn,9,900.2
+Ward-08-A,Silk Board Jn,10,898
+Ward-08-A,Silk Board Jn,11,1065.9
+Ward-08-A,Silk Board Jn,12,1072.5
+Ward-08-A,Silk Board Jn,13,898.5
+Ward-08-A,Silk Board Jn,14,904.6
+Ward-08-A,Silk Board Jn,15,907.5
+Ward-08-A,Silk Board Jn,16,902.6
+Ward-08-A,Silk Board Jn,17,904.5
+Ward-08-A,Silk Board Jn,18,1082.1
+Ward-08-A,Silk Board Jn,19,1077.7
+Ward-08-A,Silk Board Jn,20,915.4
+Ward-08-A,Silk Board Jn,21,916.8
+Ward-08-A,Silk Board Jn,22,920.9
+Ward-08-A,Silk Board Jn,23,918.2
+Ward-08-A,Silk Board Jn,24,918.6
+Ward-08-A,Silk Board Jn,25,1086.9
+Ward-08-A,Silk Board Jn,26,1076.3
+Ward-08-A,Silk Board Jn,27,925.3
+Ward-08-A,Silk Board Jn,28,934.5
+Ward-08-A,Silk Board Jn,29,927
+Ward-08-A,Silk Board Jn,30,928.2
+Ward-08-B,Silk Board Jn,1,1063
+Ward-08-B,Silk Board Jn,2,1062.1
+Ward-08-B,Silk Board Jn,3,1067.8
+Ward-08-B,Silk Board Jn,4,1254.6
+Ward-08-B,Silk Board Jn,5,1259.3
+Ward-08-B,Silk Board Jn,6,1067.3
+Ward-08-B,Silk Board Jn,7,1074.2
+Ward-08-B,Silk Board Jn,8,1069
+Ward-08-B,Silk Board Jn,9,1069.8
+Ward-08-B,Silk Board Jn,10,1077.5
+Ward-08-B,Silk Board Jn,11,1282.1
+Ward-08-B,Silk Board Jn,12,1278.2
+Ward-08-B,Silk Board Jn,13,1079.8
+Ward-08-B,Silk Board Jn,14,1087.1
+Ward-08-B,Silk Board Jn,15,1079.2
+Ward-08-B,Silk Board Jn,16,1086.5
+Ward-08-B,Silk Board Jn,17,1091.4
+Ward-08-B,Silk Board Jn,18,1292.6
+Ward-08-B,Silk Board Jn,19,1293.7
+Ward-08-B,Silk Board Jn,20,1102
+Ward-08-B,Silk Board Jn,21,1095.9
+Ward-08-B,Silk Board Jn,22,1097.9
+Ward-08-B,Silk Board Jn,23,1094.2
+Ward-08-B,Silk Board Jn,24,1105.3
+Ward-08-B,Silk Board Jn,25,1299.1
+Ward-08-B,Silk Board Jn,26,1297.3
+Ward-08-B,Silk Board Jn,27,1110.4
+Ward-08-B,Silk Board Jn,28,1110.5
+Ward-08-B,Silk Board Jn,29,1104
+Ward-08-B,Silk Board Jn,30,1117.8
+Ward-08-C,Silk Board Jn,1,926
+Ward-08-C,Silk Board Jn,2,928.1
+Ward-08-C,Silk Board Jn,3,927.5
+Ward-08-C,Silk Board Jn,4,1101.2
+Ward-08-C,Silk Board Jn,5,1100.7
+Ward-08-C,Silk Board Jn,6,932
+Ward-08-C,Silk Board Jn,7,942.9
+Ward-08-C,Silk Board Jn,8,937.3
+Ward-08-C,Silk Board Jn,9,944.4
+Ward-08-C,Silk Board Jn,10,947.8
+Ward-08-C,Silk Board Jn,11,1114
+Ward-08-C,Silk Board Jn,12,1119.5
+Ward-08-C,Silk Board Jn,13,945.4
+Ward-08-C,Silk Board Jn,14,953.8
+Ward-08-C,Silk Board Jn,15,950.6
+Ward-08-C,Silk Board Jn,16,956.7
+Ward-08-C,Silk Board Jn,17,954.4
+Ward-08-C,Silk Board Jn,18,1117.8
+Ward-08-C,Silk Board Jn,19,1129.4
+Ward-08-C,Silk Board Jn,20,953.2
+Ward-08-C,Silk Board Jn,21,961.8
+Ward-08-C,Silk Board Jn,22,953.5
+Ward-08-C,Silk Board Jn,23,964.4
+Ward-08-C,Silk Board Jn,24,962.2
+Ward-08-C,Silk Board Jn,25,1137.5
+Ward-08-C,Silk Board Jn,26,1138.8
+Ward-08-C,Silk Board Jn,27,966.4
+Ward-08-C,Silk Board Jn,28,969.4
+Ward-08-C,Silk Board Jn,29,966.5
+Ward-08-C,Silk Board Jn,30,967.4
+Ward-08-D,Silk Board Jn,1,1090.6
+Ward-08-D,Silk Board Jn,2,1084.5
+Ward-08-D,Silk Board Jn,3,1087.9
+Ward-08-D,Silk Board Jn,4,1273
+Ward-08-D,Silk Board Jn,5,1287.5
+Ward-08-D,Silk Board Jn,6,1098.3
+Ward-08-D,Silk Board Jn,7,1094.2
+Ward-08-D,Silk Board Jn,8,1094.2
+Ward-08-D,Silk Board Jn,9,1100.9
+Ward-08-D,Silk Board Jn,10,1094.1
+Ward-08-D,Silk Board Jn,11,1302.6
+Ward-08-D,Silk Board Jn,12,1301.8
+Ward-08-D,Silk Board Jn,13,1104.4
+Ward-08-D,Silk Board Jn,14,1106.7
+Ward-08-D,Silk Board Jn,15,1108.9
+Ward-08-D,Silk Board Jn,16,1110.9
+Ward-08-D,Silk Board Jn,17,1116.1
+Ward-08-D,Silk Board Jn,18,1316.4
+Ward-08-D,Silk Board Jn,19,1307.9
+Ward-08-D,Silk Board Jn,20,1115.2
+Ward-08-D,Silk Board Jn,21,1122
+Ward-08-D,Silk Board Jn,22,1129.7
+Ward-08-D,Silk Board Jn,23,1120.3
+Ward-08-D,Silk Board Jn,24,1124.2
+Ward-08-D,Silk Board Jn,25,1328.1
+Ward-08-D,Silk Board Jn,26,1315.5
+Ward-08-D,Silk Board Jn,27,1126.1
+Ward-08-D,Silk Board Jn,28,1133.1
+Ward-08-D,Silk Board Jn,29,1132.9
+Ward-08-D,Silk Board Jn,30,1143.9
+Ward-08-E,Silk Board Jn,1,896.2
+Ward-08-E,Silk Board Jn,2,904.6
+Ward-08-E,Silk Board Jn,3,909.7
+Ward-08-E,Silk Board Jn,4,1061.9
+Ward-08-E,Silk Board Jn,5,1070.6
+Ward-08-E,Silk Board Jn,6,912.5
+Ward-08-E,Silk Board Jn,7,910
+Ward-08-E,Silk Board Jn,8,910.5
+Ward-08-E,Silk Board Jn,9,915.6
+Ward-08-E,Silk Board Jn,10,913.8
+Ward-08-E,Silk Board Jn,11,1076.3
+Ward-08-E,Silk Board Jn,12,1091.7
+Ward-08-E,Silk Board Jn,13,919.6
+Ward-08-E,Silk Board Jn,14,916.2
+Ward-08-E,Silk Board Jn,15,926.6
+Ward-08-E,Silk Board Jn,16,926.7
+Ward-08-E,Silk Board Jn,17,927.5
+Ward-08-E,Silk Board Jn,18,1094.5
+Ward-08-E,Silk Board Jn,19,1091.7
+Ward-08-E,Silk Board Jn,20,930.6
+Ward-08-E,Silk Board Jn,21,935.2
+Ward-08-E,Silk Board Jn,22,932.9
+Ward-08-E,Silk Board Jn,23,932.1
+Ward-08-E,Silk Board Jn,24,934.5
+Ward-08-E,Silk Board Jn,25,1107.8
+Ward-08-E,Silk Board Jn,26,1113.3
+Ward-08-E,Silk Board Jn,27,938
+Ward-08-E,Silk Board Jn,28,936.6
+Ward-08-E,Silk Board Jn,29,941.6
+Ward-08-E,Silk Board Jn,30,947.7
+Ward-09-A,BTM Layout,1,986.1
+Ward-09-A,BTM Layout,2,982.9
+Ward-09-A,BTM Layout,3,987.4
+Ward-09-A,BTM Layout,4,1161.3
+Ward-09-A,BTM Layout,5,1164.9
+Ward-09-A,BTM Layout,6,985.4
+Ward-09-A,BTM Layout,7,990.8
+Ward-09-A,BTM Layout,8,994.9
+Ward-09-A,BTM Layout,9,1000.9
+Ward-09-A,BTM Layout,10,999
+Ward-09-A,BTM Layout,11,1183.1
+Ward-09-A,BTM Layout,12,1172.1
+Ward-09-A,BTM Layout,13,1004.6
+Ward-09-A,BTM Layout,14,1003.3
+Ward-09-A,BTM Layout,15,1008.2
+Ward-09-A,BTM Layout,16,1008
+Ward-09-A,BTM Layout,17,1006.2
+Ward-09-A,BTM Layout,18,1188.4
+Ward-09-A,BTM Layout,19,1196.5
+Ward-09-A,BTM Layout,20,1016.4
+Ward-09-A,BTM Layout,21,1012
+Ward-09-A,BTM Layout,22,1011.5
+Ward-09-A,BTM Layout,23,1018.3
+Ward-09-A,BTM Layout,24,1021.4
+Ward-09-A,BTM Layout,25,1209.3
+Ward-09-A,BTM Layout,26,1205.7
+Ward-09-A,BTM Layout,27,1026.4
+Ward-09-A,BTM Layout,28,1029.9
+Ward-09-A,BTM Layout,29,1025.4
+Ward-09-A,BTM Layout,30,1028.4
+Ward-09-B,BTM Layout,1,560.3
+Ward-09-B,BTM Layout,2,561.1
+Ward-09-B,BTM Layout,3,567.3
+Ward-09-B,BTM Layout,4,665.6
+Ward-09-B,BTM Layout,5,667.7
+Ward-09-B,BTM Layout,6,572.7
+Ward-09-B,BTM Layout,7,566.6
+Ward-09-B,BTM Layout,8,566.3
+Ward-09-B,BTM Layout,9,569.3
+Ward-09-B,BTM Layout,10,568.3
+Ward-09-B,BTM Layout,11,671.5
+Ward-09-B,BTM Layout,12,674.6
+Ward-09-B,BTM Layout,13,569.3
+Ward-09-B,BTM Layout,14,574.3
+Ward-09-B,BTM Layout,15,573.9
+Ward-09-B,BTM Layout,16,581.4
+Ward-09-B,BTM Layout,17,577.1
+Ward-09-B,BTM Layout,18,679.2
+Ward-09-B,BTM Layout,19,685.1
+Ward-09-B,BTM Layout,20,581.2
+Ward-09-B,BTM Layout,21,580.5
+Ward-09-B,BTM Layout,22,583.4
+Ward-09-B,BTM Layout,23,583.9
+Ward-09-B,BTM Layout,24,583.9
+Ward-09-B,BTM Layout,25,687.5
+Ward-09-B,BTM Layout,26,696.2
+Ward-09-B,BTM Layout,27,584.3
+Ward-09-B,BTM Layout,28,586.9
+Ward-09-B,BTM Layout,29,587.2
+Ward-09-B,BTM Layout,30,585
+Ward-09-C,BTM Layout,1,681.1
+Ward-09-C,BTM Layout,2,682.3
+Ward-09-C,BTM Layout,3,679.7
+Ward-09-C,BTM Layout,4,806.5
+Ward-09-C,BTM Layout,5,802.9
+Ward-09-C,BTM Layout,6,678.3
+Ward-09-C,BTM Layout,7,680.9
+Ward-09-C,BTM Layout,8,686.6
+Ward-09-C,BTM Layout,9,682.3
+Ward-09-C,BTM Layout,10,681.5
+Ward-09-C,BTM Layout,11,812
+Ward-09-C,BTM Layout,12,813
+Ward-09-C,BTM Layout,13,688.2
+Ward-09-C,BTM Layout,14,694
+Ward-09-C,BTM Layout,15,692.3
+Ward-09-C,BTM Layout,16,698.3
+Ward-09-C,BTM Layout,17,698.8
+Ward-09-C,BTM Layout,18,820.4
+Ward-09-C,BTM Layout,19,826.3
+Ward-09-C,BTM Layout,20,705.1
+Ward-09-C,BTM Layout,21,702.3
+Ward-09-C,BTM Layout,22,243.4
+Ward-09-C,BTM Layout,23,704.3
+Ward-09-C,BTM Layout,24,700.6
+Ward-09-C,BTM Layout,25,834.5
+Ward-09-C,BTM Layout,26,836.1
+Ward-09-C,BTM Layout,27,706.1
+Ward-09-C,BTM Layout,28,709.3
+Ward-09-C,BTM Layout,29,708.6
+Ward-09-C,BTM Layout,30,712.4
+Ward-09-D,BTM Layout,1,715.6
+Ward-09-D,BTM Layout,2,719.6
+Ward-09-D,BTM Layout,3,720.6
+Ward-09-D,BTM Layout,4,850.6
+Ward-09-D,BTM Layout,5,854.9
+Ward-09-D,BTM Layout,6,723.8
+Ward-09-D,BTM Layout,7,726.3
+Ward-09-D,BTM Layout,8,725.7
+Ward-09-D,BTM Layout,9,729.8
+Ward-09-D,BTM Layout,10,730.8
+Ward-09-D,BTM Layout,11,860.7
+Ward-09-D,BTM Layout,12,863.5
+Ward-09-D,BTM Layout,13,732.6
+Ward-09-D,BTM Layout,14,735
+Ward-09-D,BTM Layout,15,734.5
+Ward-09-D,BTM Layout,16,733.8
+Ward-09-D,BTM Layout,17,739.9
+Ward-09-D,BTM Layout,18,869.8
+Ward-09-D,BTM Layout,19,872.4
+Ward-09-D,BTM Layout,20,741
+Ward-09-D,BTM Layout,21,746.2
+Ward-09-D,BTM Layout,22,257.9
+Ward-09-D,BTM Layout,23,523.2
+Ward-09-D,BTM Layout,24,743.5
+Ward-09-D,BTM Layout,25,880.4
+Ward-09-D,BTM Layout,26,885
+Ward-09-D,BTM Layout,27,751.8
+Ward-09-D,BTM Layout,28,752.9
+Ward-09-D,BTM Layout,29,756.2
+Ward-09-D,BTM Layout,30,748.6
+Ward-09-E,BTM Layout,1,585.1
+Ward-09-E,BTM Layout,2,589.7
+Ward-09-E,BTM Layout,3,584.5
+Ward-09-E,BTM Layout,4,692.6
+Ward-09-E,BTM Layout,5,692.4
+Ward-09-E,BTM Layout,6,588.1
+Ward-09-E,BTM Layout,7,592.7
+Ward-09-E,BTM Layout,8,587.9
+Ward-09-E,BTM Layout,9,587.9
+Ward-09-E,BTM Layout,10,592.4
+Ward-09-E,BTM Layout,11,699.8
+Ward-09-E,BTM Layout,12,707.9
+Ward-09-E,BTM Layout,13,596
+Ward-09-E,BTM Layout,14,599.5
+Ward-09-E,BTM Layout,15,595
+Ward-09-E,BTM Layout,16,602.2
+Ward-09-E,BTM Layout,17,598.4
+Ward-09-E,BTM Layout,18,710.8
+Ward-09-E,BTM Layout,19,707
+Ward-09-E,BTM Layout,20,601.7
+Ward-09-E,BTM Layout,21,606.2
+Ward-09-E,BTM Layout,22,605.3
+Ward-09-E,BTM Layout,23,603.5
+Ward-09-E,BTM Layout,24,601.3
+Ward-09-E,BTM Layout,25,720.5
+Ward-09-E,BTM Layout,26,716.5
+Ward-09-E,BTM Layout,27,612.5
+Ward-09-E,BTM Layout,28,611.9
+Ward-09-E,BTM Layout,29,610.4
+Ward-09-E,BTM Layout,30,609
+Ward-10-A,HSR Layout,1,678.1
+Ward-10-A,HSR Layout,2,683.9
+Ward-10-A,HSR Layout,3,681.2
+Ward-10-A,HSR Layout,4,806.5
+Ward-10-A,HSR Layout,5,809.6
+Ward-10-A,HSR Layout,6,688.2
+Ward-10-A,HSR Layout,7,688.2
+Ward-10-A,HSR Layout,8,684.4
+Ward-10-A,HSR Layout,9,685.1
+Ward-10-A,HSR Layout,10,693.1
+Ward-10-A,HSR Layout,11,816.7
+Ward-10-A,HSR Layout,12,820.7
+Ward-10-A,HSR Layout,13,698.6
+Ward-10-A,HSR Layout,14,701.1
+Ward-10-A,HSR Layout,15,699.7
+Ward-10-A,HSR Layout,16,694.5
+Ward-10-A,HSR Layout,17,699.9
+Ward-10-A,HSR Layout,18,827.1
+Ward-10-A,HSR Layout,19,826.2
+Ward-10-A,HSR Layout,20,699
+Ward-10-A,HSR Layout,21,704.2
+Ward-10-A,HSR Layout,22,702.9
+Ward-10-A,HSR Layout,23,704.5
+Ward-10-A,HSR Layout,24,705.6
+Ward-10-A,HSR Layout,25,838.4
+Ward-10-A,HSR Layout,26,838
+Ward-10-A,HSR Layout,27,709.4
+Ward-10-A,HSR Layout,28,712
+Ward-10-A,HSR Layout,29,709.2
+Ward-10-A,HSR Layout,30,710.2
+Ward-10-B,HSR Layout,1,593.4
+Ward-10-B,HSR Layout,2,596.2
+Ward-10-B,HSR Layout,3,596.3
+Ward-10-B,HSR Layout,4,706
+Ward-10-B,HSR Layout,5,706.7
+Ward-10-B,HSR Layout,6,603.2
+Ward-10-B,HSR Layout,7,603.1
+Ward-10-B,HSR Layout,8,603.4
+Ward-10-B,HSR Layout,9,607.2
+Ward-10-B,HSR Layout,10,604.4
+Ward-10-B,HSR Layout,11,717.7
+Ward-10-B,HSR Layout,12,717.1
+Ward-10-B,HSR Layout,13,604.6
+Ward-10-B,HSR Layout,14,603.3
+Ward-10-B,HSR Layout,15,610.2
+Ward-10-B,HSR Layout,16,612.7
+Ward-10-B,HSR Layout,17,610.2
+Ward-10-B,HSR Layout,18,723
+Ward-10-B,HSR Layout,19,722.2
+Ward-10-B,HSR Layout,20,619.1
+Ward-10-B,HSR Layout,21,615.3
+Ward-10-B,HSR Layout,22,616.7
+Ward-10-B,HSR Layout,23,617.4
+Ward-10-B,HSR Layout,24,619.8
+Ward-10-B,HSR Layout,25,731.4
+Ward-10-B,HSR Layout,26,736.9
+Ward-10-B,HSR Layout,27,619.6
+Ward-10-B,HSR Layout,28,623.8
+Ward-10-B,HSR Layout,29,623.9
+Ward-10-B,HSR Layout,30,627.4
+Ward-10-C,HSR Layout,1,707.1
+Ward-10-C,HSR Layout,2,710.3
+Ward-10-C,HSR Layout,3,713.2
+Ward-10-C,HSR Layout,4,849.8
+Ward-10-C,HSR Layout,5,848.1
+Ward-10-C,HSR Layout,6,714
+Ward-10-C,HSR Layout,7,716.1
+Ward-10-C,HSR Layout,8,718
+Ward-10-C,HSR Layout,9,712.7
+Ward-10-C,HSR Layout,10,722.7
+Ward-10-C,HSR Layout,11,847.8
+Ward-10-C,HSR Layout,12,855.3
+Ward-10-C,HSR Layout,13,724
+Ward-10-C,HSR Layout,14,724.1
+Ward-10-C,HSR Layout,15,726.4
+Ward-10-C,HSR Layout,16,730.4
+Ward-10-C,HSR Layout,17,727.9
+Ward-10-C,HSR Layout,18,865
+Ward-10-C,HSR Layout,19,862.5
+Ward-10-C,HSR Layout,20,737.8
+Ward-10-C,HSR Layout,21,734.9
+Ward-10-C,HSR Layout,22,732.8
+Ward-10-C,HSR Layout,23,735.3
+Ward-10-C,HSR Layout,24,736.8
+Ward-10-C,HSR Layout,25,872.3
+Ward-10-C,HSR Layout,26,871
+Ward-10-C,HSR Layout,27,737.2
+Ward-10-C,HSR Layout,28,742.6
+Ward-10-C,HSR Layout,29,742.3
+Ward-10-C,HSR Layout,30,746.5
+Ward-10-D,HSR Layout,1,936.9
+Ward-10-D,HSR Layout,2,938
+Ward-10-D,HSR Layout,3,935
+Ward-10-D,HSR Layout,4,1108.1
+Ward-10-D,HSR Layout,5,1113.3
+Ward-10-D,HSR Layout,6,947.7
+Ward-10-D,HSR Layout,7,950.1
+Ward-10-D,HSR Layout,8,952.2
+Ward-10-D,HSR Layout,9,951.5
+Ward-10-D,HSR Layout,10,950.5
+Ward-10-D,HSR Layout,11,1129.4
+Ward-10-D,HSR Layout,12,1125.9
+Ward-10-D,HSR Layout,13,959.6
+Ward-10-D,HSR Layout,14,968.9
+Ward-10-D,HSR Layout,15,963.7
+Ward-10-D,HSR Layout,16,966.1
+Ward-10-D,HSR Layout,17,963
+Ward-10-D,HSR Layout,18,1137.4
+Ward-10-D,HSR Layout,19,1138.8
+Ward-10-D,HSR Layout,20,965.2
+Ward-10-D,HSR Layout,21,972.1
+Ward-10-D,HSR Layout,22,971.8
+Ward-10-D,HSR Layout,23,970.9
+Ward-10-D,HSR Layout,24,979.8
+Ward-10-D,HSR Layout,25,1146.3
+Ward-10-D,HSR Layout,26,1148.1
+Ward-10-D,HSR Layout,27,984.2
+Ward-10-D,HSR Layout,28,985.6
+Ward-10-D,HSR Layout,29,980.9
+Ward-10-D,HSR Layout,30,985.3
+Ward-10-E,HSR Layout,1,762.5
+Ward-10-E,HSR Layout,2,769.5
+Ward-10-E,HSR Layout,3,772.5
+Ward-10-E,HSR Layout,4,910.6
+Ward-10-E,HSR Layout,5,906.5
+Ward-10-E,HSR Layout,6,775.9
+Ward-10-E,HSR Layout,7,776.9
+Ward-10-E,HSR Layout,8,774.7
+Ward-10-E,HSR Layout,9,780.8
+Ward-10-E,HSR Layout,10,774.5
+Ward-10-E,HSR Layout,11,922.3
+Ward-10-E,HSR Layout,12,921.5
+Ward-10-E,HSR Layout,13,786.8
+Ward-10-E,HSR Layout,14,783.4
+Ward-10-E,HSR Layout,15,784.6
+Ward-10-E,HSR Layout,16,783.3
+Ward-10-E,HSR Layout,17,789.8
+Ward-10-E,HSR Layout,18,933.5
+Ward-10-E,HSR Layout,19,929.7
+Ward-10-E,HSR Layout,20,789.5
+Ward-10-E,HSR Layout,21,793.7
+Ward-10-E,HSR Layout,22,791.3
+Ward-10-E,HSR Layout,23,792.8
+Ward-10-E,HSR Layout,24,792
+Ward-10-E,HSR Layout,25,936.1
+Ward-10-E,HSR Layout,26,940.7
+Ward-10-E,HSR Layout,27,800.6
+Ward-10-E,HSR Layout,28,798
+Ward-10-E,HSR Layout,29,805.7
+Ward-10-E,HSR Layout,30,803.7
+Ward-11-A,Bellandur,1,1172.3
+Ward-11-A,Bellandur,2,1173.9
+Ward-11-A,Bellandur,3,1169.7
+Ward-11-A,Bellandur,4,1382.9
+Ward-11-A,Bellandur,5,1389.8
+Ward-11-A,Bellandur,6,1179.6
+Ward-11-A,Bellandur,7,1172.8
+Ward-11-A,Bellandur,8,1177.2
+Ward-11-A,Bellandur,9,1183.4
+Ward-11-A,Bellandur,10,1186.6
+Ward-11-A,Bellandur,11,1407.3
+Ward-11-A,Bellandur,12,1394.4
+Ward-11-A,Bellandur,13,1186.7
+Ward-11-A,Bellandur,14,1196.4
+Ward-11-A,Bellandur,15,1187.5
+Ward-11-A,Bellandur,16,1188.4
+Ward-11-A,Bellandur,17,1197.7
+Ward-11-A,Bellandur,18,1416.4
+Ward-11-A,Bellandur,19,1422.5
+Ward-11-A,Bellandur,20,1194.5
+Ward-11-A,Bellandur,21,1204.1
+Ward-11-A,Bellandur,22,1212
+Ward-11-A,Bellandur,23,1212
+Ward-11-A,Bellandur,24,1211.6
+Ward-11-A,Bellandur,25,1427
+Ward-11-A,Bellandur,26,1436.7
+Ward-11-A,Bellandur,27,1220
+Ward-11-A,Bellandur,28,1209.6
+Ward-11-A,Bellandur,29,1216.4
+Ward-11-A,Bellandur,30,1222.2
+Ward-11-B,Bellandur,1,1028.1
+Ward-11-B,Bellandur,2,1038.9
+Ward-11-B,Bellandur,3,1035.2
+Ward-11-B,Bellandur,4,1217
+Ward-11-B,Bellandur,5,1222.6
+Ward-11-B,Bellandur,6,1039.7
+Ward-11-B,Bellandur,7,1035.9
+Ward-11-B,Bellandur,8,1042.3
+Ward-11-B,Bellandur,9,1046.1
+Ward-11-B,Bellandur,10,1047.9
+Ward-11-B,Bellandur,11,1234
+Ward-11-B,Bellandur,12,1244.8
+Ward-11-B,Bellandur,13,1048.8
+Ward-11-B,Bellandur,14,1050
+Ward-11-B,Bellandur,15,1063
+Ward-11-B,Bellandur,16,1051.3
+Ward-11-B,Bellandur,17,1065.4
+Ward-11-B,Bellandur,18,1254.3
+Ward-11-B,Bellandur,19,1250.4
+Ward-11-B,Bellandur,20,1057.1
+Ward-11-B,Bellandur,21,1064.5
+Ward-11-B,Bellandur,22,1072.5
+Ward-11-B,Bellandur,23,1069.3
+Ward-11-B,Bellandur,24,1076.2
+Ward-11-B,Bellandur,25,1277.9
+Ward-11-B,Bellandur,26,1272.5
+Ward-11-B,Bellandur,27,1065.3
+Ward-11-B,Bellandur,28,1078.2
+Ward-11-B,Bellandur,29,1073
+Ward-11-B,Bellandur,30,1081.8
+Ward-11-C,Bellandur,1,1078.9
+Ward-11-C,Bellandur,2,1086.7
+Ward-11-C,Bellandur,3,1079
+Ward-11-C,Bellandur,4,1281.4
+Ward-11-C,Bellandur,5,1290
+Ward-11-C,Bellandur,6,1091.8
+Ward-11-C,Bellandur,7,1101
+Ward-11-C,Bellandur,8,1099.5
+Ward-11-C,Bellandur,9,1094.7
+Ward-11-C,Bellandur,10,1085
+Ward-11-C,Bellandur,11,1295.9
+Ward-11-C,Bellandur,12,1305
+Ward-11-C,Bellandur,13,1104.4
+Ward-11-C,Bellandur,14,1111.6
+Ward-11-C,Bellandur,15,1101.7
+Ward-11-C,Bellandur,16,1099.4
+Ward-11-C,Bellandur,17,1105.7
+Ward-11-C,Bellandur,18,1312.6
+Ward-11-C,Bellandur,19,1316.1
+Ward-11-C,Bellandur,20,1117.8
+Ward-11-C,Bellandur,21,1118.9
+Ward-11-C,Bellandur,22,1112.5
+Ward-11-C,Bellandur,23,1120.6
+Ward-11-C,Bellandur,24,1117.8
+Ward-11-C,Bellandur,25,1320.6
+Ward-11-C,Bellandur,26,1323.5
+Ward-11-C,Bellandur,27,1133.8
+Ward-11-C,Bellandur,28,1123.6
+Ward-11-C,Bellandur,29,1138.7
+Ward-11-C,Bellandur,30,1136.5
+Ward-11-D,Bellandur,1,1659.1
+Ward-11-D,Bellandur,2,1647.5
+Ward-11-D,Bellandur,3,1651.5
+Ward-11-D,Bellandur,4,1955.8
+Ward-11-D,Bellandur,5,1962.6
+Ward-11-D,Bellandur,6,1654.2
+Ward-11-D,Bellandur,7,1665.2
+Ward-11-D,Bellandur,8,1665.1
+Ward-11-D,Bellandur,9,1668.6
+Ward-11-D,Bellandur,10,1674.3
+Ward-11-D,Bellandur,11,1987.2
+Ward-11-D,Bellandur,12,1965.6
+Ward-11-D,Bellandur,13,1687.2
+Ward-11-D,Bellandur,14,1686.8
+Ward-11-D,Bellandur,15,1691
+Ward-11-D,Bellandur,16,1687.9
+Ward-11-D,Bellandur,17,1687
+Ward-11-D,Bellandur,18,1996.7
+Ward-11-D,Bellandur,19,2004.2
+Ward-11-D,Bellandur,20,1706.6
+Ward-11-D,Bellandur,21,1709.4
+Ward-11-D,Bellandur,22,1713.2
+Ward-11-D,Bellandur,23,1716.9
+Ward-11-D,Bellandur,24,1718.8
+Ward-11-D,Bellandur,25,2023.2
+Ward-11-D,Bellandur,26,2017.7
+Ward-11-D,Bellandur,27,1720.7
+Ward-11-D,Bellandur,28,1722.3
+Ward-11-D,Bellandur,29,1723.7
+Ward-11-D,Bellandur,30,1733.4
+Ward-11-E,Bellandur,1,1404.9
+Ward-11-E,Bellandur,2,1412
+Ward-11-E,Bellandur,3,1418.1
+Ward-11-E,Bellandur,4,1671.2
+Ward-11-E,Bellandur,5,1664.7
+Ward-11-E,Bellandur,6,1426.3
+Ward-11-E,Bellandur,7,1423.1
+Ward-11-E,Bellandur,8,1420.4
+Ward-11-E,Bellandur,9,1423.5
+Ward-11-E,Bellandur,10,1422.5
+Ward-11-E,Bellandur,11,1869.1
+Ward-11-E,Bellandur,12,1654.7
+Ward-11-E,Bellandur,13,1242.8
+Ward-11-E,Bellandur,14,1360.9
+Ward-11-E,Bellandur,15,1271.8
+Ward-11-E,Bellandur,16,1244.4
+Ward-11-E,Bellandur,17,1449.3
+Ward-11-E,Bellandur,18,1568
+Ward-11-E,Bellandur,19,1813.5
+Ward-11-E,Bellandur,20,1613.1
+Ward-11-E,Bellandur,21,1289.2
+Ward-11-E,Bellandur,22,1454.3
+Ward-11-E,Bellandur,23,1450.2
+Ward-11-E,Bellandur,24,1451.1
+Ward-11-E,Bellandur,25,1731.9
+Ward-11-E,Bellandur,26,1715.2
+Ward-11-E,Bellandur,27,1461
+Ward-11-E,Bellandur,28,1465.1
+Ward-11-E,Bellandur,29,1467.1
+Ward-11-E,Bellandur,30,1466.1
+Ward-12-A,Marathahalli,1,1363.5
+Ward-12-A,Marathahalli,2,1368.2
+Ward-12-A,Marathahalli,3,1375.7
+Ward-12-A,Marathahalli,4,1627.5
+Ward-12-A,Marathahalli,5,1636.6
+Ward-12-A,Marathahalli,6,1388.9
+Ward-12-A,Marathahalli,7,1382.1
+Ward-12-A,Marathahalli,8,1390.1
+Ward-12-A,Marathahalli,9,1392.1
+Ward-12-A,Marathahalli,10,1384.1
+Ward-12-A,Marathahalli,11,1646.8
+Ward-12-A,Marathahalli,12,1654.3
+Ward-12-A,Marathahalli,13,1391.5
+Ward-12-A,Marathahalli,14,1395.7
+Ward-12-A,Marathahalli,15,1405
+Ward-12-A,Marathahalli,16,1416.3
+Ward-12-A,Marathahalli,17,1405
+Ward-12-A,Marathahalli,18,1676.4
+Ward-12-A,Marathahalli,19,1675.7
+Ward-12-A,Marathahalli,20,1411.3
+Ward-12-A,Marathahalli,21,1420.1
+Ward-12-A,Marathahalli,22,1424.7
+Ward-12-A,Marathahalli,23,1424.5
+Ward-12-A,Marathahalli,24,1428.8
+Ward-12-A,Marathahalli,25,1679.6
+Ward-12-A,Marathahalli,26,1677.4
+Ward-12-A,Marathahalli,27,1426.4
+Ward-12-A,Marathahalli,28,1429.5
+Ward-12-A,Marathahalli,29,1428.1
+Ward-12-A,Marathahalli,30,1430.6
+Ward-12-B,Marathahalli,1,1003.9
+Ward-12-B,Marathahalli,2,997.2
+Ward-12-B,Marathahalli,3,1000.4
+Ward-12-B,Marathahalli,4,1178
+Ward-12-B,Marathahalli,5,1188.4
+Ward-12-B,Marathahalli,6,1008.3
+Ward-12-B,Marathahalli,7,1010.4
+Ward-12-B,Marathahalli,8,1013.3
+Ward-12-B,Marathahalli,9,1008.4
+Ward-12-B,Marathahalli,10,1009.6
+Ward-12-B,Marathahalli,11,1196.5
+Ward-12-B,Marathahalli,12,1196.3
+Ward-12-B,Marathahalli,13,1009.4
+Ward-12-B,Marathahalli,14,1013.9
+Ward-12-B,Marathahalli,15,1017.7
+Ward-12-B,Marathahalli,16,1023.5
+Ward-12-B,Marathahalli,17,1028.4
+Ward-12-B,Marathahalli,18,1209
+Ward-12-B,Marathahalli,19,1213.3
+Ward-12-B,Marathahalli,20,1028.4
+Ward-12-B,Marathahalli,21,1029.8
+Ward-12-B,Marathahalli,22,1035
+Ward-12-B,Marathahalli,23,1030.4
+Ward-12-B,Marathahalli,24,1042.1
+Ward-12-B,Marathahalli,25,1227
+Ward-12-B,Marathahalli,26,1227.7
+Ward-12-B,Marathahalli,27,1040.9
+Ward-12-B,Marathahalli,28,1037.9
+Ward-12-B,Marathahalli,29,1034.3
+Ward-12-B,Marathahalli,30,1049.8
+Ward-12-C,Marathahalli,1,1467.5
+Ward-12-C,Marathahalli,2,1469.5
+Ward-12-C,Marathahalli,3,1482.3
+Ward-12-C,Marathahalli,4,1759.4
+Ward-12-C,Marathahalli,5,1744.9
+Ward-12-C,Marathahalli,6,1489.7
+Ward-12-C,Marathahalli,7,1484.8
+Ward-12-C,Marathahalli,8,1493.1
+Ward-12-C,Marathahalli,9,1499.2
+Ward-12-C,Marathahalli,10,1495.6
+Ward-12-C,Marathahalli,11,1776.3
+Ward-12-C,Marathahalli,12,1759.5
+Ward-12-C,Marathahalli,13,1504.2
+Ward-12-C,Marathahalli,14,1501.7
+Ward-12-C,Marathahalli,15,1500.2
+Ward-12-C,Marathahalli,16,1508.9
+Ward-12-C,Marathahalli,17,1513.9
+Ward-12-C,Marathahalli,18,1795.4
+Ward-12-C,Marathahalli,19,1789.2
+Ward-12-C,Marathahalli,20,1525.8
+Ward-12-C,Marathahalli,21,1513.5
+Ward-12-C,Marathahalli,22,1525.8
+Ward-12-C,Marathahalli,23,1529.1
+Ward-12-C,Marathahalli,24,1525
+Ward-12-C,Marathahalli,25,1798.8
+Ward-12-C,Marathahalli,26,1802.1
+Ward-12-C,Marathahalli,27,1536.2
+Ward-12-C,Marathahalli,28,1531
+Ward-12-C,Marathahalli,29,1552.5
+Ward-12-C,Marathahalli,30,1553.5
+Ward-12-D,Marathahalli,1,991.6
+Ward-12-D,Marathahalli,2,998.2
+Ward-12-D,Marathahalli,3,995.7
+Ward-12-D,Marathahalli,4,1170
+Ward-12-D,Marathahalli,5,1183
+Ward-12-D,Marathahalli,6,997.9
+Ward-12-D,Marathahalli,7,995.3
+Ward-12-D,Marathahalli,8,999.2
+Ward-12-D,Marathahalli,9,1001.9
+Ward-12-D,Marathahalli,10,1004.1
+Ward-12-D,Marathahalli,11,1187.4
+Ward-12-D,Marathahalli,12,1192.7
+Ward-12-D,Marathahalli,13,1012.2
+Ward-12-D,Marathahalli,14,1015.1
+Ward-12-D,Marathahalli,15,1008.1
+Ward-12-D,Marathahalli,16,1014.7
+Ward-12-D,Marathahalli,17,1015.7
+Ward-12-D,Marathahalli,18,1198.7
+Ward-12-D,Marathahalli,19,1201.3
+Ward-12-D,Marathahalli,20,1022.3
+Ward-12-D,Marathahalli,21,1026
+Ward-12-D,Marathahalli,22,1025.9
+Ward-12-D,Marathahalli,23,1027.6
+Ward-12-D,Marathahalli,24,1035.8
+Ward-12-D,Marathahalli,25,1216.2
+Ward-12-D,Marathahalli,26,1218.8
+Ward-12-D,Marathahalli,27,1035.3
+Ward-12-D,Marathahalli,28,1043.2
+Ward-12-D,Marathahalli,29,1040.7
+Ward-12-D,Marathahalli,30,1043.2
+Ward-12-E,Marathahalli,1,1176.2
+Ward-12-E,Marathahalli,2,1182.1
+Ward-12-E,Marathahalli,3,1178.6
+Ward-12-E,Marathahalli,4,1391.9
+Ward-12-E,Marathahalli,5,1399.7
+Ward-12-E,Marathahalli,6,1190.4
+Ward-12-E,Marathahalli,7,1179.2
+Ward-12-E,Marathahalli,8,1193.4
+Ward-12-E,Marathahalli,9,1187.9
+Ward-12-E,Marathahalli,10,1197.7
+Ward-12-E,Marathahalli,11,1405.3
+Ward-12-E,Marathahalli,12,1408.4
+Ward-12-E,Marathahalli,13,1200.7
+Ward-12-E,Marathahalli,14,1197.1
+Ward-12-E,Marathahalli,15,1202.2
+Ward-12-E,Marathahalli,16,1207.5
+Ward-12-E,Marathahalli,17,1212.3
+Ward-12-E,Marathahalli,18,1419.6
+Ward-12-E,Marathahalli,19,1417
+Ward-12-E,Marathahalli,20,1223.2
+Ward-12-E,Marathahalli,21,1215.8
+Ward-12-E,Marathahalli,22,1221.4
+Ward-12-E,Marathahalli,23,1223.7
+Ward-12-E,Marathahalli,24,1225.7
+Ward-12-E,Marathahalli,25,1442.6
+Ward-12-E,Marathahalli,26,1444.9
+Ward-12-E,Marathahalli,27,1225.8
+Ward-12-E,Marathahalli,28,1224.9
+Ward-12-E,Marathahalli,29,1224.5
+Ward-12-E,Marathahalli,30,1233.6
+Ward-13-A,Whitefield,1,1695.8
+Ward-13-A,Whitefield,2,1684.4
+Ward-13-A,Whitefield,3,1701.6
+Ward-13-A,Whitefield,4,2007.8
+Ward-13-A,Whitefield,5,2007.7
+Ward-13-A,Whitefield,6,1701.7
+Ward-13-A,Whitefield,7,1711.3
+Ward-13-A,Whitefield,8,1719.8
+Ward-13-A,Whitefield,9,1709.8
+Ward-13-A,Whitefield,10,1714.1
+Ward-13-A,Whitefield,11,2037
+Ward-13-A,Whitefield,12,2023.7
+Ward-13-A,Whitefield,13,1720
+Ward-13-A,Whitefield,14,1730.6
+Ward-13-A,Whitefield,15,1736.1
+Ward-13-A,Whitefield,16,1747.9
+Ward-13-A,Whitefield,17,1735.3
+Ward-13-A,Whitefield,18,2049.2
+Ward-13-A,Whitefield,19,2066.8
+Ward-13-A,Whitefield,20,1760
+Ward-13-A,Whitefield,21,1739.7
+Ward-13-A,Whitefield,22,1753.5
+Ward-13-A,Whitefield,23,1755.9
+Ward-13-A,Whitefield,24,1760.1
+Ward-13-A,Whitefield,25,2080.1
+Ward-13-A,Whitefield,26,2079.6
+Ward-13-A,Whitefield,27,1775.3
+Ward-13-A,Whitefield,28,1764.3
+Ward-13-A,Whitefield,29,1777.5
+Ward-13-A,Whitefield,30,1760.2
+Ward-13-B,Whitefield,1,1393.2
+Ward-13-B,Whitefield,2,1390.7
+Ward-13-B,Whitefield,3,1409.4
+Ward-13-B,Whitefield,4,1655.1
+Ward-13-B,Whitefield,5,1667.8
+Ward-13-B,Whitefield,6,1398
+Ward-13-B,Whitefield,7,1419.1
+Ward-13-B,Whitefield,8,1420.1
+Ward-13-B,Whitefield,9,1413.4
+Ward-13-B,Whitefield,10,1413.5
+Ward-13-B,Whitefield,11,1671.7
+Ward-13-B,Whitefield,12,1686.1
+Ward-13-B,Whitefield,13,1427.1
+Ward-13-B,Whitefield,14,1426.2
+Ward-13-B,Whitefield,15,1434.1
+Ward-13-B,Whitefield,16,1443.5
+Ward-13-B,Whitefield,17,1427.9
+Ward-13-B,Whitefield,18,1697
+Ward-13-B,Whitefield,19,1682.4
+Ward-13-B,Whitefield,20,1441.7
+Ward-13-B,Whitefield,21,1438.5
+Ward-13-B,Whitefield,22,1442.5
+Ward-13-B,Whitefield,23,1439
+Ward-13-B,Whitefield,24,1454.4
+Ward-13-B,Whitefield,25,1708.9
+Ward-13-B,Whitefield,26,1721.2
+Ward-13-B,Whitefield,27,1452.4
+Ward-13-B,Whitefield,28,1462.2
+Ward-13-B,Whitefield,29,1462.8
+Ward-13-B,Whitefield,30,1466.5
+Ward-13-C,Whitefield,1,1330.8
+Ward-13-C,Whitefield,2,1330
+Ward-13-C,Whitefield,3,1334.6
+Ward-13-C,Whitefield,4,1569.7
+Ward-13-C,Whitefield,5,1581.4
+Ward-13-C,Whitefield,6,1340.6
+Ward-13-C,Whitefield,7,1341
+Ward-13-C,Whitefield,8,1335.3
+Ward-13-C,Whitefield,9,1348.5
+Ward-13-C,Whitefield,10,1346.8
+Ward-13-C,Whitefield,11,1597.6
+Ward-13-C,Whitefield,12,1600.6
+Ward-13-C,Whitefield,13,1353.9
+Ward-13-C,Whitefield,14,1356.2
+Ward-13-C,Whitefield,15,1358
+Ward-13-C,Whitefield,16,1366.1
+Ward-13-C,Whitefield,17,1360.5
+Ward-13-C,Whitefield,18,1606
+Ward-13-C,Whitefield,19,1618.8
+Ward-13-C,Whitefield,20,1359
+Ward-13-C,Whitefield,21,1358.6
+Ward-13-C,Whitefield,22,1368.3
+Ward-13-C,Whitefield,23,1375.9
+Ward-13-C,Whitefield,24,1380.9
+Ward-13-C,Whitefield,25,1615.6
+Ward-13-C,Whitefield,26,1633.4
+Ward-13-C,Whitefield,27,1383.4
+Ward-13-C,Whitefield,28,1389.5
+Ward-13-C,Whitefield,29,1387.1
+Ward-13-C,Whitefield,30,1393.7
+Ward-13-D,Whitefield,1,1432.4
+Ward-13-D,Whitefield,2,1431.3
+Ward-13-D,Whitefield,3,1437.7
+Ward-13-D,Whitefield,4,1702.1
+Ward-13-D,Whitefield,5,1709.3
+Ward-13-D,Whitefield,6,1443.5
+Ward-13-D,Whitefield,7,1449.7
+Ward-13-D,Whitefield,8,1445.5
+Ward-13-D,Whitefield,9,1456.1
+Ward-13-D,Whitefield,10,1455.8
+Ward-13-D,Whitefield,11,1717.3
+Ward-13-D,Whitefield,12,1719.4
+Ward-13-D,Whitefield,13,1473.4
+Ward-13-D,Whitefield,14,1468.8
+Ward-13-D,Whitefield,15,1468.5
+Ward-13-D,Whitefield,16,1460.2
+Ward-13-D,Whitefield,17,1474.3
+Ward-13-D,Whitefield,18,1740.5
+Ward-13-D,Whitefield,19,1733
+Ward-13-D,Whitefield,20,1479.8
+Ward-13-D,Whitefield,21,1486.6
+Ward-13-D,Whitefield,22,1488.3
+Ward-13-D,Whitefield,23,1501.1
+Ward-13-D,Whitefield,24,1485.9
+Ward-13-D,Whitefield,25,1765.1
+Ward-13-D,Whitefield,26,1768.7
+Ward-13-D,Whitefield,27,1504.7
+Ward-13-D,Whitefield,28,1504.7
+Ward-13-D,Whitefield,29,1502.4
+Ward-13-D,Whitefield,30,1501.3
+Ward-13-E,Whitefield,1,1572.8
+Ward-13-E,Whitefield,2,1572.8
+Ward-13-E,Whitefield,3,1581.1
+Ward-13-E,Whitefield,4,1864.3
+Ward-13-E,Whitefield,5,1865.6
+Ward-13-E,Whitefield,6,1580.6
+Ward-13-E,Whitefield,7,1583.7
+Ward-13-E,Whitefield,8,1586
+Ward-13-E,Whitefield,9,1594
+Ward-13-E,Whitefield,10,1600.4
+Ward-13-E,Whitefield,11,1877.6
+Ward-13-E,Whitefield,12,1877.6
+Ward-13-E,Whitefield,13,1592.8
+Ward-13-E,Whitefield,14,1604.2
+Ward-13-E,Whitefield,15,1613.7
+Ward-13-E,Whitefield,16,1619.9
+Ward-13-E,Whitefield,17,1610.7
+Ward-13-E,Whitefield,18,1899.5
+Ward-13-E,Whitefield,19,1900.8
+Ward-13-E,Whitefield,20,1619
+Ward-13-E,Whitefield,21,1625.3
+Ward-13-E,Whitefield,22,1624.6
+Ward-13-E,Whitefield,23,1640.8
+Ward-13-E,Whitefield,24,1632.8
+Ward-13-E,Whitefield,25,1927
+Ward-13-E,Whitefield,26,1927
+Ward-13-E,Whitefield,27,1639.3
+Ward-13-E,Whitefield,28,1639.2
+Ward-13-E,Whitefield,29,1642.9
+Ward-13-E,Whitefield,30,1646.5
+Ward-14-A,Varthur,1,1519.9
+Ward-14-A,Varthur,2,1517.6
+Ward-14-A,Varthur,3,1511.8
+Ward-14-A,Varthur,4,1799.8
+Ward-14-A,Varthur,5,1790.5
+Ward-14-A,Varthur,6,1531.9
+Ward-14-A,Varthur,7,1515.8
+Ward-14-A,Varthur,8,1532.6
+Ward-14-A,Varthur,9,1520.5
+Ward-14-A,Varthur,10,1532.5
+Ward-14-A,Varthur,11,1815.4
+Ward-14-A,Varthur,12,1810.3
+Ward-14-A,Varthur,13,1544.7
+Ward-14-A,Varthur,14,720
+Ward-14-A,Varthur,15,732.4
+Ward-14-A,Varthur,16,739.4
+Ward-14-A,Varthur,17,731.5
+Ward-14-A,Varthur,18,851.4
+Ward-14-A,Varthur,19,1837.4
+Ward-14-A,Varthur,20,1556.7
+Ward-14-A,Varthur,21,1574.9
+Ward-14-A,Varthur,22,1567.7
+Ward-14-A,Varthur,23,1574
+Ward-14-A,Varthur,24,1573.8
+Ward-14-A,Varthur,25,1861.9
+Ward-14-A,Varthur,26,1848.7
+Ward-14-A,Varthur,27,1584.1
+Ward-14-A,Varthur,28,1574.2
+Ward-14-A,Varthur,29,1587.4
+Ward-14-A,Varthur,30,1591.3
+Ward-14-B,Varthur,1,1046.4
+Ward-14-B,Varthur,2,1056.1
+Ward-14-B,Varthur,3,1052.5
+Ward-14-B,Varthur,4,1245.3
+Ward-14-B,Varthur,5,1251.1
+Ward-14-B,Varthur,6,1046.9
+Ward-14-B,Varthur,7,1061.2
+Ward-14-B,Varthur,8,1060.3
+Ward-14-B,Varthur,9,1060.2
+Ward-14-B,Varthur,10,1069.5
+Ward-14-B,Varthur,11,1260
+Ward-14-B,Varthur,12,1260.1
+Ward-14-B,Varthur,13,1067.2
+Ward-14-B,Varthur,14,1070.6
+Ward-14-B,Varthur,15,1078.6
+Ward-14-B,Varthur,16,1064.9
+Ward-14-B,Varthur,17,1080.1
+Ward-14-B,Varthur,18,1268.6
+Ward-14-B,Varthur,19,1275.6
+Ward-14-B,Varthur,20,1083.9
+Ward-14-B,Varthur,21,1085.2
+Ward-14-B,Varthur,22,1083.4
+Ward-14-B,Varthur,23,1087.6
+Ward-14-B,Varthur,24,1083.4
+Ward-14-B,Varthur,25,1284.7
+Ward-14-B,Varthur,26,1291.2
+Ward-14-B,Varthur,27,1086.5
+Ward-14-B,Varthur,28,1092.7
+Ward-14-B,Varthur,29,1093.9
+Ward-14-B,Varthur,30,1100.2
+Ward-14-C,Varthur,1,875.4
+Ward-14-C,Varthur,2,879.6
+Ward-14-C,Varthur,3,879.6
+Ward-14-C,Varthur,4,1038.1
+Ward-14-C,Varthur,5,1047.9
+Ward-14-C,Varthur,6,886.4
+Ward-14-C,Varthur,7,892.2
+Ward-14-C,Varthur,8,886.3
+Ward-14-C,Varthur,9,889.9
+Ward-14-C,Varthur,10,890.7
+Ward-14-C,Varthur,11,1043.6
+Ward-14-C,Varthur,12,1054.6
+Ward-14-C,Varthur,13,900.1
+Ward-14-C,Varthur,14,896.3
+Ward-14-C,Varthur,15,898.4
+Ward-14-C,Varthur,16,899
+Ward-14-C,Varthur,17,903.3
+Ward-14-C,Varthur,18,1068.1
+Ward-14-C,Varthur,19,1065.6
+Ward-14-C,Varthur,20,909.9
+Ward-14-C,Varthur,21,908
+Ward-14-C,Varthur,22,911.1
+Ward-14-C,Varthur,23,921.7
+Ward-14-C,Varthur,24,905.8
+Ward-14-C,Varthur,25,1077
+Ward-14-C,Varthur,26,1085.7
+Ward-14-C,Varthur,27,920.7
+Ward-14-C,Varthur,28,922.8
+Ward-14-C,Varthur,29,919
+Ward-14-C,Varthur,30,923.9
+Ward-14-D,Varthur,1,1125.3
+Ward-14-D,Varthur,2,1123.1
+Ward-14-D,Varthur,3,1124.2
+Ward-14-D,Varthur,4,1325.3
+Ward-14-D,Varthur,5,1339.5
+Ward-14-D,Varthur,6,1124
+Ward-14-D,Varthur,7,1133.3
+Ward-14-D,Varthur,8,1136
+Ward-14-D,Varthur,9,1134.6
+Ward-14-D,Varthur,10,1144.1
+Ward-14-D,Varthur,11,1337.3
+Ward-14-D,Varthur,12,1353.3
+Ward-14-D,Varthur,13,1141.7
+Ward-14-D,Varthur,14,1146.4
+Ward-14-D,Varthur,15,1145.4
+Ward-14-D,Varthur,16,1140
+Ward-14-D,Varthur,17,1148.2
+Ward-14-D,Varthur,18,1361.3
+Ward-14-D,Varthur,19,1349.7
+Ward-14-D,Varthur,20,1157.1
+Ward-14-D,Varthur,21,1156.8
+Ward-14-D,Varthur,22,1169.6
+Ward-14-D,Varthur,23,1163.6
+Ward-14-D,Varthur,24,1160.3
+Ward-14-D,Varthur,25,1364.1
+Ward-14-D,Varthur,26,1374.3
+Ward-14-D,Varthur,27,1167.5
+Ward-14-D,Varthur,28,1169.2
+Ward-14-D,Varthur,29,1175.2
+Ward-14-D,Varthur,30,1172.8
+Ward-14-E,Varthur,1,1079.2
+Ward-14-E,Varthur,2,1082
+Ward-14-E,Varthur,3,1095
+Ward-14-E,Varthur,4,1272.6
+Ward-14-E,Varthur,5,1281.1
+Ward-14-E,Varthur,6,1088.5
+Ward-14-E,Varthur,7,1089.9
+Ward-14-E,Varthur,8,1090.5
+Ward-14-E,Varthur,9,1095.1
+Ward-14-E,Varthur,10,1095.8
+Ward-14-E,Varthur,11,1292.1
+Ward-14-E,Varthur,12,1298.2
+Ward-14-E,Varthur,13,1101.5
+Ward-14-E,Varthur,14,1102.3
+Ward-14-E,Varthur,15,1099.8
+Ward-14-E,Varthur,16,1100.8
+Ward-14-E,Varthur,17,1111.5
+Ward-14-E,Varthur,18,1315.2
+Ward-14-E,Varthur,19,1313.4
+Ward-14-E,Varthur,20,1109
+Ward-14-E,Varthur,21,1114.5
+Ward-14-E,Varthur,22,1121.5
+Ward-14-E,Varthur,23,1109.7
+Ward-14-E,Varthur,24,1125.8
+Ward-14-E,Varthur,25,1333.5
+Ward-14-E,Varthur,26,1325
+Ward-14-E,Varthur,27,1132.8
+Ward-14-E,Varthur,28,1130.9
+Ward-14-E,Varthur,29,1128.4
+Ward-14-E,Varthur,30,1133
+Ward-15-A,Kadugodi,1,1027.6
+Ward-15-A,Kadugodi,2,1028.7
+Ward-15-A,Kadugodi,3,1030.7
+Ward-15-A,Kadugodi,4,1226.9
+Ward-15-A,Kadugodi,5,1225.8
+Ward-15-A,Kadugodi,6,1040.5
+Ward-15-A,Kadugodi,7,1039.5
+Ward-15-A,Kadugodi,8,1040.4
+Ward-15-A,Kadugodi,9,1047
+Ward-15-A,Kadugodi,10,1052.2
+Ward-15-A,Kadugodi,11,1245.8
+Ward-15-A,Kadugodi,12,1242.4
+Ward-15-A,Kadugodi,13,1054.9
+Ward-15-A,Kadugodi,14,1052.1
+Ward-15-A,Kadugodi,15,1063.6
+Ward-15-A,Kadugodi,16,1060.7
+Ward-15-A,Kadugodi,17,1061.7
+Ward-15-A,Kadugodi,18,1245.1
+Ward-15-A,Kadugodi,19,1246.2
+Ward-15-A,Kadugodi,20,1067.4
+Ward-15-A,Kadugodi,21,1070.5
+Ward-15-A,Kadugodi,22,1074.7
+Ward-15-A,Kadugodi,23,1069.7
+Ward-15-A,Kadugodi,24,1073.5
+Ward-15-A,Kadugodi,25,1268.5
+Ward-15-A,Kadugodi,26,1271.7
+Ward-15-A,Kadugodi,27,1074
+Ward-15-A,Kadugodi,28,1079.3
+Ward-15-A,Kadugodi,29,1080.3
+Ward-15-A,Kadugodi,30,1082.2
+Ward-15-B,Kadugodi,1,1650.7
+Ward-15-B,Kadugodi,2,1656.2
+Ward-15-B,Kadugodi,3,1655.4
+Ward-15-B,Kadugodi,4,1963.2
+Ward-15-B,Kadugodi,5,1978.2
+Ward-15-B,Kadugodi,6,1669.6
+Ward-15-B,Kadugodi,7,1679.4
+Ward-15-B,Kadugodi,8,1675.1
+Ward-15-B,Kadugodi,9,1671.3
+Ward-15-B,Kadugodi,10,1691.5
+Ward-15-B,Kadugodi,11,1983.3
+Ward-15-B,Kadugodi,12,1979.1
+Ward-15-B,Kadugodi,13,1692
+Ward-15-B,Kadugodi,14,1690.6
+Ward-15-B,Kadugodi,15,1685.3
+Ward-15-B,Kadugodi,16,1692
+Ward-15-B,Kadugodi,17,1700
+Ward-15-B,Kadugodi,18,2009.3
+Ward-15-B,Kadugodi,19,2011.5
+Ward-15-B,Kadugodi,20,1702
+Ward-15-B,Kadugodi,21,1710.9
+Ward-15-B,Kadugodi,22,1704.8
+Ward-15-B,Kadugodi,23,1717.8
+Ward-15-B,Kadugodi,24,1731.8
+Ward-15-B,Kadugodi,25,2041.8
+Ward-15-B,Kadugodi,26,2039.7
+Ward-15-B,Kadugodi,27,1733.1
+Ward-15-B,Kadugodi,28,1730.4
+Ward-15-B,Kadugodi,29,1739.6
+Ward-15-B,Kadugodi,30,1732.2
+Ward-15-C,Kadugodi,1,1605.8
+Ward-15-C,Kadugodi,2,1600.1
+Ward-15-C,Kadugodi,3,1610.1
+Ward-15-C,Kadugodi,4,1906.9
+Ward-15-C,Kadugodi,5,1902.2
+Ward-15-C,Kadugodi,6,1606.6
+Ward-15-C,Kadugodi,7,1612.3
+Ward-15-C,Kadugodi,8,1607.6
+Ward-15-C,Kadugodi,9,1629.5
+Ward-15-C,Kadugodi,10,1617.6
+Ward-15-C,Kadugodi,11,1928.4
+Ward-15-C,Kadugodi,12,1926.5
+Ward-15-C,Kadugodi,13,1637.4
+Ward-15-C,Kadugodi,14,1631.6
+Ward-15-C,Kadugodi,15,1641.9
+Ward-15-C,Kadugodi,16,1633.5
+Ward-15-C,Kadugodi,17,1637.5
+Ward-15-C,Kadugodi,18,1938.8
+Ward-15-C,Kadugodi,19,1948
+Ward-15-C,Kadugodi,20,1660.8
+Ward-15-C,Kadugodi,21,1645.9
+Ward-15-C,Kadugodi,22,1657.2
+Ward-15-C,Kadugodi,23,1657.5
+Ward-15-C,Kadugodi,24,1653.9
+Ward-15-C,Kadugodi,25,1954.3
+Ward-15-C,Kadugodi,26,1967.3
+Ward-15-C,Kadugodi,27,1667.2
+Ward-15-C,Kadugodi,28,1671.7
+Ward-15-C,Kadugodi,29,1671.7
+Ward-15-C,Kadugodi,30,1681.7
+Ward-15-D,Kadugodi,1,1115.4
+Ward-15-D,Kadugodi,2,1113.9
+Ward-15-D,Kadugodi,3,1130.9
+Ward-15-D,Kadugodi,4,1326.7
+Ward-15-D,Kadugodi,5,1337.8
+Ward-15-D,Kadugodi,6,1131.6
+Ward-15-D,Kadugodi,7,1129.8
+Ward-15-D,Kadugodi,8,1138.7
+Ward-15-D,Kadugodi,9,1132.5
+Ward-15-D,Kadugodi,10,1135.2
+Ward-15-D,Kadugodi,11,1354.2
+Ward-15-D,Kadugodi,12,1346.2
+Ward-15-D,Kadugodi,13,1140.5
+Ward-15-D,Kadugodi,14,1142.3
+Ward-15-D,Kadugodi,15,1141.9
+Ward-15-D,Kadugodi,16,1139.5
+Ward-15-D,Kadugodi,17,1155.7
+Ward-15-D,Kadugodi,18,1363.5
+Ward-15-D,Kadugodi,19,1361.7
+Ward-15-D,Kadugodi,20,1146.5
+Ward-15-D,Kadugodi,21,1160.3
+Ward-15-D,Kadugodi,22,1161.5
+Ward-15-D,Kadugodi,23,1162.2
+Ward-15-D,Kadugodi,24,1162.5
+Ward-15-D,Kadugodi,25,1375
+Ward-15-D,Kadugodi,26,1386.7
+Ward-15-D,Kadugodi,27,1161.3
+Ward-15-D,Kadugodi,28,1174.7
+Ward-15-D,Kadugodi,29,1172.1
+Ward-15-D,Kadugodi,30,1176.5
+Ward-15-E,Kadugodi,1,1408.6
+Ward-15-E,Kadugodi,2,1400
+Ward-15-E,Kadugodi,3,1405.4
+Ward-15-E,Kadugodi,4,1667
+Ward-15-E,Kadugodi,5,1676.1
+Ward-15-E,Kadugodi,6,1422.8
+Ward-15-E,Kadugodi,7,1431.4
+Ward-15-E,Kadugodi,8,1425.8
+Ward-15-E,Kadugodi,9,1431.3
+Ward-15-E,Kadugodi,10,1431.3
+Ward-15-E,Kadugodi,11,1688.8
+Ward-15-E,Kadugodi,12,1702.5
+Ward-15-E,Kadugodi,13,1444.4
+Ward-15-E,Kadugodi,14,1440.3
+Ward-15-E,Kadugodi,15,1454.7
+Ward-15-E,Kadugodi,16,1443.9
+Ward-15-E,Kadugodi,17,1446.3
+Ward-15-E,Kadugodi,18,1703.7
+Ward-15-E,Kadugodi,19,1709.8
+Ward-15-E,Kadugodi,20,1454.7
+Ward-15-E,Kadugodi,21,1459.6
+Ward-15-E,Kadugodi,22,1451.5
+Ward-15-E,Kadugodi,23,1467.8
+Ward-15-E,Kadugodi,24,1462.9
+Ward-15-E,Kadugodi,25,1720.2
+Ward-15-E,Kadugodi,26,1733.5
+Ward-15-E,Kadugodi,27,1475.4
+Ward-15-E,Kadugodi,28,1472.8
+Ward-15-E,Kadugodi,29,1468.7
+Ward-15-E,Kadugodi,30,1471.1
+Ward-16-A,Mahadevapura,1,1191.2
+Ward-16-A,Mahadevapura,2,1193.4
+Ward-16-A,Mahadevapura,3,1196.9
+Ward-16-A,Mahadevapura,4,1402.1
+Ward-16-A,Mahadevapura,5,1420.8
+Ward-16-A,Mahadevapura,6,1199.6
+Ward-16-A,Mahadevapura,7,1201.8
+Ward-16-A,Mahadevapura,8,1210.9
+Ward-16-A,Mahadevapura,9,1204
+Ward-16-A,Mahadevapura,10,1202.5
+Ward-16-A,Mahadevapura,11,1435.1
+Ward-16-A,Mahadevapura,12,1425.3
+Ward-16-A,Mahadevapura,13,1212.1
+Ward-16-A,Mahadevapura,14,1211.9
+Ward-16-A,Mahadevapura,15,1220.6
+Ward-16-A,Mahadevapura,16,1219.1
+Ward-16-A,Mahadevapura,17,1223.2
+Ward-16-A,Mahadevapura,18,1442.1
+Ward-16-A,Mahadevapura,19,1447.7
+Ward-16-A,Mahadevapura,20,1226.6
+Ward-16-A,Mahadevapura,21,1221.1
+Ward-16-A,Mahadevapura,22,1231.2
+Ward-16-A,Mahadevapura,23,1231.6
+Ward-16-A,Mahadevapura,24,1237.5
+Ward-16-A,Mahadevapura,25,1460.9
+Ward-16-A,Mahadevapura,26,1458.9
+Ward-16-A,Mahadevapura,27,1244.9
+Ward-16-A,Mahadevapura,28,1240.3
+Ward-16-A,Mahadevapura,29,1252.5
+Ward-16-A,Mahadevapura,30,1248.5
+Ward-16-B,Mahadevapura,1,1634.5
+Ward-16-B,Mahadevapura,2,1634.3
+Ward-16-B,Mahadevapura,3,1640.4
+Ward-16-B,Mahadevapura,4,1931.6
+Ward-16-B,Mahadevapura,5,1943.5
+Ward-16-B,Mahadevapura,6,1649.4
+Ward-16-B,Mahadevapura,7,1654.7
+Ward-16-B,Mahadevapura,8,1651.6
+Ward-16-B,Mahadevapura,9,1646.3
+Ward-16-B,Mahadevapura,10,1649.4
+Ward-16-B,Mahadevapura,11,1948.5
+Ward-16-B,Mahadevapura,12,1955.4
+Ward-16-B,Mahadevapura,13,1655.3
+Ward-16-B,Mahadevapura,14,1662.7
+Ward-16-B,Mahadevapura,15,1671
+Ward-16-B,Mahadevapura,16,1665.4
+Ward-16-B,Mahadevapura,17,1675.3
+Ward-16-B,Mahadevapura,18,1971
+Ward-16-B,Mahadevapura,19,1978.9
+Ward-16-B,Mahadevapura,20,1682.6
+Ward-16-B,Mahadevapura,21,1690.1
+Ward-16-B,Mahadevapura,22,1688.9
+Ward-16-B,Mahadevapura,23,1685.6
+Ward-16-B,Mahadevapura,24,1693.3
+Ward-16-B,Mahadevapura,25,2008.7
+Ward-16-B,Mahadevapura,26,1997.6
+Ward-16-B,Mahadevapura,27,1701.1
+Ward-16-B,Mahadevapura,28,1712
+Ward-16-B,Mahadevapura,29,1714.4
+Ward-16-B,Mahadevapura,30,1704.6
+Ward-16-C,Mahadevapura,1,1238.7
+Ward-16-C,Mahadevapura,2,1242.1
+Ward-16-C,Mahadevapura,3,1253
+Ward-16-C,Mahadevapura,4,1483.9
+Ward-16-C,Mahadevapura,5,1474.6
+Ward-16-C,Mahadevapura,6,1252.2
+Ward-16-C,Mahadevapura,7,1259.9
+Ward-16-C,Mahadevapura,8,1258.7
+Ward-16-C,Mahadevapura,9,1256.6
+Ward-16-C,Mahadevapura,10,1256.6
+Ward-16-C,Mahadevapura,11,1487.2
+Ward-16-C,Mahadevapura,12,1485.5
+Ward-16-C,Mahadevapura,13,1272.9
+Ward-16-C,Mahadevapura,14,1264.5
+Ward-16-C,Mahadevapura,15,1266.4
+Ward-16-C,Mahadevapura,16,1274.4
+Ward-16-C,Mahadevapura,17,1284.2
+Ward-16-C,Mahadevapura,18,1495.5
+Ward-16-C,Mahadevapura,19,1510.9
+Ward-16-C,Mahadevapura,20,1282.1
+Ward-16-C,Mahadevapura,21,1283.3
+Ward-16-C,Mahadevapura,22,1282.1
+Ward-16-C,Mahadevapura,23,1296.7
+Ward-16-C,Mahadevapura,24,1285.8
+Ward-16-C,Mahadevapura,25,1519.5
+Ward-16-C,Mahadevapura,26,1532.3
+Ward-16-C,Mahadevapura,27,1288.2
+Ward-16-C,Mahadevapura,28,1294.8
+Ward-16-C,Mahadevapura,29,1297.3
+Ward-16-C,Mahadevapura,30,1298.4
+Ward-16-D,Mahadevapura,1,1076.5
+Ward-16-D,Mahadevapura,2,1084
+Ward-16-D,Mahadevapura,3,1079.1
+Ward-16-D,Mahadevapura,4,1273
+Ward-16-D,Mahadevapura,5,1279.1
+Ward-16-D,Mahadevapura,6,1093.8
+Ward-16-D,Mahadevapura,7,1087.6
+Ward-16-D,Mahadevapura,8,1093.1
+Ward-16-D,Mahadevapura,9,1104.3
+Ward-16-D,Mahadevapura,10,1091.5
+Ward-16-D,Mahadevapura,11,1299.9
+Ward-16-D,Mahadevapura,12,1291.8
+Ward-16-D,Mahadevapura,13,1100
+Ward-16-D,Mahadevapura,14,1103
+Ward-16-D,Mahadevapura,15,1098.5
+Ward-16-D,Mahadevapura,16,1103.5
+Ward-16-D,Mahadevapura,17,1113.2
+Ward-16-D,Mahadevapura,18,1307.3
+Ward-16-D,Mahadevapura,19,1299.9
+Ward-16-D,Mahadevapura,20,1111.3
+Ward-16-D,Mahadevapura,21,1123.5
+Ward-16-D,Mahadevapura,22,1117
+Ward-16-D,Mahadevapura,23,1118.6
+Ward-16-D,Mahadevapura,24,1116.4
+Ward-16-D,Mahadevapura,25,1322.9
+Ward-16-D,Mahadevapura,26,1324.7
+Ward-16-D,Mahadevapura,27,1124.4
+Ward-16-D,Mahadevapura,28,1130.7
+Ward-16-D,Mahadevapura,29,1126.6
+Ward-16-D,Mahadevapura,30,1130.7
+Ward-16-E,Mahadevapura,1,1065.8
+Ward-16-E,Mahadevapura,2,1067.4
+Ward-16-E,Mahadevapura,3,1065.9
+Ward-16-E,Mahadevapura,4,1254.8
+Ward-16-E,Mahadevapura,5,1257.1
+Ward-16-E,Mahadevapura,6,1067.4
+Ward-16-E,Mahadevapura,7,1073.2
+Ward-16-E,Mahadevapura,8,1082.1
+Ward-16-E,Mahadevapura,9,1069.4
+Ward-16-E,Mahadevapura,10,1081.6
+Ward-16-E,Mahadevapura,11,1276
+Ward-16-E,Mahadevapura,12,1273.9
+Ward-16-E,Mahadevapura,13,1084.4
+Ward-16-E,Mahadevapura,14,1083.3
+Ward-16-E,Mahadevapura,15,1092.5
+Ward-16-E,Mahadevapura,16,1094.4
+Ward-16-E,Mahadevapura,17,1091.4
+Ward-16-E,Mahadevapura,18,1286.4
+Ward-16-E,Mahadevapura,19,1286.6
+Ward-16-E,Mahadevapura,20,1098
+Ward-16-E,Mahadevapura,21,1101.8
+Ward-16-E,Mahadevapura,22,1103.9
+Ward-16-E,Mahadevapura,23,1103
+Ward-16-E,Mahadevapura,24,1095.3
+Ward-16-E,Mahadevapura,25,1308.4
+Ward-16-E,Mahadevapura,26,1305.3
+Ward-16-E,Mahadevapura,27,1107.4
+Ward-16-E,Mahadevapura,28,1113.4
+Ward-16-E,Mahadevapura,29,1115.4
+Ward-16-E,Mahadevapura,30,1113.4
+Ward-17-A,KR Puram,1,1333.8
+Ward-17-A,KR Puram,2,1345.2
+Ward-17-A,KR Puram,3,1329.9
+Ward-17-A,KR Puram,4,1577.6
+Ward-17-A,KR Puram,5,1571.5
+Ward-17-A,KR Puram,6,1340.1
+Ward-17-A,KR Puram,7,1339.3
+Ward-17-A,KR Puram,8,1342.1
+Ward-17-A,KR Puram,9,1345.6
+Ward-17-A,KR Puram,10,1352.5
+Ward-17-A,KR Puram,11,1591.8
+Ward-17-A,KR Puram,12,1597.7
+Ward-17-A,KR Puram,13,1355.7
+Ward-17-A,KR Puram,14,1351.9
+Ward-17-A,KR Puram,15,1364
+Ward-17-A,KR Puram,16,1362.5
+Ward-17-A,KR Puram,17,1372.7
+Ward-17-A,KR Puram,18,1616.6
+Ward-17-A,KR Puram,19,1621.3
+Ward-17-A,KR Puram,20,1375
+Ward-17-A,KR Puram,21,1375.2
+Ward-17-A,KR Puram,22,1382.2
+Ward-17-A,KR Puram,23,1385.8
+Ward-17-A,KR Puram,24,1381.8
+Ward-17-A,KR Puram,25,1634.7
+Ward-17-A,KR Puram,26,1630.6
+Ward-17-A,KR Puram,27,1387.8
+Ward-17-A,KR Puram,28,1388.4
+Ward-17-A,KR Puram,29,1396.6
+Ward-17-A,KR Puram,30,1399.9
+Ward-17-B,KR Puram,1,1070.3
+Ward-17-B,KR Puram,2,1077.7
+Ward-17-B,KR Puram,3,1074.9
+Ward-17-B,KR Puram,4,1273.1
+Ward-17-B,KR Puram,5,1275.8
+Ward-17-B,KR Puram,6,1083.4
+Ward-17-B,KR Puram,7,1088
+Ward-17-B,KR Puram,8,1090.5
+Ward-17-B,KR Puram,9,1092.2
+Ward-17-B,KR Puram,10,1098.1
+Ward-17-B,KR Puram,11,1292.1
+Ward-17-B,KR Puram,12,1295.9
+Ward-17-B,KR Puram,13,1098.1
+Ward-17-B,KR Puram,14,1099.2
+Ward-17-B,KR Puram,15,1098.6
+Ward-17-B,KR Puram,16,1101.1
+Ward-17-B,KR Puram,17,1105.8
+Ward-17-B,KR Puram,18,1313.3
+Ward-17-B,KR Puram,19,1309.4
+Ward-17-B,KR Puram,20,1111.3
+Ward-17-B,KR Puram,21,1101.7
+Ward-17-B,KR Puram,22,1116.4
+Ward-17-B,KR Puram,23,1113.8
+Ward-17-B,KR Puram,24,1114.5
+Ward-17-B,KR Puram,25,1314.3
+Ward-17-B,KR Puram,26,1328.4
+Ward-17-B,KR Puram,27,1120.5
+Ward-17-B,KR Puram,28,1122.6
+Ward-17-B,KR Puram,29,1129.5
+Ward-17-B,KR Puram,30,1133.4
+Ward-17-C,KR Puram,1,1354.1
+Ward-17-C,KR Puram,2,1356.5
+Ward-17-C,KR Puram,3,1356.6
+Ward-17-C,KR Puram,4,1603
+Ward-17-C,KR Puram,5,1605.3
+Ward-17-C,KR Puram,6,1367.3
+Ward-17-C,KR Puram,7,1357.3
+Ward-17-C,KR Puram,8,1364.3
+Ward-17-C,KR Puram,9,1357.1
+Ward-17-C,KR Puram,10,1369.8
+Ward-17-C,KR Puram,11,1619.3
+Ward-17-C,KR Puram,12,1613
+Ward-17-C,KR Puram,13,1383
+Ward-17-C,KR Puram,14,1390.1
+Ward-17-C,KR Puram,15,1380.7
+Ward-17-C,KR Puram,16,1386.3
+Ward-17-C,KR Puram,17,1386.7
+Ward-17-C,KR Puram,18,1641.3
+Ward-17-C,KR Puram,19,1643.7
+Ward-17-C,KR Puram,20,1398.1
+Ward-17-C,KR Puram,21,1396.5
+Ward-17-C,KR Puram,22,1396.1
+Ward-17-C,KR Puram,23,1401.2
+Ward-17-C,KR Puram,24,1400.7
+Ward-17-C,KR Puram,25,1651.5
+Ward-17-C,KR Puram,26,1662.8
+Ward-17-C,KR Puram,27,1400
+Ward-17-C,KR Puram,28,1413.2
+Ward-17-C,KR Puram,29,1413.4
+Ward-17-C,KR Puram,30,1425.3
+Ward-17-D,KR Puram,1,1613.2
+Ward-17-D,KR Puram,2,1614.5
+Ward-17-D,KR Puram,3,1624.3
+Ward-17-D,KR Puram,4,1906.1
+Ward-17-D,KR Puram,5,1916.2
+Ward-17-D,KR Puram,6,1626.5
+Ward-17-D,KR Puram,7,1632.9
+Ward-17-D,KR Puram,8,1635.5
+Ward-17-D,KR Puram,9,1630.3
+Ward-17-D,KR Puram,10,1651.8
+Ward-17-D,KR Puram,11,1936
+Ward-17-D,KR Puram,12,1945.6
+Ward-17-D,KR Puram,13,1636.1
+Ward-17-D,KR Puram,14,2237.7
+Ward-17-D,KR Puram,15,2828.1
+Ward-17-D,KR Puram,16,3392.4
+Ward-17-D,KR Puram,17,3992.3
+Ward-17-D,KR Puram,18,5381.4
+Ward-17-D,KR Puram,19,6088.2
+Ward-17-D,KR Puram,20,5795.3
+Ward-17-D,KR Puram,21,6339.7
+Ward-17-D,KR Puram,22,6703.6
+Ward-17-D,KR Puram,23,6632.5
+Ward-17-D,KR Puram,24,1675.9
+Ward-17-D,KR Puram,25,1983.6
+Ward-17-D,KR Puram,26,1987.8
+Ward-17-D,KR Puram,27,1681.3
+Ward-17-D,KR Puram,28,1694.4
+Ward-17-D,KR Puram,29,1701.6
+Ward-17-D,KR Puram,30,1702.4
+Ward-17-E,KR Puram,1,1193.8
+Ward-17-E,KR Puram,2,1195.7
+Ward-17-E,KR Puram,3,1199.8
+Ward-17-E,KR Puram,4,1411.9
+Ward-17-E,KR Puram,5,1412.3
+Ward-17-E,KR Puram,6,1204.2
+Ward-17-E,KR Puram,7,1206.2
+Ward-17-E,KR Puram,8,1207.9
+Ward-17-E,KR Puram,9,1211.6
+Ward-17-E,KR Puram,10,1211.1
+Ward-17-E,KR Puram,11,1436.1
+Ward-17-E,KR Puram,12,1442.3
+Ward-17-E,KR Puram,13,1208.9
+Ward-17-E,KR Puram,14,1216.6
+Ward-17-E,KR Puram,15,1221.9
+Ward-17-E,KR Puram,16,1222.5
+Ward-17-E,KR Puram,17,1227.3
+Ward-17-E,KR Puram,18,1449
+Ward-17-E,KR Puram,19,1451.1
+Ward-17-E,KR Puram,20,1233.6
+Ward-17-E,KR Puram,21,1227
+Ward-17-E,KR Puram,22,1244.3
+Ward-17-E,KR Puram,23,1235.6
+Ward-17-E,KR Puram,24,1229.2
+Ward-17-E,KR Puram,25,1471
+Ward-17-E,KR Puram,26,1464.3
+Ward-17-E,KR Puram,27,1245.7
+Ward-17-E,KR Puram,28,1248
+Ward-17-E,KR Puram,29,1248.7
+Ward-17-E,KR Puram,30,1254
+Ward-18-A,Banaswadi,1,1037.6
+Ward-18-A,Banaswadi,2,1038.6
+Ward-18-A,Banaswadi,3,1046.5
+Ward-18-A,Banaswadi,4,1241.5
+Ward-18-A,Banaswadi,5,1226.5
+Ward-18-A,Banaswadi,6,1045
+Ward-18-A,Banaswadi,7,1049.5
+Ward-18-A,Banaswadi,8,1052.2
+Ward-18-A,Banaswadi,9,1053.3
+Ward-18-A,Banaswadi,10,1061.6
+Ward-18-A,Banaswadi,11,1243.3
+Ward-18-A,Banaswadi,12,1252.8
+Ward-18-A,Banaswadi,13,1059
+Ward-18-A,Banaswadi,14,1064.4
+Ward-18-A,Banaswadi,15,1062.2
+Ward-18-A,Banaswadi,16,1066.7
+Ward-18-A,Banaswadi,17,1063.4
+Ward-18-A,Banaswadi,18,1262.3
+Ward-18-A,Banaswadi,19,1264.8
+Ward-18-A,Banaswadi,20,1066.1
+Ward-18-A,Banaswadi,21,1063.2
+Ward-18-A,Banaswadi,22,1084.6
+Ward-18-A,Banaswadi,23,1077.9
+Ward-18-A,Banaswadi,24,1079.2
+Ward-18-A,Banaswadi,25,1268.8
+Ward-18-A,Banaswadi,26,1278.9
+Ward-18-A,Banaswadi,27,1082
+Ward-18-A,Banaswadi,28,1091.9
+Ward-18-A,Banaswadi,29,1087.9
+Ward-18-A,Banaswadi,30,1080.9
+Ward-18-B,Banaswadi,1,1707.7
+Ward-18-B,Banaswadi,2,1704.8
+Ward-18-B,Banaswadi,3,1698
+Ward-18-B,Banaswadi,4,2014.2
+Ward-18-B,Banaswadi,5,2027.4
+Ward-18-B,Banaswadi,6,1715.5
+Ward-18-B,Banaswadi,7,1717
+Ward-18-B,Banaswadi,8,1720.5
+Ward-18-B,Banaswadi,9,1719
+Ward-18-B,Banaswadi,10,1730
+Ward-18-B,Banaswadi,11,2045.9
+Ward-18-B,Banaswadi,12,2057.7
+Ward-18-B,Banaswadi,13,1730.7
+Ward-18-B,Banaswadi,14,1731.9
+Ward-18-B,Banaswadi,15,1742.6
+Ward-18-B,Banaswadi,16,1738.8
+Ward-18-B,Banaswadi,17,1746.8
+Ward-18-B,Banaswadi,18,2060.9
+Ward-18-B,Banaswadi,19,2055.2
+Ward-18-B,Banaswadi,20,1753.1
+Ward-18-B,Banaswadi,21,1762.1
+Ward-18-B,Banaswadi,22,1767.6
+Ward-18-B,Banaswadi,23,1769.1
+Ward-18-B,Banaswadi,24,1756.4
+Ward-18-B,Banaswadi,25,2085.8
+Ward-18-B,Banaswadi,26,2093.7
+Ward-18-B,Banaswadi,27,1775.7
+Ward-18-B,Banaswadi,28,1775.1
+Ward-18-B,Banaswadi,29,1784.2
+Ward-18-B,Banaswadi,30,1786
+Ward-18-C,Banaswadi,1,1286.8
+Ward-18-C,Banaswadi,2,1283.1
+Ward-18-C,Banaswadi,3,1288.2
+Ward-18-C,Banaswadi,4,1535.5
+Ward-18-C,Banaswadi,5,1527.2
+Ward-18-C,Banaswadi,6,1304.3
+Ward-18-C,Banaswadi,7,1289.5
+Ward-18-C,Banaswadi,8,1292.9
+Ward-18-C,Banaswadi,9,1301.2
+Ward-18-C,Banaswadi,10,1305.1
+Ward-18-C,Banaswadi,11,1534.1
+Ward-18-C,Banaswadi,12,1545.6
+Ward-18-C,Banaswadi,13,1307.8
+Ward-18-C,Banaswadi,14,1318
+Ward-18-C,Banaswadi,15,1313.9
+Ward-18-C,Banaswadi,16,1315.2
+Ward-18-C,Banaswadi,17,1320.1
+Ward-18-C,Banaswadi,18,1568.7
+Ward-18-C,Banaswadi,19,1564.1
+Ward-18-C,Banaswadi,20,1328.3
+Ward-18-C,Banaswadi,21,1321.5
+Ward-18-C,Banaswadi,22,1333.9
+Ward-18-C,Banaswadi,23,1335
+Ward-18-C,Banaswadi,24,1339.5
+Ward-18-C,Banaswadi,25,1568.7
+Ward-18-C,Banaswadi,26,1592.4
+Ward-18-C,Banaswadi,27,1347.1
+Ward-18-C,Banaswadi,28,1344
+Ward-18-C,Banaswadi,29,1345.9
+Ward-18-C,Banaswadi,30,1344.2
+Ward-18-D,Banaswadi,1,924.8
+Ward-18-D,Banaswadi,2,929.3
+Ward-18-D,Banaswadi,3,928.7
+Ward-18-D,Banaswadi,4,1101.3
+Ward-18-D,Banaswadi,5,1101.4
+Ward-18-D,Banaswadi,6,939.4
+Ward-18-D,Banaswadi,7,937.8
+Ward-18-D,Banaswadi,8,944
+Ward-18-D,Banaswadi,9,939.2
+Ward-18-D,Banaswadi,10,947.3
+Ward-18-D,Banaswadi,11,1119
+Ward-18-D,Banaswadi,12,1114.2
+Ward-18-D,Banaswadi,13,951
+Ward-18-D,Banaswadi,14,943
+Ward-18-D,Banaswadi,15,954.6
+Ward-18-D,Banaswadi,16,950.8
+Ward-18-D,Banaswadi,17,956.9
+Ward-18-D,Banaswadi,18,1131.2
+Ward-18-D,Banaswadi,19,1130.1
+Ward-18-D,Banaswadi,20,961
+Ward-18-D,Banaswadi,21,961.9
+Ward-18-D,Banaswadi,22,957.9
+Ward-18-D,Banaswadi,23,961.4
+Ward-18-D,Banaswadi,24,970.4
+Ward-18-D,Banaswadi,25,1137.7
+Ward-18-D,Banaswadi,26,1145.6
+Ward-18-D,Banaswadi,27,975.1
+Ward-18-D,Banaswadi,28,972
+Ward-18-D,Banaswadi,29,974
+Ward-18-D,Banaswadi,30,974.9
+Ward-18-E,Banaswadi,1,894.9
+Ward-18-E,Banaswadi,2,894.5
+Ward-18-E,Banaswadi,3,895.3
+Ward-18-E,Banaswadi,4,1056.4
+Ward-18-E,Banaswadi,5,1066.1
+Ward-18-E,Banaswadi,6,897.4
+Ward-18-E,Banaswadi,7,900.3
+Ward-18-E,Banaswadi,8,901.7
+Ward-18-E,Banaswadi,9,905.5
+Ward-18-E,Banaswadi,10,907
+Ward-18-E,Banaswadi,11,1068.2
+Ward-18-E,Banaswadi,12,1065.4
+Ward-18-E,Banaswadi,13,909.2
+Ward-18-E,Banaswadi,14,909.1
+Ward-18-E,Banaswadi,15,909.6
+Ward-18-E,Banaswadi,16,918.2
+Ward-18-E,Banaswadi,17,919.5
+Ward-18-E,Banaswadi,18,1085.2
+Ward-18-E,Banaswadi,19,1092.8
+Ward-18-E,Banaswadi,20,922.4
+Ward-18-E,Banaswadi,21,919.4
+Ward-18-E,Banaswadi,22,923.2
+Ward-18-E,Banaswadi,23,920.3
+Ward-18-E,Banaswadi,24,930.4
+Ward-18-E,Banaswadi,25,1093.1
+Ward-18-E,Banaswadi,26,1095.2
+Ward-18-E,Banaswadi,27,930.9
+Ward-18-E,Banaswadi,28,932.7
+Ward-18-E,Banaswadi,29,936.8
+Ward-18-E,Banaswadi,30,926.5
+Ward-19-A,Kalyan Nagar,1,945.2
+Ward-19-A,Kalyan Nagar,2,947.1
+Ward-19-A,Kalyan Nagar,3,947.8
+Ward-19-A,Kalyan Nagar,4,1125.5
+Ward-19-A,Kalyan Nagar,5,1125.4
+Ward-19-A,Kalyan Nagar,6,952.8
+Ward-19-A,Kalyan Nagar,7,949.2
+Ward-19-A,Kalyan Nagar,8,942.1
+Ward-19-A,Kalyan Nagar,9,958.3
+Ward-19-A,Kalyan Nagar,10,957.8
+Ward-19-A,Kalyan Nagar,11,1137.8
+Ward-19-A,Kalyan Nagar,12,1138.8
+Ward-19-A,Kalyan Nagar,13,962.1
+Ward-19-A,Kalyan Nagar,14,967.7
+Ward-19-A,Kalyan Nagar,15,964.7
+Ward-19-A,Kalyan Nagar,16,967.8
+Ward-19-A,Kalyan Nagar,17,969.8
+Ward-19-A,Kalyan Nagar,18,1145.4
+Ward-19-A,Kalyan Nagar,19,1147.4
+Ward-19-A,Kalyan Nagar,20,973.2
+Ward-19-A,Kalyan Nagar,21,977.5
+Ward-19-A,Kalyan Nagar,22,980.9
+Ward-19-A,Kalyan Nagar,23,981.1
+Ward-19-A,Kalyan Nagar,24,982.5
+Ward-19-A,Kalyan Nagar,25,1162.5
+Ward-19-A,Kalyan Nagar,26,1159.4
+Ward-19-A,Kalyan Nagar,27,982.3
+Ward-19-A,Kalyan Nagar,28,986.2
+Ward-19-A,Kalyan Nagar,29,989.3
+Ward-19-A,Kalyan Nagar,30,987.8
+Ward-19-B,Kalyan Nagar,1,1397.2
+Ward-19-B,Kalyan Nagar,2,1382.9
+Ward-19-B,Kalyan Nagar,3,1395.2
+Ward-19-B,Kalyan Nagar,4,1644.1
+Ward-19-B,Kalyan Nagar,5,1643.7
+Ward-19-B,Kalyan Nagar,6,1401.9
+Ward-19-B,Kalyan Nagar,7,1409.5
+Ward-19-B,Kalyan Nagar,8,1399.9
+Ward-19-B,Kalyan Nagar,9,1410.8
+Ward-19-B,Kalyan Nagar,10,1415.1
+Ward-19-B,Kalyan Nagar,11,1664.7
+Ward-19-B,Kalyan Nagar,12,1665
+Ward-19-B,Kalyan Nagar,13,1420.6
+Ward-19-B,Kalyan Nagar,14,1420.1
+Ward-19-B,Kalyan Nagar,15,1419.5
+Ward-19-B,Kalyan Nagar,16,1598.3
+Ward-19-B,Kalyan Nagar,17,1324.4
+Ward-19-B,Kalyan Nagar,18,1749.3
+Ward-19-B,Kalyan Nagar,19,1338.4
+Ward-19-B,Kalyan Nagar,20,1471.3
+Ward-19-B,Kalyan Nagar,21,1388.5
+Ward-19-B,Kalyan Nagar,22,1214.2
+Ward-19-B,Kalyan Nagar,23,1507.3
+Ward-19-B,Kalyan Nagar,24,1447.6
+Ward-19-B,Kalyan Nagar,25,1485.9
+Ward-19-B,Kalyan Nagar,26,1835.4
+Ward-19-B,Kalyan Nagar,27,1451.2
+Ward-19-B,Kalyan Nagar,28,1458.4
+Ward-19-B,Kalyan Nagar,29,1451.4
+Ward-19-B,Kalyan Nagar,30,1454.8
+Ward-19-C,Kalyan Nagar,1,1534.8
+Ward-19-C,Kalyan Nagar,2,1532.2
+Ward-19-C,Kalyan Nagar,3,1524.1
+Ward-19-C,Kalyan Nagar,4,1803.6
+Ward-19-C,Kalyan Nagar,5,1817.6
+Ward-19-C,Kalyan Nagar,6,1547.5
+Ward-19-C,Kalyan Nagar,7,1546.1
+Ward-19-C,Kalyan Nagar,8,1538.9
+Ward-19-C,Kalyan Nagar,9,1549
+Ward-19-C,Kalyan Nagar,10,1552.5
+Ward-19-C,Kalyan Nagar,11,1817.2
+Ward-19-C,Kalyan Nagar,12,1840.3
+Ward-19-C,Kalyan Nagar,13,1548.1
+Ward-19-C,Kalyan Nagar,14,1566.5
+Ward-19-C,Kalyan Nagar,15,1562.9
+Ward-19-C,Kalyan Nagar,16,1567.9
+Ward-19-C,Kalyan Nagar,17,1570.4
+Ward-19-C,Kalyan Nagar,18,1863.5
+Ward-19-C,Kalyan Nagar,19,1848.6
+Ward-19-C,Kalyan Nagar,20,1569.3
+Ward-19-C,Kalyan Nagar,21,1575.6
+Ward-19-C,Kalyan Nagar,22,1574.3
+Ward-19-C,Kalyan Nagar,23,1589.3
+Ward-19-C,Kalyan Nagar,24,1581.7
+Ward-19-C,Kalyan Nagar,25,1878.6
+Ward-19-C,Kalyan Nagar,26,1885.6
+Ward-19-C,Kalyan Nagar,27,1585.1
+Ward-19-C,Kalyan Nagar,28,1597.1
+Ward-19-C,Kalyan Nagar,29,1596
+Ward-19-C,Kalyan Nagar,30,1605.1
+Ward-19-D,Kalyan Nagar,1,1201.2
+Ward-19-D,Kalyan Nagar,2,1213.7
+Ward-19-D,Kalyan Nagar,3,1218.2
+Ward-19-D,Kalyan Nagar,4,1430.6
+Ward-19-D,Kalyan Nagar,5,1435.2
+Ward-19-D,Kalyan Nagar,6,1224.5
+Ward-19-D,Kalyan Nagar,7,1224.4
+Ward-19-D,Kalyan Nagar,8,1224.2
+Ward-19-D,Kalyan Nagar,9,1233.4
+Ward-19-D,Kalyan Nagar,10,1232
+Ward-19-D,Kalyan Nagar,11,1455.9
+Ward-19-D,Kalyan Nagar,12,1469
+Ward-19-D,Kalyan Nagar,13,1233.9
+Ward-19-D,Kalyan Nagar,14,1242.7
+Ward-19-D,Kalyan Nagar,15,1242.2
+Ward-19-D,Kalyan Nagar,16,1238.5
+Ward-19-D,Kalyan Nagar,17,1246.7
+Ward-19-D,Kalyan Nagar,18,1461.6
+Ward-19-D,Kalyan Nagar,19,1467.8
+Ward-19-D,Kalyan Nagar,20,1256.7
+Ward-19-D,Kalyan Nagar,21,1252.6
+Ward-19-D,Kalyan Nagar,22,1257.1
+Ward-19-D,Kalyan Nagar,23,1251.5
+Ward-19-D,Kalyan Nagar,24,1250.3
+Ward-19-D,Kalyan Nagar,25,1491.3
+Ward-19-D,Kalyan Nagar,26,1490.8
+Ward-19-D,Kalyan Nagar,27,1269.1
+Ward-19-D,Kalyan Nagar,28,1269.6
+Ward-19-D,Kalyan Nagar,29,1262
+Ward-19-D,Kalyan Nagar,30,1268.9
+Ward-19-E,Kalyan Nagar,1,910.9
+Ward-19-E,Kalyan Nagar,2,903.9
+Ward-19-E,Kalyan Nagar,3,910.5
+Ward-19-E,Kalyan Nagar,4,1074.5
+Ward-19-E,Kalyan Nagar,5,1078.8
+Ward-19-E,Kalyan Nagar,6,913
+Ward-19-E,Kalyan Nagar,7,916.1
+Ward-19-E,Kalyan Nagar,8,915.3
+Ward-19-E,Kalyan Nagar,9,915.6
+Ward-19-E,Kalyan Nagar,10,919.7
+Ward-19-E,Kalyan Nagar,11,1086.5
+Ward-19-E,Kalyan Nagar,12,1085.7
+Ward-19-E,Kalyan Nagar,13,923.8
+Ward-19-E,Kalyan Nagar,14,927.6
+Ward-19-E,Kalyan Nagar,15,924.4
+Ward-19-E,Kalyan Nagar,16,930.2
+Ward-19-E,Kalyan Nagar,17,925.3
+Ward-19-E,Kalyan Nagar,18,1102.4
+Ward-19-E,Kalyan Nagar,19,1106.1
+Ward-19-E,Kalyan Nagar,20,935
+Ward-19-E,Kalyan Nagar,21,932.7
+Ward-19-E,Kalyan Nagar,22,934.8
+Ward-19-E,Kalyan Nagar,23,940.2
+Ward-19-E,Kalyan Nagar,24,947.6
+Ward-19-E,Kalyan Nagar,25,1112.6
+Ward-19-E,Kalyan Nagar,26,1114.7
+Ward-19-E,Kalyan Nagar,27,943.1
+Ward-19-E,Kalyan Nagar,28,943.7
+Ward-19-E,Kalyan Nagar,29,952.5
+Ward-19-E,Kalyan Nagar,30,951
+Ward-20-A,Hennur,1,1181
+Ward-20-A,Hennur,2,1185.6
+Ward-20-A,Hennur,3,1177
+Ward-20-A,Hennur,4,1402.6
+Ward-20-A,Hennur,5,1391.9
+Ward-20-A,Hennur,6,1181.1
+Ward-20-A,Hennur,7,1183.3
+Ward-20-A,Hennur,8,1199.4
+Ward-20-A,Hennur,9,1194.4
+Ward-20-A,Hennur,10,1194.2
+Ward-20-A,Hennur,11,1414.3
+Ward-20-A,Hennur,12,1412.5
+Ward-20-A,Hennur,13,1197.7
+Ward-20-A,Hennur,14,1205.5
+Ward-20-A,Hennur,15,1203.4
+Ward-20-A,Hennur,16,1209.2
+Ward-20-A,Hennur,17,1211.2
+Ward-20-A,Hennur,18,1424.8
+Ward-20-A,Hennur,19,1427.1
+Ward-20-A,Hennur,20,1210.9
+Ward-20-A,Hennur,21,1220.8
+Ward-20-A,Hennur,22,1207.8
+Ward-20-A,Hennur,23,1219.9
+Ward-20-A,Hennur,24,1224.8
+Ward-20-A,Hennur,25,1440
+Ward-20-A,Hennur,26,1442.8
+Ward-20-A,Hennur,27,1230.4
+Ward-20-A,Hennur,28,1232.4
+Ward-20-A,Hennur,29,1239
+Ward-20-A,Hennur,30,1230.1
+Ward-20-B,Hennur,1,1710.7
+Ward-20-B,Hennur,2,1705.9
+Ward-20-B,Hennur,3,1707.5
+Ward-20-B,Hennur,4,2014.3
+Ward-20-B,Hennur,5,2009.5
+Ward-20-B,Hennur,6,1729.7
+Ward-20-B,Hennur,7,1710.7
+Ward-20-B,Hennur,8,1729.1
+Ward-20-B,Hennur,9,1724.6
+Ward-20-B,Hennur,10,1728.7
+Ward-20-B,Hennur,11,2024.7
+Ward-20-B,Hennur,12,2047.8
+Ward-20-B,Hennur,13,1733.1
+Ward-20-B,Hennur,14,1729.9
+Ward-20-B,Hennur,15,1741
+Ward-20-B,Hennur,16,1744.5
+Ward-20-B,Hennur,17,1746.1
+Ward-20-B,Hennur,18,2069.4
+Ward-20-B,Hennur,19,2072.6
+Ward-20-B,Hennur,20,1754.4
+Ward-20-B,Hennur,21,1756.3
+Ward-20-B,Hennur,22,1771.1
+Ward-20-B,Hennur,23,1754.3
+Ward-20-B,Hennur,24,1769.3
+Ward-20-B,Hennur,25,2089.1
+Ward-20-B,Hennur,26,2090.1
+Ward-20-B,Hennur,27,1763.2
+Ward-20-B,Hennur,28,1763.9
+Ward-20-B,Hennur,29,1775.1
+Ward-20-B,Hennur,30,1771.1
+Ward-20-C,Hennur,1,1294.9
+Ward-20-C,Hennur,2,1307.5
+Ward-20-C,Hennur,3,1307.1
+Ward-20-C,Hennur,4,1542.1
+Ward-20-C,Hennur,5,1549.9
+Ward-20-C,Hennur,6,1317
+Ward-20-C,Hennur,7,1313.4
+Ward-20-C,Hennur,8,1315.8
+Ward-20-C,Hennur,9,1328
+Ward-20-C,Hennur,10,1323.4
+Ward-20-C,Hennur,11,1562
+Ward-20-C,Hennur,12,1563.7
+Ward-20-C,Hennur,13,1323.4
+Ward-20-C,Hennur,14,1335.7
+Ward-20-C,Hennur,15,1332.2
+Ward-20-C,Hennur,16,1339.5
+Ward-20-C,Hennur,17,1337.3
+Ward-20-C,Hennur,18,1587
+Ward-20-C,Hennur,19,1590.1
+Ward-20-C,Hennur,20,1342.7
+Ward-20-C,Hennur,21,1346.8
+Ward-20-C,Hennur,22,1342.6
+Ward-20-C,Hennur,23,1356.2
+Ward-20-C,Hennur,24,1352.7
+Ward-20-C,Hennur,25,1589.5
+Ward-20-C,Hennur,26,1609.8
+Ward-20-C,Hennur,27,1363.9
+Ward-20-C,Hennur,28,1365
+Ward-20-C,Hennur,29,1361.8
+Ward-20-C,Hennur,30,1367.7
+Ward-20-D,Hennur,1,1678
+Ward-20-D,Hennur,2,1687.3
+Ward-20-D,Hennur,3,1679.4
+Ward-20-D,Hennur,4,2000.3
+Ward-20-D,Hennur,5,1990.9
+Ward-20-D,Hennur,6,1698.5
+Ward-20-D,Hennur,7,1700.3
+Ward-20-D,Hennur,8,1701.3
+Ward-20-D,Hennur,9,1708.3
+Ward-20-D,Hennur,10,1718.9
+Ward-20-D,Hennur,11,2012.3
+Ward-20-D,Hennur,12,2017.4
+Ward-20-D,Hennur,13,1712.8
+Ward-20-D,Hennur,14,1728.3
+Ward-20-D,Hennur,15,1714.1
+Ward-20-D,Hennur,16,1720.6
+Ward-20-D,Hennur,17,1719.3
+Ward-20-D,Hennur,18,2045.7
+Ward-20-D,Hennur,19,2047.7
+Ward-20-D,Hennur,20,1726
+Ward-20-D,Hennur,21,1728.5
+Ward-20-D,Hennur,22,1747.6
+Ward-20-D,Hennur,23,1724.3
+Ward-20-D,Hennur,24,1738.2
+Ward-20-D,Hennur,25,2056.9
+Ward-20-D,Hennur,26,2058.2
+Ward-20-D,Hennur,27,1744.9
+Ward-20-D,Hennur,28,1756.7
+Ward-20-D,Hennur,29,1747.8
+Ward-20-D,Hennur,30,1777.2
+Ward-20-E,Hennur,1,1589.6
+Ward-20-E,Hennur,2,1594.5
+Ward-20-E,Hennur,3,1599.2
+Ward-20-E,Hennur,4,1866.6
+Ward-20-E,Hennur,5,1885.9
+Ward-20-E,Hennur,6,1609.6
+Ward-20-E,Hennur,7,1602.1
+Ward-20-E,Hennur,8,1606.4
+Ward-20-E,Hennur,9,1601.8
+Ward-20-E,Hennur,10,1610.7
+Ward-20-E,Hennur,11,1899.1
+Ward-20-E,Hennur,12,1904
+Ward-20-E,Hennur,13,1625.4
+Ward-20-E,Hennur,14,1614.6
+Ward-20-E,Hennur,15,1624.9
+Ward-20-E,Hennur,16,1622.1
+Ward-20-E,Hennur,17,1621.7
+Ward-20-E,Hennur,18,1935.3
+Ward-20-E,Hennur,19,1926.8
+Ward-20-E,Hennur,20,1633.1
+Ward-20-E,Hennur,21,1638.5
+Ward-20-E,Hennur,22,1637.6
+Ward-20-E,Hennur,23,1637.2
+Ward-20-E,Hennur,24,1638.7
+Ward-20-E,Hennur,25,1941.6
+Ward-20-E,Hennur,26,1944.2
+Ward-20-E,Hennur,27,1656.8
+Ward-20-E,Hennur,28,1667.5
+Ward-20-E,Hennur,29,1654
+Ward-20-E,Hennur,30,1666.3
+Ward-21-A,Hebbal,1,1285
+Ward-21-A,Hebbal,2,1287.3
+Ward-21-A,Hebbal,3,1297.5
+Ward-21-A,Hebbal,4,1527.8
+Ward-21-A,Hebbal,5,1531.3
+Ward-21-A,Hebbal,6,1306.6
+Ward-21-A,Hebbal,7,1307.8
+Ward-21-A,Hebbal,8,1305.4
+Ward-21-A,Hebbal,9,1309.4
+Ward-21-A,Hebbal,10,1322.6
+Ward-21-A,Hebbal,11,1545.5
+Ward-21-A,Hebbal,12,1562.6
+Ward-21-A,Hebbal,13,1319
+Ward-21-A,Hebbal,14,1312.8
+Ward-21-A,Hebbal,15,1323.5
+Ward-21-A,Hebbal,16,1326
+Ward-21-A,Hebbal,17,1327.7
+Ward-21-A,Hebbal,18,1566.7
+Ward-21-A,Hebbal,19,1571.7
+Ward-21-A,Hebbal,20,1337.8
+Ward-21-A,Hebbal,21,1342.1
+Ward-21-A,Hebbal,22,1343.3
+Ward-21-A,Hebbal,23,1337.2
+Ward-21-A,Hebbal,24,1349.6
+Ward-21-A,Hebbal,25,1583.5
+Ward-21-A,Hebbal,26,1595.6
+Ward-21-A,Hebbal,27,1356.3
+Ward-21-A,Hebbal,28,1347
+Ward-21-A,Hebbal,29,1350.3
+Ward-21-A,Hebbal,30,1346.7
+Ward-21-B,Hebbal,1,2189.1
+Ward-21-B,Hebbal,2,2194.6
+Ward-21-B,Hebbal,3,2215.5
+Ward-21-B,Hebbal,4,2614.4
+Ward-21-B,Hebbal,5,2607.5
+Ward-21-B,Hebbal,6,2218.2
+Ward-21-B,Hebbal,7,2228.9
+Ward-21-B,Hebbal,8,2237.8
+Ward-21-B,Hebbal,9,2232.5
+Ward-21-B,Hebbal,10,2232.8
+Ward-21-B,Hebbal,11,2636.8
+Ward-21-B,Hebbal,12,2642
+Ward-21-B,Hebbal,13,2235.8
+Ward-21-B,Hebbal,14,2252.1
+Ward-21-B,Hebbal,15,2239.6
+Ward-21-B,Hebbal,16,2244.8
+Ward-21-B,Hebbal,17,2268.6
+Ward-21-B,Hebbal,18,2666.1
+Ward-21-B,Hebbal,19,2671.3
+Ward-21-B,Hebbal,20,2272.5
+Ward-21-B,Hebbal,21,2279.6
+Ward-21-B,Hebbal,22,2288.7
+Ward-21-B,Hebbal,23,2293.8
+Ward-21-B,Hebbal,24,2269.6
+Ward-21-B,Hebbal,25,2685.5
+Ward-21-B,Hebbal,26,2697.8
+Ward-21-B,Hebbal,27,2285.1
+Ward-21-B,Hebbal,28,2286.5
+Ward-21-B,Hebbal,29,2311.3
+Ward-21-B,Hebbal,30,2307
+Ward-21-C,Hebbal,1,2147.2
+Ward-21-C,Hebbal,2,2150.2
+Ward-21-C,Hebbal,3,2153.2
+Ward-21-C,Hebbal,4,2545.2
+Ward-21-C,Hebbal,5,2559.1
+Ward-21-C,Hebbal,6,2152
+Ward-21-C,Hebbal,7,2165
+Ward-21-C,Hebbal,8,2176.6
+Ward-21-C,Hebbal,9,2176.4
+Ward-21-C,Hebbal,10,2183.3
+Ward-21-C,Hebbal,11,2585.9
+Ward-21-C,Hebbal,12,2576.8
+Ward-21-C,Hebbal,13,2192.8
+Ward-21-C,Hebbal,14,2196
+Ward-21-C,Hebbal,15,2199.2
+Ward-21-C,Hebbal,16,2201.6
+Ward-21-C,Hebbal,17,2202.4
+Ward-21-C,Hebbal,18,2609.6
+Ward-21-C,Hebbal,19,2619.5
+Ward-21-C,Hebbal,20,2220.8
+Ward-21-C,Hebbal,21,2221.4
+Ward-21-C,Hebbal,22,2239.6
+Ward-21-C,Hebbal,23,2249.6
+Ward-21-C,Hebbal,24,2222.6
+Ward-21-C,Hebbal,25,2621
+Ward-21-C,Hebbal,26,2643.9
+Ward-21-C,Hebbal,27,2240
+Ward-21-C,Hebbal,28,2234.8
+Ward-21-C,Hebbal,29,2269.7
+Ward-21-C,Hebbal,30,2262.8
+Ward-21-D,Hebbal,1,1955.3
+Ward-21-D,Hebbal,2,1975.7
+Ward-21-D,Hebbal,3,1966.7
+Ward-21-D,Hebbal,4,2345.7
+Ward-21-D,Hebbal,5,2339.1
+Ward-21-D,Hebbal,6,1982.5
+Ward-21-D,Hebbal,7,1986.7
+Ward-21-D,Hebbal,8,1988.4
+Ward-21-D,Hebbal,9,1975.1
+Ward-21-D,Hebbal,10,1990.8
+Ward-21-D,Hebbal,11,2346.5
+Ward-21-D,Hebbal,12,2371.4
+Ward-21-D,Hebbal,13,1997.5
+Ward-21-D,Hebbal,14,2023.4
+Ward-21-D,Hebbal,15,2003.4
+Ward-21-D,Hebbal,16,2008
+Ward-21-D,Hebbal,17,2006.9
+Ward-21-D,Hebbal,18,2385
+Ward-21-D,Hebbal,19,2384.1
+Ward-21-D,Hebbal,20,2013.2
+Ward-21-D,Hebbal,21,2033.9
+Ward-21-D,Hebbal,22,2028.6
+Ward-21-D,Hebbal,23,2049.9
+Ward-21-D,Hebbal,24,2039.6
+Ward-21-D,Hebbal,25,2425.3
+Ward-21-D,Hebbal,26,2406.6
+Ward-21-D,Hebbal,27,2049.5
+Ward-21-D,Hebbal,28,2048.8
+Ward-21-D,Hebbal,29,2073.8
+Ward-21-D,Hebbal,30,2053.1
+Ward-21-E,Hebbal,1,1625
+Ward-21-E,Hebbal,2,1622.2
+Ward-21-E,Hebbal,3,1626.5
+Ward-21-E,Hebbal,4,1925.1
+Ward-21-E,Hebbal,5,1923.5
+Ward-21-E,Hebbal,6,1623.2
+Ward-21-E,Hebbal,7,1636.3
+Ward-21-E,Hebbal,8,1634.8
+Ward-21-E,Hebbal,9,1643.2
+Ward-21-E,Hebbal,10,1647.6
+Ward-21-E,Hebbal,11,1949.5
+Ward-21-E,Hebbal,12,1947.6
+Ward-21-E,Hebbal,13,1646.9
+Ward-21-E,Hebbal,14,1656
+Ward-21-E,Hebbal,15,1665.1
+Ward-21-E,Hebbal,16,1653.9
+Ward-21-E,Hebbal,17,1662.4
+Ward-21-E,Hebbal,18,1965.5
+Ward-21-E,Hebbal,19,1956.7
+Ward-21-E,Hebbal,20,1673.6
+Ward-21-E,Hebbal,21,1671.6
+Ward-21-E,Hebbal,22,1674
+Ward-21-E,Hebbal,23,1680.6
+Ward-21-E,Hebbal,24,1677.4
+Ward-21-E,Hebbal,25,1988.3
+Ward-21-E,Hebbal,26,1986.9
+Ward-21-E,Hebbal,27,1684.6
+Ward-21-E,Hebbal,28,1691.2
+Ward-21-E,Hebbal,29,1694.3
+Ward-21-E,Hebbal,30,1703.9
+Ward-22-A,RT Nagar,1,2098
+Ward-22-A,RT Nagar,2,2104.7
+Ward-22-A,RT Nagar,3,2110.6
+Ward-22-A,RT Nagar,4,2486.4
+Ward-22-A,RT Nagar,5,2499
+Ward-22-A,RT Nagar,6,2121.4
+Ward-22-A,RT Nagar,7,2129.7
+Ward-22-A,RT Nagar,8,2127.6
+Ward-22-A,RT Nagar,9,2119
+Ward-22-A,RT Nagar,10,2125.3
+Ward-22-A,RT Nagar,11,2501.9
+Ward-22-A,RT Nagar,12,2531
+Ward-22-A,RT Nagar,13,2134.1
+Ward-22-A,RT Nagar,14,2142.8
+Ward-22-A,RT Nagar,15,2154.7
+Ward-22-A,RT Nagar,16,2132.2
+Ward-22-A,RT Nagar,17,2158.5
+Ward-22-A,RT Nagar,18,2546.7
+Ward-22-A,RT Nagar,19,2546.4
+Ward-22-A,RT Nagar,20,2165.9
+Ward-22-A,RT Nagar,21,2155.5
+Ward-22-A,RT Nagar,22,2179
+Ward-22-A,RT Nagar,23,2178.8
+Ward-22-A,RT Nagar,24,2168.6
+Ward-22-A,RT Nagar,25,2568.2
+Ward-22-A,RT Nagar,26,2583.8
+Ward-22-A,RT Nagar,27,2191.2
+Ward-22-A,RT Nagar,28,2202.5
+Ward-22-A,RT Nagar,29,2187.6
+Ward-22-A,RT Nagar,30,2196.9
+Ward-22-B,RT Nagar,1,1414.7
+Ward-22-B,RT Nagar,2,1420.4
+Ward-22-B,RT Nagar,3,1427.2
+Ward-22-B,RT Nagar,4,1683.8
+Ward-22-B,RT Nagar,5,1675.8
+Ward-22-B,RT Nagar,6,1427.8
+Ward-22-B,RT Nagar,7,1432
+Ward-22-B,RT Nagar,8,1434.4
+Ward-22-B,RT Nagar,9,1438.7
+Ward-22-B,RT Nagar,10,1441
+Ward-22-B,RT Nagar,11,1701.6
+Ward-22-B,RT Nagar,12,1707
+Ward-22-B,RT Nagar,13,1454
+Ward-22-B,RT Nagar,14,1445.9
+Ward-22-B,RT Nagar,15,1452.7
+Ward-22-B,RT Nagar,16,1456.8
+Ward-22-B,RT Nagar,17,1465.9
+Ward-22-B,RT Nagar,18,1711.5
+Ward-22-B,RT Nagar,19,1734.6
+Ward-22-B,RT Nagar,20,1466.5
+Ward-22-B,RT Nagar,21,1465.5
+Ward-22-B,RT Nagar,22,1463
+Ward-22-B,RT Nagar,23,1479.5
+Ward-22-B,RT Nagar,24,1483.2
+Ward-22-B,RT Nagar,25,1748.2
+Ward-22-B,RT Nagar,26,1750.2
+Ward-22-B,RT Nagar,27,1475.4
+Ward-22-B,RT Nagar,28,1485
+Ward-22-B,RT Nagar,29,1490.3
+Ward-22-B,RT Nagar,30,1485.2
+Ward-22-C,RT Nagar,1,1832.8
+Ward-22-C,RT Nagar,2,1835.2
+Ward-22-C,RT Nagar,3,1844.8
+Ward-22-C,RT Nagar,4,2163.9
+Ward-22-C,RT Nagar,5,2168.6
+Ward-22-C,RT Nagar,6,1839.2
+Ward-22-C,RT Nagar,7,1843.9
+Ward-22-C,RT Nagar,8,1863
+Ward-22-C,RT Nagar,9,1872.6
+Ward-22-C,RT Nagar,10,1865.4
+Ward-22-C,RT Nagar,11,2948.6
+Ward-22-C,RT Nagar,12,2872
+Ward-22-C,RT Nagar,13,2678
+Ward-22-C,RT Nagar,14,2413.4
+Ward-22-C,RT Nagar,15,2492.8
+Ward-22-C,RT Nagar,16,2505.7
+Ward-22-C,RT Nagar,17,2522.2
+Ward-22-C,RT Nagar,18,2985.2
+Ward-22-C,RT Nagar,19,2876.1
+Ward-22-C,RT Nagar,20,2608.9
+Ward-22-C,RT Nagar,21,2504.1
+Ward-22-C,RT Nagar,22,2565.3
+Ward-22-C,RT Nagar,23,2576.8
+Ward-22-C,RT Nagar,24,2525.2
+Ward-22-C,RT Nagar,25,3053.7
+Ward-22-C,RT Nagar,26,3116.1
+Ward-22-C,RT Nagar,27,2647.1
+Ward-22-C,RT Nagar,28,2569.9
+Ward-22-C,RT Nagar,29,2630.2
+Ward-22-C,RT Nagar,30,1925
+Ward-22-D,RT Nagar,1,1869.3
+Ward-22-D,RT Nagar,2,1858.2
+Ward-22-D,RT Nagar,3,1854.7
+Ward-22-D,RT Nagar,4,2205.9
+Ward-22-D,RT Nagar,5,2213.8
+Ward-22-D,RT Nagar,6,1887
+Ward-22-D,RT Nagar,7,1879.2
+Ward-22-D,RT Nagar,8,1889
+Ward-22-D,RT Nagar,9,1886.2
+Ward-22-D,RT Nagar,10,1889.9
+Ward-22-D,RT Nagar,11,2242.7
+Ward-22-D,RT Nagar,12,2227.1
+Ward-22-D,RT Nagar,13,1906.1
+Ward-22-D,RT Nagar,14,1909.1
+Ward-22-D,RT Nagar,15,1899.9
+Ward-22-D,RT Nagar,16,1905.7
+Ward-22-D,RT Nagar,17,1911.4
+Ward-22-D,RT Nagar,18,2259
+Ward-22-D,RT Nagar,19,2270.9
+Ward-22-D,RT Nagar,20,1903.4
+Ward-22-D,RT Nagar,21,1928.6
+Ward-22-D,RT Nagar,22,1922.3
+Ward-22-D,RT Nagar,23,1931
+Ward-22-D,RT Nagar,24,1925.5
+Ward-22-D,RT Nagar,25,2283.3
+Ward-22-D,RT Nagar,26,2295.2
+Ward-22-D,RT Nagar,27,1925.3
+Ward-22-D,RT Nagar,28,1952.4
+Ward-22-D,RT Nagar,29,1933.2
+Ward-22-D,RT Nagar,30,1942.9
+Ward-22-E,RT Nagar,1,2510.5
+Ward-22-E,RT Nagar,2,2492.8
+Ward-22-E,RT Nagar,3,2517.8
+Ward-22-E,RT Nagar,4,2962.8
+Ward-22-E,RT Nagar,5,2981.4
+Ward-22-E,RT Nagar,6,2527.5
+Ward-22-E,RT Nagar,7,2523.2
+Ward-22-E,RT Nagar,8,2538.2
+Ward-22-E,RT Nagar,9,2524.2
+Ward-22-E,RT Nagar,10,2529.1
+Ward-22-E,RT Nagar,11,2991.6
+Ward-22-E,RT Nagar,12,2995.6
+Ward-22-E,RT Nagar,13,2548.5
+Ward-22-E,RT Nagar,14,2558.3
+Ward-22-E,RT Nagar,15,2564.7
+Ward-22-E,RT Nagar,16,2559.6
+Ward-22-E,RT Nagar,17,2565.5
+Ward-22-E,RT Nagar,18,3013.7
+Ward-22-E,RT Nagar,19,3036.2
+Ward-22-E,RT Nagar,20,2584.2
+Ward-22-E,RT Nagar,21,2584.5
+Ward-22-E,RT Nagar,22,2588.5
+Ward-22-E,RT Nagar,23,2589.4
+Ward-22-E,RT Nagar,24,2582
+Ward-22-E,RT Nagar,25,3075.7
+Ward-22-E,RT Nagar,26,3074.1
+Ward-22-E,RT Nagar,27,2604.1
+Ward-22-E,RT Nagar,28,2614.1
+Ward-22-E,RT Nagar,29,2615
+Ward-22-E,RT Nagar,30,2615.9
+Ward-23-A,Yelahanka,1,2398.6
+Ward-23-A,Yelahanka,2,2405.7
+Ward-23-A,Yelahanka,3,2410.2
+Ward-23-A,Yelahanka,4,2847.9
+Ward-23-A,Yelahanka,5,2844.3
+Ward-23-A,Yelahanka,6,2407.4
+Ward-23-A,Yelahanka,7,2429.7
+Ward-23-A,Yelahanka,8,2435.9
+Ward-23-A,Yelahanka,9,2419.5
+Ward-23-A,Yelahanka,10,2444.9
+Ward-23-A,Yelahanka,11,2876.5
+Ward-23-A,Yelahanka,12,2890.5
+Ward-23-A,Yelahanka,13,2450.4
+Ward-23-A,Yelahanka,14,2450.8
+Ward-23-A,Yelahanka,15,2464.8
+Ward-23-A,Yelahanka,16,2467
+Ward-23-A,Yelahanka,17,2454.3
+Ward-23-A,Yelahanka,18,2914
+Ward-23-A,Yelahanka,19,2908.2
+Ward-23-A,Yelahanka,20,2475.4
+Ward-23-A,Yelahanka,21,2469.2
+Ward-23-A,Yelahanka,22,2474.1
+Ward-23-A,Yelahanka,23,2488.3
+Ward-23-A,Yelahanka,24,2496.6
+Ward-23-A,Yelahanka,25,2935.8
+Ward-23-A,Yelahanka,26,2957.1
+Ward-23-A,Yelahanka,27,2505.1
+Ward-23-A,Yelahanka,28,2519.2
+Ward-23-A,Yelahanka,29,2527.9
+Ward-23-A,Yelahanka,30,2515.7
+Ward-23-B,Yelahanka,1,1614.1
+Ward-23-B,Yelahanka,2,1617.9
+Ward-23-B,Yelahanka,3,1613.6
+Ward-23-B,Yelahanka,4,1913.2
+Ward-23-B,Yelahanka,5,1917.4
+Ward-23-B,Yelahanka,6,1622.4
+Ward-23-B,Yelahanka,7,1619.1
+Ward-23-B,Yelahanka,8,1627.5
+Ward-23-B,Yelahanka,9,1633.9
+Ward-23-B,Yelahanka,10,1641.3
+Ward-23-B,Yelahanka,11,1934.9
+Ward-23-B,Yelahanka,12,1930.8
+Ward-23-B,Yelahanka,13,1655.7
+Ward-23-B,Yelahanka,14,1648.4
+Ward-23-B,Yelahanka,15,1649.2
+Ward-23-B,Yelahanka,16,1654.4
+Ward-23-B,Yelahanka,17,1663.5
+Ward-23-B,Yelahanka,18,1978.4
+Ward-23-B,Yelahanka,19,1957.7
+Ward-23-B,Yelahanka,20,1658.3
+Ward-23-B,Yelahanka,21,1661.1
+Ward-23-B,Yelahanka,22,1677.8
+Ward-23-B,Yelahanka,23,1681.4
+Ward-23-B,Yelahanka,24,1686.2
+Ward-23-B,Yelahanka,25,1978.9
+Ward-23-B,Yelahanka,26,1991.1
+Ward-23-B,Yelahanka,27,1681.4
+Ward-23-B,Yelahanka,28,1689.2
+Ward-23-B,Yelahanka,29,1690.7
+Ward-23-B,Yelahanka,30,1693.1
+Ward-23-C,Yelahanka,1,1915.7
+Ward-23-C,Yelahanka,2,1923.3
+Ward-23-C,Yelahanka,3,1917.3
+Ward-23-C,Yelahanka,4,2280.8
+Ward-23-C,Yelahanka,5,2270.4
+Ward-23-C,Yelahanka,6,1924.4
+Ward-23-C,Yelahanka,7,1943.9
+Ward-23-C,Yelahanka,8,1939.3
+Ward-23-C,Yelahanka,9,1939.7
+Ward-23-C,Yelahanka,10,1943.9
+Ward-23-C,Yelahanka,11,2293.9
+Ward-23-C,Yelahanka,12,2283.7
+Ward-23-C,Yelahanka,13,1952.4
+Ward-23-C,Yelahanka,14,1953.6
+Ward-23-C,Yelahanka,15,1956.7
+Ward-23-C,Yelahanka,16,1968.2
+Ward-23-C,Yelahanka,17,1963.1
+Ward-23-C,Yelahanka,18,2310.9
+Ward-23-C,Yelahanka,19,2328.5
+Ward-23-C,Yelahanka,20,1971.5
+Ward-23-C,Yelahanka,21,1980.4
+Ward-23-C,Yelahanka,22,1982.6
+Ward-23-C,Yelahanka,23,1987.1
+Ward-23-C,Yelahanka,24,2006.8
+Ward-23-C,Yelahanka,25,2340.2
+Ward-23-C,Yelahanka,26,2356.5
+Ward-23-C,Yelahanka,27,2000
+Ward-23-C,Yelahanka,28,2008.5
+Ward-23-C,Yelahanka,29,2007.3
+Ward-23-C,Yelahanka,30,2002.6
+Ward-23-D,Yelahanka,1,1511.9
+Ward-23-D,Yelahanka,2,1493.8
+Ward-23-D,Yelahanka,3,1511.8
+Ward-23-D,Yelahanka,4,1797.5
+Ward-23-D,Yelahanka,5,1780.4
+Ward-23-D,Yelahanka,6,1520.4
+Ward-23-D,Yelahanka,7,1521.7
+Ward-23-D,Yelahanka,8,1524.5
+Ward-23-D,Yelahanka,9,1526.3
+Ward-23-D,Yelahanka,10,1528.2
+Ward-23-D,Yelahanka,11,1805.6
+Ward-23-D,Yelahanka,12,1803.6
+Ward-23-D,Yelahanka,13,1528
+Ward-23-D,Yelahanka,14,1541.1
+Ward-23-D,Yelahanka,15,1544.6
+Ward-23-D,Yelahanka,16,1536.2
+Ward-23-D,Yelahanka,17,1552.4
+Ward-23-D,Yelahanka,18,1823
+Ward-23-D,Yelahanka,19,1842.6
+Ward-23-D,Yelahanka,20,1543.5
+Ward-23-D,Yelahanka,21,1551.1
+Ward-23-D,Yelahanka,22,1573.3
+Ward-23-D,Yelahanka,23,1557.9
+Ward-23-D,Yelahanka,24,1563.6
+Ward-23-D,Yelahanka,25,1847.6
+Ward-23-D,Yelahanka,26,1850.1
+Ward-23-D,Yelahanka,27,1569.5
+Ward-23-D,Yelahanka,28,1582.6
+Ward-23-D,Yelahanka,29,1567.7
+Ward-23-D,Yelahanka,30,1583.5
+Ward-23-E,Yelahanka,1,2440.4
+Ward-23-E,Yelahanka,2,2460.7
+Ward-23-E,Yelahanka,3,2452.8
+Ward-23-E,Yelahanka,4,2892.6
+Ward-23-E,Yelahanka,5,2894.3
+Ward-23-E,Yelahanka,6,2459.5
+Ward-23-E,Yelahanka,7,2488.3
+Ward-23-E,Yelahanka,8,2470.9
+Ward-23-E,Yelahanka,9,2475.1
+Ward-23-E,Yelahanka,10,2476
+Ward-23-E,Yelahanka,11,2914.3
+Ward-23-E,Yelahanka,12,2952.4
+Ward-23-E,Yelahanka,13,2499.5
+Ward-23-E,Yelahanka,14,2493.8
+Ward-23-E,Yelahanka,15,2487.1
+Ward-23-E,Yelahanka,16,2504.7
+Ward-23-E,Yelahanka,17,2513.5
+Ward-23-E,Yelahanka,18,2975.3
+Ward-23-E,Yelahanka,19,2972.4
+Ward-23-E,Yelahanka,20,2521.8
+Ward-23-E,Yelahanka,21,2541
+Ward-23-E,Yelahanka,22,2528.8
+Ward-23-E,Yelahanka,23,2529.2
+Ward-23-E,Yelahanka,24,2534.2
+Ward-23-E,Yelahanka,25,2977.2
+Ward-23-E,Yelahanka,26,3020.2
+Ward-23-E,Yelahanka,27,2553.6
+Ward-23-E,Yelahanka,28,2544.2
+Ward-23-E,Yelahanka,29,2547.4
+Ward-23-E,Yelahanka,30,2559.2
+Ward-24-A,Jalahalli,1,2387.2
+Ward-24-A,Jalahalli,2,2390.6
+Ward-24-A,Jalahalli,3,2407.1
+Ward-24-A,Jalahalli,4,2818.4
+Ward-24-A,Jalahalli,5,2835.8
+Ward-24-A,Jalahalli,6,2431
+Ward-24-A,Jalahalli,7,2415.8
+Ward-24-A,Jalahalli,8,2431.2
+Ward-24-A,Jalahalli,9,2398.3
+Ward-24-A,Jalahalli,10,2422.3
+Ward-24-A,Jalahalli,11,2884.2
+Ward-24-A,Jalahalli,12,2894.1
+Ward-24-A,Jalahalli,13,2438.8
+Ward-24-A,Jalahalli,14,2424.6
+Ward-24-A,Jalahalli,15,2434.4
+Ward-24-A,Jalahalli,16,2437.4
+Ward-24-A,Jalahalli,17,2466.2
+Ward-24-A,Jalahalli,18,2889
+Ward-24-A,Jalahalli,19,2917.3
+Ward-24-A,Jalahalli,20,2460.9
+Ward-24-A,Jalahalli,21,2467.4
+Ward-24-A,Jalahalli,22,2485
+Ward-24-A,Jalahalli,23,2482.5
+Ward-24-A,Jalahalli,24,2487.4
+Ward-24-A,Jalahalli,25,2938.9
+Ward-24-A,Jalahalli,26,2940.3
+Ward-24-A,Jalahalli,27,2501.9
+Ward-24-A,Jalahalli,28,2502
+Ward-24-A,Jalahalli,29,2497
+Ward-24-A,Jalahalli,30,2505.6
+Ward-24-B,Jalahalli,1,1668.1
+Ward-24-B,Jalahalli,2,1658.6
+Ward-24-B,Jalahalli,3,1668
+Ward-24-B,Jalahalli,4,1955.9
+Ward-24-B,Jalahalli,5,1954.5
+Ward-24-B,Jalahalli,6,1668.7
+Ward-24-B,Jalahalli,7,1685.5
+Ward-24-B,Jalahalli,8,1673.6
+Ward-24-B,Jalahalli,9,1676.2
+Ward-24-B,Jalahalli,10,1687.3
+Ward-24-B,Jalahalli,11,2002
+Ward-24-B,Jalahalli,12,2000
+Ward-24-B,Jalahalli,13,1688.6
+Ward-24-B,Jalahalli,14,1690.8
+Ward-24-B,Jalahalli,15,1691.4
+Ward-24-B,Jalahalli,16,1700
+Ward-24-B,Jalahalli,17,1700.4
+Ward-24-B,Jalahalli,18,2013.2
+Ward-24-B,Jalahalli,19,2019.9
+Ward-24-B,Jalahalli,20,1707.2
+Ward-24-B,Jalahalli,21,1708.9
+Ward-24-B,Jalahalli,22,1718.3
+Ward-24-B,Jalahalli,23,1720.3
+Ward-24-B,Jalahalli,24,1720.1
+Ward-24-B,Jalahalli,25,2030.2
+Ward-24-B,Jalahalli,26,2028
+Ward-24-B,Jalahalli,27,1732.5
+Ward-24-B,Jalahalli,28,1723.7
+Ward-24-B,Jalahalli,29,1730.1
+Ward-24-B,Jalahalli,30,1740
+Ward-24-C,Jalahalli,1,2104.5
+Ward-24-C,Jalahalli,2,2103.6
+Ward-24-C,Jalahalli,3,2105
+Ward-24-C,Jalahalli,4,2489.5
+Ward-24-C,Jalahalli,5,2481
+Ward-24-C,Jalahalli,6,2121
+Ward-24-C,Jalahalli,7,2106.6
+Ward-24-C,Jalahalli,8,2123.3
+Ward-24-C,Jalahalli,9,2127.7
+Ward-24-C,Jalahalli,10,2136.1
+Ward-24-C,Jalahalli,11,2503.4
+Ward-24-C,Jalahalli,12,2516.6
+Ward-24-C,Jalahalli,13,2139.4
+Ward-24-C,Jalahalli,14,2144.3
+Ward-24-C,Jalahalli,15,2148.9
+Ward-24-C,Jalahalli,16,2149.5
+Ward-24-C,Jalahalli,17,2147.2
+Ward-24-C,Jalahalli,18,2546.9
+Ward-24-C,Jalahalli,19,2546.8
+Ward-24-C,Jalahalli,20,2169.7
+Ward-24-C,Jalahalli,21,2159.9
+Ward-24-C,Jalahalli,22,2169.3
+Ward-24-C,Jalahalli,23,2168.1
+Ward-24-C,Jalahalli,24,2189.4
+Ward-24-C,Jalahalli,25,2559.4
+Ward-24-C,Jalahalli,26,2553.3
+Ward-24-C,Jalahalli,27,2182.1
+Ward-24-C,Jalahalli,28,2201.7
+Ward-24-C,Jalahalli,29,2204.4
+Ward-24-C,Jalahalli,30,2201.1
+Ward-24-D,Jalahalli,1,2055.3
+Ward-24-D,Jalahalli,2,2056.9
+Ward-24-D,Jalahalli,3,2061.8
+Ward-24-D,Jalahalli,4,2442.8
+Ward-24-D,Jalahalli,5,2442.5
+Ward-24-D,Jalahalli,6,2077.6
+Ward-24-D,Jalahalli,7,2069.7
+Ward-24-D,Jalahalli,8,2067.7
+Ward-24-D,Jalahalli,9,2080.1
+Ward-24-D,Jalahalli,10,2087.4
+Ward-24-D,Jalahalli,11,2459.6
+Ward-24-D,Jalahalli,12,2462.5
+Ward-24-D,Jalahalli,13,2096.3
+Ward-24-D,Jalahalli,14,2090.1
+Ward-24-D,Jalahalli,15,2090.9
+Ward-24-D,Jalahalli,16,2106.9
+Ward-24-D,Jalahalli,17,2098.9
+Ward-24-D,Jalahalli,18,2508.8
+Ward-24-D,Jalahalli,19,2496.7
+Ward-24-D,Jalahalli,20,2131.7
+Ward-24-D,Jalahalli,21,2125.1
+Ward-24-D,Jalahalli,22,2119.6
+Ward-24-D,Jalahalli,23,2131
+Ward-24-D,Jalahalli,24,2144.9
+Ward-24-D,Jalahalli,25,2500.6
+Ward-24-D,Jalahalli,26,2519.3
+Ward-24-D,Jalahalli,27,2152
+Ward-24-D,Jalahalli,28,2148
+Ward-24-D,Jalahalli,29,2148.7
+Ward-24-D,Jalahalli,30,2165.1
+Ward-24-E,Jalahalli,1,1479.4
+Ward-24-E,Jalahalli,2,1473.8
+Ward-24-E,Jalahalli,3,1479.8
+Ward-24-E,Jalahalli,4,1739.2
+Ward-24-E,Jalahalli,5,1763.3
+Ward-24-E,Jalahalli,6,1481.2
+Ward-24-E,Jalahalli,7,1484.8
+Ward-24-E,Jalahalli,8,1485.4
+Ward-24-E,Jalahalli,9,1491.9
+Ward-24-E,Jalahalli,10,1502.8
+Ward-24-E,Jalahalli,11,1761.3
+Ward-24-E,Jalahalli,12,1767.3
+Ward-24-E,Jalahalli,13,1502.8
+Ward-24-E,Jalahalli,14,1499.7
+Ward-24-E,Jalahalli,15,1512.5
+Ward-24-E,Jalahalli,16,1507.4
+Ward-24-E,Jalahalli,17,1510.6
+Ward-24-E,Jalahalli,18,1779.7
+Ward-24-E,Jalahalli,19,1797.8
+Ward-24-E,Jalahalli,20,1516.6
+Ward-24-E,Jalahalli,21,1527.1
+Ward-24-E,Jalahalli,22,1530.6
+Ward-24-E,Jalahalli,23,1523.4
+Ward-24-E,Jalahalli,24,1522.8
+Ward-24-E,Jalahalli,25,1809.8
+Ward-24-E,Jalahalli,26,1804.7
+Ward-24-E,Jalahalli,27,1546.2
+Ward-24-E,Jalahalli,28,1541.1
+Ward-24-E,Jalahalli,29,1537.3
+Ward-24-E,Jalahalli,30,1544.2
+Ward-25-A,Peenya Industrial,1,2238.5
+Ward-25-A,Peenya Industrial,2,2265.7
+Ward-25-A,Peenya Industrial,3,2272.5
+Ward-25-A,Peenya Industrial,4,2653.5
+Ward-25-A,Peenya Industrial,5,2676.1
+Ward-25-A,Peenya Industrial,6,2256.7
+Ward-25-A,Peenya Industrial,7,2271
+Ward-25-A,Peenya Industrial,8,2261.9
+Ward-25-A,Peenya Industrial,9,2278.7
+Ward-25-A,Peenya Industrial,10,2278.5
+Ward-25-A,Peenya Industrial,11,2692.8
+Ward-25-A,Peenya Industrial,12,2700
+Ward-25-A,Peenya Industrial,13,2278
+Ward-25-A,Peenya Industrial,14,2294.3
+Ward-25-A,Peenya Industrial,15,6577.7
+Ward-25-A,Peenya Industrial,16,6733.3
+Ward-25-A,Peenya Industrial,17,6700.9
+Ward-25-A,Peenya Industrial,18,2739
+Ward-25-A,Peenya Industrial,19,2733.8
+Ward-25-A,Peenya Industrial,20,2299.5
+Ward-25-A,Peenya Industrial,21,2315.2
+Ward-25-A,Peenya Industrial,22,2347.2
+Ward-25-A,Peenya Industrial,23,2332.3
+Ward-25-A,Peenya Industrial,24,2329
+Ward-25-A,Peenya Industrial,25,2775.8
+Ward-25-A,Peenya Industrial,26,2754.6
+Ward-25-A,Peenya Industrial,27,2347.1
+Ward-25-A,Peenya Industrial,28,2344.1
+Ward-25-A,Peenya Industrial,29,2356
+Ward-25-A,Peenya Industrial,30,2358.9
+Ward-25-B,Peenya Industrial,1,1962.9
+Ward-25-B,Peenya Industrial,2,1976.1
+Ward-25-B,Peenya Industrial,3,1987.6
+Ward-25-B,Peenya Industrial,4,2344.7
+Ward-25-B,Peenya Industrial,5,2338.6
+Ward-25-B,Peenya Industrial,6,1982.4
+Ward-25-B,Peenya Industrial,7,1984.4
+Ward-25-B,Peenya Industrial,8,1981.9
+Ward-25-B,Peenya Industrial,9,1993.3
+Ward-25-B,Peenya Industrial,10,2009
+Ward-25-B,Peenya Industrial,11,2357.1
+Ward-25-B,Peenya Industrial,12,2363
+Ward-25-B,Peenya Industrial,13,2005.7
+Ward-25-B,Peenya Industrial,14,2011.9
+Ward-25-B,Peenya Industrial,15,1996.4
+Ward-25-B,Peenya Industrial,16,2018.1
+Ward-25-B,Peenya Industrial,17,2016.6
+Ward-25-B,Peenya Industrial,18,2395.1
+Ward-25-B,Peenya Industrial,19,2408.8
+Ward-25-B,Peenya Industrial,20,2028.3
+Ward-25-B,Peenya Industrial,21,2049.2
+Ward-25-B,Peenya Industrial,22,2047.4
+Ward-25-B,Peenya Industrial,23,2045.1
+Ward-25-B,Peenya Industrial,24,2035.6
+Ward-25-B,Peenya Industrial,25,2412.7
+Ward-25-B,Peenya Industrial,26,2410.5
+Ward-25-B,Peenya Industrial,27,2057
+Ward-25-B,Peenya Industrial,28,2062.6
+Ward-25-B,Peenya Industrial,29,2060.5
+Ward-25-B,Peenya Industrial,30,2070.5
+Ward-25-C,Peenya Industrial,1,2277.4
+Ward-25-C,Peenya Industrial,2,2282.5
+Ward-25-C,Peenya Industrial,3,2277.7
+Ward-25-C,Peenya Industrial,4,2697.4
+Ward-25-C,Peenya Industrial,5,2711.9
+Ward-25-C,Peenya Industrial,6,2299.8
+Ward-25-C,Peenya Industrial,7,2284.2
+Ward-25-C,Peenya Industrial,8,2294.2
+Ward-25-C,Peenya Industrial,9,2297.8
+Ward-25-C,Peenya Industrial,10,2314.6
+Ward-25-C,Peenya Industrial,11,2723.1
+Ward-25-C,Peenya Industrial,12,2724.2
+Ward-25-C,Peenya Industrial,13,2310.1
+Ward-25-C,Peenya Industrial,14,2318.6
+Ward-25-C,Peenya Industrial,15,2310.7
+Ward-25-C,Peenya Industrial,16,2344.9
+Ward-25-C,Peenya Industrial,17,2340.9
+Ward-25-C,Peenya Industrial,18,2741.8
+Ward-25-C,Peenya Industrial,19,2744.5
+Ward-25-C,Peenya Industrial,20,2333.7
+Ward-25-C,Peenya Industrial,21,2344.1
+Ward-25-C,Peenya Industrial,22,2356.9
+Ward-25-C,Peenya Industrial,23,2362.5
+Ward-25-C,Peenya Industrial,24,2363.4
+Ward-25-C,Peenya Industrial,25,2795.6
+Ward-25-C,Peenya Industrial,26,2791.5
+Ward-25-C,Peenya Industrial,27,2375.1
+Ward-25-C,Peenya Industrial,28,2387.7
+Ward-25-C,Peenya Industrial,29,2377.4
+Ward-25-C,Peenya Industrial,30,2397.5
+Ward-25-D,Peenya Industrial,1,1954.6
+Ward-25-D,Peenya Industrial,2,1957.9
+Ward-25-D,Peenya Industrial,3,1960.1
+Ward-25-D,Peenya Industrial,4,2307.1
+Ward-25-D,Peenya Industrial,5,2315.6
+Ward-25-D,Peenya Industrial,6,1968.4
+Ward-25-D,Peenya Industrial,7,1972.3
+Ward-25-D,Peenya Industrial,8,1975.6
+Ward-25-D,Peenya Industrial,9,1977.9
+Ward-25-D,Peenya Industrial,10,1975.7
+Ward-25-D,Peenya Industrial,11,2362.1
+Ward-25-D,Peenya Industrial,12,2351.1
+Ward-25-D,Peenya Industrial,13,1995.6
+Ward-25-D,Peenya Industrial,14,2001.3
+Ward-25-D,Peenya Industrial,15,2004.2
+Ward-25-D,Peenya Industrial,16,2011.5
+Ward-25-D,Peenya Industrial,17,2007
+Ward-25-D,Peenya Industrial,18,2367.1
+Ward-25-D,Peenya Industrial,19,2386.9
+Ward-25-D,Peenya Industrial,20,2011.1
+Ward-25-D,Peenya Industrial,21,2035
+Ward-25-D,Peenya Industrial,22,2018
+Ward-25-D,Peenya Industrial,23,2015.8
+Ward-25-D,Peenya Industrial,24,2021.9
+Ward-25-D,Peenya Industrial,25,2410.1
+Ward-25-D,Peenya Industrial,26,2409.5
+Ward-25-D,Peenya Industrial,27,2035.2
+Ward-25-D,Peenya Industrial,28,2038.4
+Ward-25-D,Peenya Industrial,29,2059.8
+Ward-25-D,Peenya Industrial,30,2048.4
+Ward-25-E,Peenya Industrial,1,1281.6
+Ward-25-E,Peenya Industrial,2,1281.7
+Ward-25-E,Peenya Industrial,3,1286
+Ward-25-E,Peenya Industrial,4,1504.3
+Ward-25-E,Peenya Industrial,5,1514.2
+Ward-25-E,Peenya Industrial,6,1293.4
+Ward-25-E,Peenya Industrial,7,1294.6
+Ward-25-E,Peenya Industrial,8,1297.1
+Ward-25-E,Peenya Industrial,9,1293.9
+Ward-25-E,Peenya Industrial,10,1303.1
+Ward-25-E,Peenya Industrial,11,1521.9
+Ward-25-E,Peenya Industrial,12,1544.7
+Ward-25-E,Peenya Industrial,13,1307.2
+Ward-25-E,Peenya Industrial,14,1309.7
+Ward-25-E,Peenya Industrial,15,1311.1
+Ward-25-E,Peenya Industrial,16,1318.7
+Ward-25-E,Peenya Industrial,17,1304.8
+Ward-25-E,Peenya Industrial,18,1560.2
+Ward-25-E,Peenya Industrial,19,1556.4
+Ward-25-E,Peenya Industrial,20,1327.2
+Ward-25-E,Peenya Industrial,21,1326.4
+Ward-25-E,Peenya Industrial,22,1336.6
+Ward-25-E,Peenya Industrial,23,1329.9
+Ward-25-E,Peenya Industrial,24,1331.6
+Ward-25-E,Peenya Industrial,25,1566.9
+Ward-25-E,Peenya Industrial,26,1575.1
+Ward-25-E,Peenya Industrial,27,1328.6
+Ward-25-E,Peenya Industrial,28,1343.1
+Ward-25-E,Peenya Industrial,29,1347.2
+Ward-25-E,Peenya Industrial,30,1341.2
+Ward-26-A,Yeshwanthpur,1,1697.5
+Ward-26-A,Yeshwanthpur,2,1703.3
+Ward-26-A,Yeshwanthpur,3,1704
+Ward-26-A,Yeshwanthpur,4,2008.7
+Ward-26-A,Yeshwanthpur,5,2018.8
+Ward-26-A,Yeshwanthpur,6,1708.7
+Ward-26-A,Yeshwanthpur,7,1700.3
+Ward-26-A,Yeshwanthpur,8,1716.5
+Ward-26-A,Yeshwanthpur,9,1719.3
+Ward-26-A,Yeshwanthpur,10,1721.9
+Ward-26-A,Yeshwanthpur,11,2031
+Ward-26-A,Yeshwanthpur,12,2021.8
+Ward-26-A,Yeshwanthpur,13,1735.6
+Ward-26-A,Yeshwanthpur,14,1729.1
+Ward-26-A,Yeshwanthpur,15,1733.6
+Ward-26-A,Yeshwanthpur,16,1738.3
+Ward-26-A,Yeshwanthpur,17,1739.5
+Ward-26-A,Yeshwanthpur,18,2059.2
+Ward-26-A,Yeshwanthpur,19,2051
+Ward-26-A,Yeshwanthpur,20,1743.5
+Ward-26-A,Yeshwanthpur,21,1752.5
+Ward-26-A,Yeshwanthpur,22,1758
+Ward-26-A,Yeshwanthpur,23,1747.6
+Ward-26-A,Yeshwanthpur,24,1763.8
+Ward-26-A,Yeshwanthpur,25,2068
+Ward-26-A,Yeshwanthpur,26,2090.9
+Ward-26-A,Yeshwanthpur,27,1757.5
+Ward-26-A,Yeshwanthpur,28,1770.9
+Ward-26-A,Yeshwanthpur,29,1771.2
+Ward-26-A,Yeshwanthpur,30,1784.8
+Ward-26-B,Yeshwanthpur,1,1305.4
+Ward-26-B,Yeshwanthpur,2,1298.5
+Ward-26-B,Yeshwanthpur,3,1308.1
+Ward-26-B,Yeshwanthpur,4,1540.4
+Ward-26-B,Yeshwanthpur,5,1544
+Ward-26-B,Yeshwanthpur,6,1304.5
+Ward-26-B,Yeshwanthpur,7,1308.1
+Ward-26-B,Yeshwanthpur,8,1317.3
+Ward-26-B,Yeshwanthpur,9,1311.5
+Ward-26-B,Yeshwanthpur,10,1321.4
+Ward-26-B,Yeshwanthpur,11,1564.2
+Ward-26-B,Yeshwanthpur,12,1566.6
+Ward-26-B,Yeshwanthpur,13,1329.9
+Ward-26-B,Yeshwanthpur,14,1326.9
+Ward-26-B,Yeshwanthpur,15,1329.4
+Ward-26-B,Yeshwanthpur,16,1332.7
+Ward-26-B,Yeshwanthpur,17,1336.8
+Ward-26-B,Yeshwanthpur,18,1572.8
+Ward-26-B,Yeshwanthpur,19,1588.4
+Ward-26-B,Yeshwanthpur,20,1345.4
+Ward-26-B,Yeshwanthpur,21,1344.6
+Ward-26-B,Yeshwanthpur,22,1356.3
+Ward-26-B,Yeshwanthpur,23,1349.5
+Ward-26-B,Yeshwanthpur,24,1356
+Ward-26-B,Yeshwanthpur,25,1605.1
+Ward-26-B,Yeshwanthpur,26,1599.1
+Ward-26-B,Yeshwanthpur,27,1366.5
+Ward-26-B,Yeshwanthpur,28,1361.7
+Ward-26-B,Yeshwanthpur,29,1367.1
+Ward-26-B,Yeshwanthpur,30,1372.4
+Ward-26-C,Yeshwanthpur,1,2479.1
+Ward-26-C,Yeshwanthpur,2,2462.2
+Ward-26-C,Yeshwanthpur,3,2474.4
+Ward-26-C,Yeshwanthpur,4,2930.2
+Ward-26-C,Yeshwanthpur,5,2930.2
+Ward-26-C,Yeshwanthpur,6,2464
+Ward-26-C,Yeshwanthpur,7,2496.9
+Ward-26-C,Yeshwanthpur,8,2483.3
+Ward-26-C,Yeshwanthpur,9,2481.9
+Ward-26-C,Yeshwanthpur,10,2500
+Ward-26-C,Yeshwanthpur,11,2950.7
+Ward-26-C,Yeshwanthpur,12,2972.3
+Ward-26-C,Yeshwanthpur,13,2506.7
+Ward-26-C,Yeshwanthpur,14,2501.5
+Ward-26-C,Yeshwanthpur,15,2534.9
+Ward-26-C,Yeshwanthpur,16,2508.1
+Ward-26-C,Yeshwanthpur,17,2540.2
+Ward-26-C,Yeshwanthpur,18,2997.2
+Ward-26-C,Yeshwanthpur,19,3022.9
+Ward-26-C,Yeshwanthpur,20,2553.2
+Ward-26-C,Yeshwanthpur,21,2550.8
+Ward-26-C,Yeshwanthpur,22,2549.4
+Ward-26-C,Yeshwanthpur,23,2544.8
+Ward-26-C,Yeshwanthpur,24,2538.9
+Ward-26-C,Yeshwanthpur,25,3031.4
+Ward-26-C,Yeshwanthpur,26,3030.7
+Ward-26-C,Yeshwanthpur,27,2568.3
+Ward-26-C,Yeshwanthpur,28,2559.3
+Ward-26-C,Yeshwanthpur,29,2569.9
+Ward-26-C,Yeshwanthpur,30,2586.8
+Ward-26-D,Yeshwanthpur,1,2394
+Ward-26-D,Yeshwanthpur,2,2412.9
+Ward-26-D,Yeshwanthpur,3,2419.6
+Ward-26-D,Yeshwanthpur,4,2848.6
+Ward-26-D,Yeshwanthpur,5,2863.3
+Ward-26-D,Yeshwanthpur,6,2434.4
+Ward-26-D,Yeshwanthpur,7,2435.8
+Ward-26-D,Yeshwanthpur,8,2427.7
+Ward-26-D,Yeshwanthpur,9,2431.7
+Ward-26-D,Yeshwanthpur,10,2432.9
+Ward-26-D,Yeshwanthpur,11,2895.8
+Ward-26-D,Yeshwanthpur,12,2902
+Ward-26-D,Yeshwanthpur,13,2462.1
+Ward-26-D,Yeshwanthpur,14,2453.8
+Ward-26-D,Yeshwanthpur,15,2437.5
+Ward-26-D,Yeshwanthpur,16,2451.4
+Ward-26-D,Yeshwanthpur,17,2474.7
+Ward-26-D,Yeshwanthpur,18,2906.8
+Ward-26-D,Yeshwanthpur,19,2911
+Ward-26-D,Yeshwanthpur,20,2456.9
+Ward-26-D,Yeshwanthpur,21,2469.4
+Ward-26-D,Yeshwanthpur,22,2477.4
+Ward-26-D,Yeshwanthpur,23,2488.3
+Ward-26-D,Yeshwanthpur,24,2505.9
+Ward-26-D,Yeshwanthpur,25,2941.9
+Ward-26-D,Yeshwanthpur,26,2938.7
+Ward-26-D,Yeshwanthpur,27,2495.2
+Ward-26-D,Yeshwanthpur,28,2512.5
+Ward-26-D,Yeshwanthpur,29,2509.9
+Ward-26-D,Yeshwanthpur,30,2519
+Ward-26-E,Yeshwanthpur,1,2335.2
+Ward-26-E,Yeshwanthpur,2,2331.6
+Ward-26-E,Yeshwanthpur,3,2355.8
+Ward-26-E,Yeshwanthpur,4,2783.1
+Ward-26-E,Yeshwanthpur,5,2781.3
+Ward-26-E,Yeshwanthpur,6,2357.9
+Ward-26-E,Yeshwanthpur,7,2357.7
+Ward-26-E,Yeshwanthpur,8,2366.6
+Ward-26-E,Yeshwanthpur,9,2376.6
+Ward-26-E,Yeshwanthpur,10,2372.7
+Ward-26-E,Yeshwanthpur,11,2792
+Ward-26-E,Yeshwanthpur,12,2790.1
+Ward-26-E,Yeshwanthpur,13,2397.7
+Ward-26-E,Yeshwanthpur,14,2392.7
+Ward-26-E,Yeshwanthpur,15,2383.3
+Ward-26-E,Yeshwanthpur,16,2414
+Ward-26-E,Yeshwanthpur,17,2397.5
+Ward-26-E,Yeshwanthpur,18,2846.3
+Ward-26-E,Yeshwanthpur,19,2842
+Ward-26-E,Yeshwanthpur,20,2407.4
+Ward-26-E,Yeshwanthpur,21,2422.4
+Ward-26-E,Yeshwanthpur,22,2422
+Ward-26-E,Yeshwanthpur,23,2432.6
+Ward-26-E,Yeshwanthpur,24,2434.9
+Ward-26-E,Yeshwanthpur,25,2868.1
+Ward-26-E,Yeshwanthpur,26,2876.5
+Ward-26-E,Yeshwanthpur,27,2440.8
+Ward-26-E,Yeshwanthpur,28,2448.5
+Ward-26-E,Yeshwanthpur,29,2455.1
+Ward-26-E,Yeshwanthpur,30,2452.6
+Ward-27-A,Malleshwaram,1,1670.5
+Ward-27-A,Malleshwaram,2,1667.6
+Ward-27-A,Malleshwaram,3,1675.1
+Ward-27-A,Malleshwaram,4,1988.6
+Ward-27-A,Malleshwaram,5,1996.8
+Ward-27-A,Malleshwaram,6,1697.4
+Ward-27-A,Malleshwaram,7,1688.6
+Ward-27-A,Malleshwaram,8,1694
+Ward-27-A,Malleshwaram,9,1687.1
+Ward-27-A,Malleshwaram,10,1687
+Ward-27-A,Malleshwaram,11,2017.3
+Ward-27-A,Malleshwaram,12,2013.9
+Ward-27-A,Malleshwaram,13,1693
+Ward-27-A,Malleshwaram,14,1720.2
+Ward-27-A,Malleshwaram,15,1710
+Ward-27-A,Malleshwaram,16,1711.2
+Ward-27-A,Malleshwaram,17,1719.2
+Ward-27-A,Malleshwaram,18,2031.9
+Ward-27-A,Malleshwaram,19,2025.5
+Ward-27-A,Malleshwaram,20,1725.7
+Ward-27-A,Malleshwaram,21,1723.7
+Ward-27-A,Malleshwaram,22,1737.3
+Ward-27-A,Malleshwaram,23,1731.6
+Ward-27-A,Malleshwaram,24,1734.5
+Ward-27-A,Malleshwaram,25,2050.5
+Ward-27-A,Malleshwaram,26,2052.9
+Ward-27-A,Malleshwaram,27,1754.7
+Ward-27-A,Malleshwaram,28,1742.7
+Ward-27-A,Malleshwaram,29,1752
+Ward-27-A,Malleshwaram,30,1759.4
+Ward-27-B,Malleshwaram,1,1348
+Ward-27-B,Malleshwaram,2,1353.2
+Ward-27-B,Malleshwaram,3,1355.1
+Ward-27-B,Malleshwaram,4,1610.1
+Ward-27-B,Malleshwaram,5,1598.9
+Ward-27-B,Malleshwaram,6,1360.1
+Ward-27-B,Malleshwaram,7,1371.9
+Ward-27-B,Malleshwaram,8,1365.1
+Ward-27-B,Malleshwaram,9,1368.3
+Ward-27-B,Malleshwaram,10,1365.2
+Ward-27-B,Malleshwaram,11,1623.3
+Ward-27-B,Malleshwaram,12,1622.3
+Ward-27-B,Malleshwaram,13,1371.3
+Ward-27-B,Malleshwaram,14,1386
+Ward-27-B,Malleshwaram,15,1385.9
+Ward-27-B,Malleshwaram,16,1387.4
+Ward-27-B,Malleshwaram,17,1383.6
+Ward-27-B,Malleshwaram,18,1637.6
+Ward-27-B,Malleshwaram,19,1638.9
+Ward-27-B,Malleshwaram,20,1391.8
+Ward-27-B,Malleshwaram,21,1395.6
+Ward-27-B,Malleshwaram,22,1408.1
+Ward-27-B,Malleshwaram,23,1399.7
+Ward-27-B,Malleshwaram,24,1398.3
+Ward-27-B,Malleshwaram,25,1656.7
+Ward-27-B,Malleshwaram,26,1660.1
+Ward-27-B,Malleshwaram,27,1413.2
+Ward-27-B,Malleshwaram,28,1414
+Ward-27-B,Malleshwaram,29,1407
+Ward-27-B,Malleshwaram,30,1416.6
+Ward-27-C,Malleshwaram,1,2399.9
+Ward-27-C,Malleshwaram,2,2396.1
+Ward-27-C,Malleshwaram,3,2422
+Ward-27-C,Malleshwaram,4,2834.1
+Ward-27-C,Malleshwaram,5,2843.1
+Ward-27-C,Malleshwaram,6,2415.8
+Ward-27-C,Malleshwaram,7,2417.2
+Ward-27-C,Malleshwaram,8,2432.9
+Ward-27-C,Malleshwaram,9,2429.4
+Ward-27-C,Malleshwaram,10,2442.4
+Ward-27-C,Malleshwaram,11,2884.4
+Ward-27-C,Malleshwaram,12,2878.7
+Ward-27-C,Malleshwaram,13,2444
+Ward-27-C,Malleshwaram,14,2443.7
+Ward-27-C,Malleshwaram,15,2456.7
+Ward-27-C,Malleshwaram,16,2471.3
+Ward-27-C,Malleshwaram,17,2475.9
+Ward-27-C,Malleshwaram,18,2914.3
+Ward-27-C,Malleshwaram,19,2931.1
+Ward-27-C,Malleshwaram,20,2486.5
+Ward-27-C,Malleshwaram,21,2490.7
+Ward-27-C,Malleshwaram,22,2494.8
+Ward-27-C,Malleshwaram,23,2488.7
+Ward-27-C,Malleshwaram,24,2503.9
+Ward-27-C,Malleshwaram,25,2966.7
+Ward-27-C,Malleshwaram,26,2936.6
+Ward-27-C,Malleshwaram,27,2490.7
+Ward-27-C,Malleshwaram,28,2509.9
+Ward-27-C,Malleshwaram,29,2515.9
+Ward-27-C,Malleshwaram,30,2524.5
+Ward-27-D,Malleshwaram,1,2491.7
+Ward-27-D,Malleshwaram,2,2502
+Ward-27-D,Malleshwaram,3,2491.2
+Ward-27-D,Malleshwaram,4,2933.8
+Ward-27-D,Malleshwaram,5,2964.4
+Ward-27-D,Malleshwaram,6,2521.5
+Ward-27-D,Malleshwaram,7,2502.1
+Ward-27-D,Malleshwaram,8,2525.4
+Ward-27-D,Malleshwaram,9,2508.3
+Ward-27-D,Malleshwaram,10,2508.5
+Ward-27-D,Malleshwaram,11,2982.5
+Ward-27-D,Malleshwaram,12,2968
+Ward-27-D,Malleshwaram,13,2544.1
+Ward-27-D,Malleshwaram,14,2540.5
+Ward-27-D,Malleshwaram,15,2541.1
+Ward-27-D,Malleshwaram,16,2558.1
+Ward-27-D,Malleshwaram,17,2556
+Ward-27-D,Malleshwaram,18,3004.8
+Ward-27-D,Malleshwaram,19,3013.6
+Ward-27-D,Malleshwaram,20,2556.9
+Ward-27-D,Malleshwaram,21,2588.1
+Ward-27-D,Malleshwaram,22,2577.6
+Ward-27-D,Malleshwaram,23,2585.5
+Ward-27-D,Malleshwaram,24,2588
+Ward-27-D,Malleshwaram,25,3052.9
+Ward-27-D,Malleshwaram,26,3063.5
+Ward-27-D,Malleshwaram,27,2591.5
+Ward-27-D,Malleshwaram,28,2604.4
+Ward-27-D,Malleshwaram,29,2611.2
+Ward-27-D,Malleshwaram,30,2601.3
+Ward-27-E,Malleshwaram,1,1391
+Ward-27-E,Malleshwaram,2,1392.8
+Ward-27-E,Malleshwaram,3,1386.8
+Ward-27-E,Malleshwaram,4,1647
+Ward-27-E,Malleshwaram,5,1647.3
+Ward-27-E,Malleshwaram,6,1406.2
+Ward-27-E,Malleshwaram,7,1402.8
+Ward-27-E,Malleshwaram,8,1401.8
+Ward-27-E,Malleshwaram,9,1403
+Ward-27-E,Malleshwaram,10,1409.4
+Ward-27-E,Malleshwaram,11,1660.9
+Ward-27-E,Malleshwaram,12,1658.5
+Ward-27-E,Malleshwaram,13,1413.5
+Ward-27-E,Malleshwaram,14,1403.6
+Ward-27-E,Malleshwaram,15,1413.7
+Ward-27-E,Malleshwaram,16,1424
+Ward-27-E,Malleshwaram,17,1423.8
+Ward-27-E,Malleshwaram,18,1670.4
+Ward-27-E,Malleshwaram,19,1685.7
+Ward-27-E,Malleshwaram,20,1426.8
+Ward-27-E,Malleshwaram,21,1441.5
+Ward-27-E,Malleshwaram,22,1444.3
+Ward-27-E,Malleshwaram,23,1438
+Ward-27-E,Malleshwaram,24,1442.6
+Ward-27-E,Malleshwaram,25,1703.6
+Ward-27-E,Malleshwaram,26,1706.3
+Ward-27-E,Malleshwaram,27,1446.8
+Ward-27-E,Malleshwaram,28,1453.4
+Ward-27-E,Malleshwaram,29,1454.7
+Ward-27-E,Malleshwaram,30,1441.7
+Ward-28-A,Rajajinagar,1,1889.1
+Ward-28-A,Rajajinagar,2,1901.2
+Ward-28-A,Rajajinagar,3,1899.6
+Ward-28-A,Rajajinagar,4,2237.9
+Ward-28-A,Rajajinagar,5,2267.7
+Ward-28-A,Rajajinagar,6,1906.2
+Ward-28-A,Rajajinagar,7,1913.4
+Ward-28-A,Rajajinagar,8,1921.9
+Ward-28-A,Rajajinagar,9,1912.2
+Ward-28-A,Rajajinagar,10,1923
+Ward-28-A,Rajajinagar,11,2281.1
+Ward-28-A,Rajajinagar,12,2282.1
+Ward-28-A,Rajajinagar,13,1939.2
+Ward-28-A,Rajajinagar,14,1956.8
+Ward-28-A,Rajajinagar,15,1950.7
+Ward-28-A,Rajajinagar,16,1948.7
+Ward-28-A,Rajajinagar,17,1952.2
+Ward-28-A,Rajajinagar,18,2302.8
+Ward-28-A,Rajajinagar,19,2313.6
+Ward-28-A,Rajajinagar,20,1958.3
+Ward-28-A,Rajajinagar,21,1964.4
+Ward-28-A,Rajajinagar,22,1974.2
+Ward-28-A,Rajajinagar,23,1959.1
+Ward-28-A,Rajajinagar,24,1968
+Ward-28-A,Rajajinagar,25,2328.6
+Ward-28-A,Rajajinagar,26,2338
+Ward-28-A,Rajajinagar,27,1981.5
+Ward-28-A,Rajajinagar,28,1986.2
+Ward-28-A,Rajajinagar,29,1993.9
+Ward-28-A,Rajajinagar,30,1999.2
+Ward-28-B,Rajajinagar,1,1366.7
+Ward-28-B,Rajajinagar,2,1372.5
+Ward-28-B,Rajajinagar,3,1374.4
+Ward-28-B,Rajajinagar,4,1619.8
+Ward-28-B,Rajajinagar,5,1610.6
+Ward-28-B,Rajajinagar,6,1370.1
+Ward-28-B,Rajajinagar,7,1379.7
+Ward-28-B,Rajajinagar,8,1385.5
+Ward-28-B,Rajajinagar,9,1381.9
+Ward-28-B,Rajajinagar,10,1384.8
+Ward-28-B,Rajajinagar,11,1632.7
+Ward-28-B,Rajajinagar,12,1634.4
+Ward-28-B,Rajajinagar,13,1390.1
+Ward-28-B,Rajajinagar,14,1394.2
+Ward-28-B,Rajajinagar,15,1395.6
+Ward-28-B,Rajajinagar,16,1405.1
+Ward-28-B,Rajajinagar,17,1404.6
+Ward-28-B,Rajajinagar,18,1658.8
+Ward-28-B,Rajajinagar,19,1665
+Ward-28-B,Rajajinagar,20,1409.8
+Ward-28-B,Rajajinagar,21,1422.8
+Ward-28-B,Rajajinagar,22,1405.2
+Ward-28-B,Rajajinagar,23,1422.6
+Ward-28-B,Rajajinagar,24,1419.8
+Ward-28-B,Rajajinagar,25,1686.8
+Ward-28-B,Rajajinagar,26,1680.5
+Ward-28-B,Rajajinagar,27,1425.7
+Ward-28-B,Rajajinagar,28,1437.1
+Ward-28-B,Rajajinagar,29,1425.1
+Ward-28-B,Rajajinagar,30,1427.9
+Ward-28-C,Rajajinagar,1,2251.4
+Ward-28-C,Rajajinagar,2,2257
+Ward-28-C,Rajajinagar,3,2250
+Ward-28-C,Rajajinagar,4,2664.1
+Ward-28-C,Rajajinagar,5,2654.2
+Ward-28-C,Rajajinagar,6,2271
+Ward-28-C,Rajajinagar,7,2268.5
+Ward-28-C,Rajajinagar,8,2285.4
+Ward-28-C,Rajajinagar,9,2275
+Ward-28-C,Rajajinagar,10,2285.3
+Ward-28-C,Rajajinagar,11,2690.1
+Ward-28-C,Rajajinagar,12,2703.6
+Ward-28-C,Rajajinagar,13,2294.3
+Ward-28-C,Rajajinagar,14,2294.1
+Ward-28-C,Rajajinagar,15,2291.5
+Ward-28-C,Rajajinagar,16,2308.7
+Ward-28-C,Rajajinagar,17,2320.3
+Ward-28-C,Rajajinagar,18,2722.2
+Ward-28-C,Rajajinagar,19,2734.7
+Ward-28-C,Rajajinagar,20,2331
+Ward-28-C,Rajajinagar,21,2327.4
+Ward-28-C,Rajajinagar,22,2325.4
+Ward-28-C,Rajajinagar,23,2325.9
+Ward-28-C,Rajajinagar,24,2342.2
+Ward-28-C,Rajajinagar,25,2753.4
+Ward-28-C,Rajajinagar,26,2759.3
+Ward-28-C,Rajajinagar,27,2329.6
+Ward-28-C,Rajajinagar,28,2352.3
+Ward-28-C,Rajajinagar,29,2355.6
+Ward-28-C,Rajajinagar,30,2364.5
+Ward-28-D,Rajajinagar,1,2243.9
+Ward-28-D,Rajajinagar,2,2265.1
+Ward-28-D,Rajajinagar,3,2266.1
+Ward-28-D,Rajajinagar,4,2658.7
+Ward-28-D,Rajajinagar,5,2690.9
+Ward-28-D,Rajajinagar,6,2292
+Ward-28-D,Rajajinagar,7,2273.2
+Ward-28-D,Rajajinagar,8,2291.9
+Ward-28-D,Rajajinagar,9,2279.1
+Ward-28-D,Rajajinagar,10,2286.8
+Ward-28-D,Rajajinagar,11,2703.4
+Ward-28-D,Rajajinagar,12,2709.2
+Ward-28-D,Rajajinagar,13,2289.9
+Ward-28-D,Rajajinagar,14,2297.8
+Ward-28-D,Rajajinagar,15,2300
+Ward-28-D,Rajajinagar,16,2316.5
+Ward-28-D,Rajajinagar,17,2317.6
+Ward-28-D,Rajajinagar,18,2726.1
+Ward-28-D,Rajajinagar,19,2735.3
+Ward-28-D,Rajajinagar,20,2331.1
+Ward-28-D,Rajajinagar,21,2329.7
+Ward-28-D,Rajajinagar,22,2340.8
+Ward-28-D,Rajajinagar,23,2333.2
+Ward-28-D,Rajajinagar,24,2333.8
+Ward-28-D,Rajajinagar,25,2769.8
+Ward-28-D,Rajajinagar,26,2779.5
+Ward-28-D,Rajajinagar,27,2352.7
+Ward-28-D,Rajajinagar,28,2354
+Ward-28-D,Rajajinagar,29,2369.4
+Ward-28-D,Rajajinagar,30,2364.1
+Ward-28-E,Rajajinagar,1,1435.1
+Ward-28-E,Rajajinagar,2,1441.2
+Ward-28-E,Rajajinagar,3,1450.1
+Ward-28-E,Rajajinagar,4,1703.9
+Ward-28-E,Rajajinagar,5,1707.9
+Ward-28-E,Rajajinagar,6,1460.9
+Ward-28-E,Rajajinagar,7,1471.3
+Ward-28-E,Rajajinagar,8,1454.2
+Ward-28-E,Rajajinagar,9,1459
+Ward-28-E,Rajajinagar,10,1463.7
+Ward-28-E,Rajajinagar,11,1730.1
+Ward-28-E,Rajajinagar,12,1740.2
+Ward-28-E,Rajajinagar,13,1478.2
+Ward-28-E,Rajajinagar,14,1472
+Ward-28-E,Rajajinagar,15,1483.9
+Ward-28-E,Rajajinagar,16,1478.2
+Ward-28-E,Rajajinagar,17,1488.4
+Ward-28-E,Rajajinagar,18,1747.7
+Ward-28-E,Rajajinagar,19,822.3
+Ward-28-E,Rajajinagar,20,689.3
+Ward-28-E,Rajajinagar,21,715.3
+Ward-28-E,Rajajinagar,22,726.6
+Ward-28-E,Rajajinagar,23,1497.2
+Ward-28-E,Rajajinagar,24,1490.1
+Ward-28-E,Rajajinagar,25,1778.7
+Ward-28-E,Rajajinagar,26,1766.3
+Ward-28-E,Rajajinagar,27,1495.1
+Ward-28-E,Rajajinagar,28,1510
+Ward-28-E,Rajajinagar,29,1508
+Ward-28-E,Rajajinagar,30,1515.5
+Ward-29-A,Vijayanagar,1,1891.4
+Ward-29-A,Vijayanagar,2,1879
+Ward-29-A,Vijayanagar,3,1891.1
+Ward-29-A,Vijayanagar,4,2242.3
+Ward-29-A,Vijayanagar,5,2241.2
+Ward-29-A,Vijayanagar,6,1906.3
+Ward-29-A,Vijayanagar,7,1903.6
+Ward-29-A,Vijayanagar,8,1911.1
+Ward-29-A,Vijayanagar,9,1915.4
+Ward-29-A,Vijayanagar,10,1906
+Ward-29-A,Vijayanagar,11,2265
+Ward-29-A,Vijayanagar,12,2267.3
+Ward-29-A,Vijayanagar,13,1929.5
+Ward-29-A,Vijayanagar,14,1922.4
+Ward-29-A,Vijayanagar,15,1925.4
+Ward-29-A,Vijayanagar,16,1926.9
+Ward-29-A,Vijayanagar,17,1921.3
+Ward-29-A,Vijayanagar,18,2293.1
+Ward-29-A,Vijayanagar,19,2281.1
+Ward-29-A,Vijayanagar,20,1951.3
+Ward-29-A,Vijayanagar,21,1952.7
+Ward-29-A,Vijayanagar,22,1946.4
+Ward-29-A,Vijayanagar,23,1943.5
+Ward-29-A,Vijayanagar,24,1965
+Ward-29-A,Vijayanagar,25,2310.5
+Ward-29-A,Vijayanagar,26,2333
+Ward-29-A,Vijayanagar,27,1954.5
+Ward-29-A,Vijayanagar,28,1969
+Ward-29-A,Vijayanagar,29,1970.6
+Ward-29-A,Vijayanagar,30,1974.2
+Ward-29-B,Vijayanagar,1,1983.6
+Ward-29-B,Vijayanagar,2,1979.3
+Ward-29-B,Vijayanagar,3,1983.6
+Ward-29-B,Vijayanagar,4,2347.9
+Ward-29-B,Vijayanagar,5,2355.8
+Ward-29-B,Vijayanagar,6,2010.3
+Ward-29-B,Vijayanagar,7,2000.3
+Ward-29-B,Vijayanagar,8,1995.3
+Ward-29-B,Vijayanagar,9,2007.9
+Ward-29-B,Vijayanagar,10,2015.1
+Ward-29-B,Vijayanagar,11,2384.5
+Ward-29-B,Vijayanagar,12,2394.7
+Ward-29-B,Vijayanagar,13,2017.7
+Ward-29-B,Vijayanagar,14,2042.3
+Ward-29-B,Vijayanagar,15,2026.8
+Ward-29-B,Vijayanagar,16,2022.5
+Ward-29-B,Vijayanagar,17,2023.4
+Ward-29-B,Vijayanagar,18,2409.5
+Ward-29-B,Vijayanagar,19,2407.1
+Ward-29-B,Vijayanagar,20,2040.7
+Ward-29-B,Vijayanagar,21,2040.6
+Ward-29-B,Vijayanagar,22,2055.3
+Ward-29-B,Vijayanagar,23,2053.1
+Ward-29-B,Vijayanagar,24,2056.2
+Ward-29-B,Vijayanagar,25,2423.9
+Ward-29-B,Vijayanagar,26,2431.9
+Ward-29-B,Vijayanagar,27,2054.8
+Ward-29-B,Vijayanagar,28,2060.6
+Ward-29-B,Vijayanagar,29,2090.3
+Ward-29-B,Vijayanagar,30,2066.6
+Ward-29-C,Vijayanagar,1,1609.8
+Ward-29-C,Vijayanagar,2,1624.9
+Ward-29-C,Vijayanagar,3,1628
+Ward-29-C,Vijayanagar,4,1917.9
+Ward-29-C,Vijayanagar,5,1918.3
+Ward-29-C,Vijayanagar,6,1629.6
+Ward-29-C,Vijayanagar,7,1634.1
+Ward-29-C,Vijayanagar,8,1638.6
+Ward-29-C,Vijayanagar,9,1644.8
+Ward-29-C,Vijayanagar,10,1631.4
+Ward-29-C,Vijayanagar,11,1951.3
+Ward-29-C,Vijayanagar,12,1935.8
+Ward-29-C,Vijayanagar,13,1644.6
+Ward-29-C,Vijayanagar,14,1645.1
+Ward-29-C,Vijayanagar,15,1655.1
+Ward-29-C,Vijayanagar,16,1656.6
+Ward-29-C,Vijayanagar,17,1668.7
+Ward-29-C,Vijayanagar,18,1962.7
+Ward-29-C,Vijayanagar,19,1965.6
+Ward-29-C,Vijayanagar,20,1677.1
+Ward-29-C,Vijayanagar,21,1667.4
+Ward-29-C,Vijayanagar,22,1667.3
+Ward-29-C,Vijayanagar,23,1666.9
+Ward-29-C,Vijayanagar,24,1665.9
+Ward-29-C,Vijayanagar,25,1977.2
+Ward-29-C,Vijayanagar,26,1986.5
+Ward-29-C,Vijayanagar,27,1677.6
+Ward-29-C,Vijayanagar,28,1688.7
+Ward-29-C,Vijayanagar,29,1686.7
+Ward-29-C,Vijayanagar,30,1696.9
+Ward-29-D,Vijayanagar,1,2372.6
+Ward-29-D,Vijayanagar,2,2388.6
+Ward-29-D,Vijayanagar,3,2407.6
+Ward-29-D,Vijayanagar,4,2865.1
+Ward-29-D,Vijayanagar,5,2860.5
+Ward-29-D,Vijayanagar,6,2426.3
+Ward-29-D,Vijayanagar,7,2412.9
+Ward-29-D,Vijayanagar,8,2419.9
+Ward-29-D,Vijayanagar,9,2417.4
+Ward-29-D,Vijayanagar,10,2441
+Ward-29-D,Vijayanagar,11,2881.5
+Ward-29-D,Vijayanagar,12,2867.4
+Ward-29-D,Vijayanagar,13,2429.2
+Ward-29-D,Vijayanagar,14,2453.8
+Ward-29-D,Vijayanagar,15,2462.4
+Ward-29-D,Vijayanagar,16,2466.3
+Ward-29-D,Vijayanagar,17,2446.7
+Ward-29-D,Vijayanagar,18,2920.7
+Ward-29-D,Vijayanagar,19,2880.8
+Ward-29-D,Vijayanagar,20,2457.9
+Ward-29-D,Vijayanagar,21,2486.1
+Ward-29-D,Vijayanagar,22,2496.1
+Ward-29-D,Vijayanagar,23,2489.6
+Ward-29-D,Vijayanagar,24,2476.3
+Ward-29-D,Vijayanagar,25,2939.2
+Ward-29-D,Vijayanagar,26,2950
+Ward-29-D,Vijayanagar,27,2481.7
+Ward-29-D,Vijayanagar,28,2493.3
+Ward-29-D,Vijayanagar,29,2497
+Ward-29-D,Vijayanagar,30,2509.2
+Ward-29-E,Vijayanagar,1,1824.8
+Ward-29-E,Vijayanagar,2,1821.8
+Ward-29-E,Vijayanagar,3,1828.2
+Ward-29-E,Vijayanagar,4,2156.6
+Ward-29-E,Vijayanagar,5,2159.9
+Ward-29-E,Vijayanagar,6,1835.4
+Ward-29-E,Vijayanagar,7,1828.6
+Ward-29-E,Vijayanagar,8,1846.8
+Ward-29-E,Vijayanagar,9,1856.3
+Ward-29-E,Vijayanagar,10,1857.8
+Ward-29-E,Vijayanagar,11,2177.9
+Ward-29-E,Vijayanagar,12,2186.9
+Ward-29-E,Vijayanagar,13,1862.4
+Ward-29-E,Vijayanagar,14,1856.3
+Ward-29-E,Vijayanagar,15,1853.8
+Ward-29-E,Vijayanagar,16,1862.8
+Ward-29-E,Vijayanagar,17,1874
+Ward-29-E,Vijayanagar,18,2199.9
+Ward-29-E,Vijayanagar,19,2206.1
+Ward-29-E,Vijayanagar,20,1861.7
+Ward-29-E,Vijayanagar,21,1876.7
+Ward-29-E,Vijayanagar,22,1876
+Ward-29-E,Vijayanagar,23,1883.1
+Ward-29-E,Vijayanagar,24,1902.3
+Ward-29-E,Vijayanagar,25,2235.1
+Ward-29-E,Vijayanagar,26,2225
+Ward-29-E,Vijayanagar,27,1890.4
+Ward-29-E,Vijayanagar,28,1892.6
+Ward-29-E,Vijayanagar,29,1900.2
+Ward-29-E,Vijayanagar,30,1898
+Ward-30-A,Nagarbhavi,1,1549.4
+Ward-30-A,Nagarbhavi,2,1549.2
+Ward-30-A,Nagarbhavi,3,1555.4
+Ward-30-A,Nagarbhavi,4,1835.6
+Ward-30-A,Nagarbhavi,5,1853.7
+Ward-30-A,Nagarbhavi,6,1558.2
+Ward-30-A,Nagarbhavi,7,1569.2
+Ward-30-A,Nagarbhavi,8,1568.1
+Ward-30-A,Nagarbhavi,9,1584.3
+Ward-30-A,Nagarbhavi,10,1566
+Ward-30-A,Nagarbhavi,11,1859.4
+Ward-30-A,Nagarbhavi,12,1871.3
+Ward-30-A,Nagarbhavi,13,1586.5
+Ward-30-A,Nagarbhavi,14,1587.6
+Ward-30-A,Nagarbhavi,15,1577.1
+Ward-30-A,Nagarbhavi,16,1587.9
+Ward-30-A,Nagarbhavi,17,1592.5
+Ward-30-A,Nagarbhavi,18,1863.7
+Ward-30-A,Nagarbhavi,19,1871.3
+Ward-30-A,Nagarbhavi,20,1605.5
+Ward-30-A,Nagarbhavi,21,1600.6
+Ward-30-A,Nagarbhavi,22,1615.1
+Ward-30-A,Nagarbhavi,23,1597.3
+Ward-30-A,Nagarbhavi,24,1609.8
+Ward-30-A,Nagarbhavi,25,1907.2
+Ward-30-A,Nagarbhavi,26,666.8
+Ward-30-A,Nagarbhavi,27,1139.5
+Ward-30-A,Nagarbhavi,28,1618.9
+Ward-30-A,Nagarbhavi,29,1614.6
+Ward-30-A,Nagarbhavi,30,1619.3
+Ward-30-B,Nagarbhavi,1,1970.5
+Ward-30-B,Nagarbhavi,2,1961.1
+Ward-30-B,Nagarbhavi,3,1963.9
+Ward-30-B,Nagarbhavi,4,2328.2
+Ward-30-B,Nagarbhavi,5,2333.6
+Ward-30-B,Nagarbhavi,6,1973.4
+Ward-30-B,Nagarbhavi,7,1984.1
+Ward-30-B,Nagarbhavi,8,2000.1
+Ward-30-B,Nagarbhavi,9,1996.1
+Ward-30-B,Nagarbhavi,10,1995.5
+Ward-30-B,Nagarbhavi,11,2356.4
+Ward-30-B,Nagarbhavi,12,2373.5
+Ward-30-B,Nagarbhavi,13,2003.6
+Ward-30-B,Nagarbhavi,14,2024
+Ward-30-B,Nagarbhavi,15,2018.4
+Ward-30-B,Nagarbhavi,16,2010.7
+Ward-30-B,Nagarbhavi,17,2033.5
+Ward-30-B,Nagarbhavi,18,2379.3
+Ward-30-B,Nagarbhavi,19,2388.1
+Ward-30-B,Nagarbhavi,20,2034.3
+Ward-30-B,Nagarbhavi,21,2029.4
+Ward-30-B,Nagarbhavi,22,2038.7
+Ward-30-B,Nagarbhavi,23,2039
+Ward-30-B,Nagarbhavi,24,2033.1
+Ward-30-B,Nagarbhavi,25,2403
+Ward-30-B,Nagarbhavi,26,850.4
+Ward-30-B,Nagarbhavi,27,1438.8
+Ward-30-B,Nagarbhavi,28,2050.6
+Ward-30-B,Nagarbhavi,29,2055.1
+Ward-30-B,Nagarbhavi,30,2060.6
+Ward-30-C,Nagarbhavi,1,2204.1
+Ward-30-C,Nagarbhavi,2,2199.7
+Ward-30-C,Nagarbhavi,3,2215
+Ward-30-C,Nagarbhavi,4,2618.1
+Ward-30-C,Nagarbhavi,5,2636
+Ward-30-C,Nagarbhavi,6,2226.9
+Ward-30-C,Nagarbhavi,7,2231.9
+Ward-30-C,Nagarbhavi,8,2229.6
+Ward-30-C,Nagarbhavi,9,2233.2
+Ward-30-C,Nagarbhavi,10,2255.5
+Ward-30-C,Nagarbhavi,11,2671.7
+Ward-30-C,Nagarbhavi,12,2653.3
+Ward-30-C,Nagarbhavi,13,2240.1
+Ward-30-C,Nagarbhavi,14,2265.3
+Ward-30-C,Nagarbhavi,15,2260.7
+Ward-30-C,Nagarbhavi,16,2258.3
+Ward-30-C,Nagarbhavi,17,2269.1
+Ward-30-C,Nagarbhavi,18,2679.5
+Ward-30-C,Nagarbhavi,19,2685
+Ward-30-C,Nagarbhavi,20,2292.6
+Ward-30-C,Nagarbhavi,21,2278.8
+Ward-30-C,Nagarbhavi,22,2270.7
+Ward-30-C,Nagarbhavi,23,2296.5
+Ward-30-C,Nagarbhavi,24,2299.7
+Ward-30-C,Nagarbhavi,25,2709.9
+Ward-30-C,Nagarbhavi,26,2724.9
+Ward-30-C,Nagarbhavi,27,2311.1
+Ward-30-C,Nagarbhavi,28,2297.2
+Ward-30-C,Nagarbhavi,29,2329.2
+Ward-30-C,Nagarbhavi,30,2303.9
+Ward-30-D,Nagarbhavi,1,1528.6
+Ward-30-D,Nagarbhavi,2,1536.1
+Ward-30-D,Nagarbhavi,3,1534.1
+Ward-30-D,Nagarbhavi,4,1810.4
+Ward-30-D,Nagarbhavi,5,1829.5
+Ward-30-D,Nagarbhavi,6,1548.5
+Ward-30-D,Nagarbhavi,7,1547.9
+Ward-30-D,Nagarbhavi,8,1537.6
+Ward-30-D,Nagarbhavi,9,1561.4
+Ward-30-D,Nagarbhavi,10,1558.1
+Ward-30-D,Nagarbhavi,11,1834.1
+Ward-30-D,Nagarbhavi,12,1844.5
+Ward-30-D,Nagarbhavi,13,1565.6
+Ward-30-D,Nagarbhavi,14,1573
+Ward-30-D,Nagarbhavi,15,1571.8
+Ward-30-D,Nagarbhavi,16,1573.9
+Ward-30-D,Nagarbhavi,17,1570.2
+Ward-30-D,Nagarbhavi,18,1862.4
+Ward-30-D,Nagarbhavi,19,1875.5
+Ward-30-D,Nagarbhavi,20,1591.3
+Ward-30-D,Nagarbhavi,21,1587.3
+Ward-30-D,Nagarbhavi,22,1592.7
+Ward-30-D,Nagarbhavi,23,1590.5
+Ward-30-D,Nagarbhavi,24,1597.7
+Ward-30-D,Nagarbhavi,25,1882.5
+Ward-30-D,Nagarbhavi,26,1881.6
+Ward-30-D,Nagarbhavi,27,1609.8
+Ward-30-D,Nagarbhavi,28,1613.6
+Ward-30-D,Nagarbhavi,29,1597.7
+Ward-30-D,Nagarbhavi,30,1612.9
+Ward-30-E,Nagarbhavi,1,1665.3
+Ward-30-E,Nagarbhavi,2,1682.7
+Ward-30-E,Nagarbhavi,3,1689.3
+Ward-30-E,Nagarbhavi,4,2002.4
+Ward-30-E,Nagarbhavi,5,1989.7
+Ward-30-E,Nagarbhavi,6,1693.4
+Ward-30-E,Nagarbhavi,7,1699.4
+Ward-30-E,Nagarbhavi,8,1700.7
+Ward-30-E,Nagarbhavi,9,1693.7
+Ward-30-E,Nagarbhavi,10,1706.1
+Ward-30-E,Nagarbhavi,11,2005.8
+Ward-30-E,Nagarbhavi,12,2024.1
+Ward-30-E,Nagarbhavi,13,1712.2
+Ward-30-E,Nagarbhavi,14,1724.2
+Ward-30-E,Nagarbhavi,15,1711.7
+Ward-30-E,Nagarbhavi,16,1725.7
+Ward-30-E,Nagarbhavi,17,1731
+Ward-30-E,Nagarbhavi,18,2044.1
+Ward-30-E,Nagarbhavi,19,2041.7
+Ward-30-E,Nagarbhavi,20,1720.2
+Ward-30-E,Nagarbhavi,21,1721.8
+Ward-30-E,Nagarbhavi,22,1745.5
+Ward-30-E,Nagarbhavi,23,1741.6
+Ward-30-E,Nagarbhavi,24,1735.1
+Ward-30-E,Nagarbhavi,25,2064
+Ward-30-E,Nagarbhavi,26,2068.1
+Ward-30-E,Nagarbhavi,27,1739.9
+Ward-30-E,Nagarbhavi,28,1748.3
+Ward-30-E,Nagarbhavi,29,1757.1
+Ward-30-E,Nagarbhavi,30,1753.9
