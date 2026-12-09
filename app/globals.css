@@ -1,0 +1,139 @@
+:root {
+  --paper: #f7f5f0;
+  --paper-2: #efece4;
+  --white: #ffffff;
+  --ink: #0f1729;
+  --ink-2: #3d4659;
+  --ink-3: #6b7385;
+  --hair: rgba(15, 23, 41, 0.1);
+
+  --route: #3b28cc;
+  --route-soft: rgba(59, 40, 204, 0.12);
+  --water: #0b9e8e;
+  --flood: #1c7ed6;
+  --power: #f08c00;
+  --road-good: #9aa5b8;
+  --road-fair: #f3a6c0;
+  --road-poor: #d6336c;
+  --road-crit: #8c1d40;
+  --alert: #e5383b;
+  --ok: #2b8a3e;
+  --weather: #5f3dc4;
+
+  --font-display: var(--font-grotesk), "Space Grotesk", system-ui, sans-serif;
+  --font-body: var(--font-inter), "Inter", system-ui, sans-serif;
+  --shadow-float: 0 18px 40px -18px rgba(15, 23, 41, 0.35), 0 2px 6px rgba(15, 23, 41, 0.06);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+input, select { font: inherit; color: inherit; }
+::selection { background: var(--route); color: #fff; }
+:focus-visible { outline: 2px solid var(--route); outline-offset: 2px; }
+
+.display { font-family: var(--font-display); letter-spacing: -0.02em; }
+.eyebrow {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3);
+}
+
+/* ───────────────────────── Login ───────────────────────── */
+.login {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(360px, 1fr);
+}
+.login-art {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(1200px 600px at 20% 110%, rgba(59, 40, 204, 0.10), transparent 60%),
+    radial-gradient(800px 500px at 90% -10%, rgba(11, 158, 142, 0.10), transparent 60%),
+    var(--paper-2);
+}
+.login-art svg.city { position: absolute; inset: 0; width: 100%; height: 100%; }
+.login-copy {
+  position: absolute; left: 56px; bottom: 56px; right: 56px; max-width: 620px;
+}
+.login-copy h1 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4.4vw, 64px);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  margin: 14px 0 18px;
+  font-weight: 600;
+}
+.login-copy h1 em { font-style: normal; background: linear-gradient(90deg, var(--route), var(--water) 55%, var(--power)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.login-copy p { color: var(--ink-2); font-size: 16px; max-width: 520px; margin: 0; }
+.login-stats { display: flex; gap: 36px; margin-top: 30px; flex-wrap: wrap; }
+.login-stats b { display: block; font-family: var(--font-display); font-size: 28px; letter-spacing: -0.02em; }
+.login-stats span { color: var(--ink-3); font-size: 12px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 600; font-size: 18px; letter-spacing: -0.02em; text-decoration: none; }
+.login-art .brand { position: absolute; top: 40px; left: 56px; }
+
+.login-form-wrap { display: flex; align-items: center; justify-content: center; padding: 48px 56px; background: var(--paper); }
+.login-form { width: 100%; max-width: 380px; }
+.login-form h2 { font-family: var(--font-display); font-size: 34px; letter-spacing: -0.03em; margin: 10px 0 6px; font-weight: 600; }
+.login-form .sub { color: var(--ink-3); margin: 0 0 34px; }
+
+.field { position: relative; margin-bottom: 26px; }
+.field input {
+  width: 100%; border: 0; border-bottom: 1.5px solid rgba(15, 23, 41, 0.22); background: transparent;
+  padding: 22px 0 9px; font-size: 16px; outline: none; transition: border-color 0.2s var(--ease);
+}
+.field label {
+  position: absolute; left: 0; top: 22px; color: var(--ink-3); pointer-events: none; font-size: 15px;
+  transition: all 0.2s var(--ease);
+}
+.field input:focus { border-bottom-color: var(--route); }
+.field input:focus + label, .field input:not(:placeholder-shown) + label { top: 0; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--route); font-weight: 600; }
+.field::after {
+  content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--route); transition: width 0.35s var(--ease);
+}
+.field:focus-within::after { width: 100%; }
+
+.btn-primary {
+  width: 100%; border: 0; border-radius: 999px; padding: 16px 22px; background: var(--ink); color: #fff; font-weight: 600; font-size: 15px;
+  display: inline-flex; align-items: center; justify-content: space-between; transition: transform 0.2s var(--ease), background 0.2s;
+}
+.btn-primary:hover { background: var(--route); transform: translateY(-1px); }
+.btn-primary:disabled { opacity: 0.6; transform: none; }
+.btn-primary .arrow { width: 30px; height: 30px; border-radius: 50%; background: rgba(255, 255, 255, 0.16); display: grid; place-items: center; }
+.btn-ghost {
+  margin-top: 18px; width: 100%; background: none; border: 0; padding: 12px 0; display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--route); font-weight: 600;
+}
+.btn-ghost:hover { text-decoration: underline; text-underline-offset: 4px; }
+.divider { display: flex; align-items: center; gap: 14px; color: var(--ink-3); font-size: 12px; margin: 22px 0 4px; }
+.divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--hair); }
+.switch { margin-top: 30px; color: var(--ink-3); text-align: center; }
+.switch button { background: none; border: 0; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; padding: 0 2px; }
+.form-error { color: var(--alert); font-size: 13px; margin: -8px 0 18px; display: flex; gap: 8px; align-items: center; }
+
+@media (max-width: 900px) {
+  .login { grid-template-columns: 1fr; }
+  .login-art { min-height: 46vh; }
+  .login-copy { left: 20px; right: 20px; bottom: 24px; }
+  .login-copy h1 { font-size: 34px; }
+  .login-copy p, .login-stats { display: none; }
+  .login-art .brand { top: 20px; left: 20px; }
+  .login-form-wrap { padding: 32px 20px 48px; }
+}
+
+/* svg animation primitives */
+@keyframes dash { to { stroke-dashoffset: -400; } }
+@keyframes draw { from { stroke-dashoffset: var(--len, 1200); } to { stroke-dashoffset: 0; } }
+@keyframes pulse-ring { 0% { transform: scale(0.6); opacity: 0.9; } 100% { transform: scale(2.6); opacity: 0; } }
+@keyframes blink { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
